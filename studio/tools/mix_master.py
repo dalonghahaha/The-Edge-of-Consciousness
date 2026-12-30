@@ -126,7 +126,7 @@ def apply_stereo_space(mono: np.ndarray, pan: float, world: str, is_filtered: bo
 
 
 def build_intro_audio(intro_sec: float, rng: np.random.Generator) -> np.ndarray:
-    """合成 12 秒漫威级片头专属音轨：Lyria 3.5 最炸高潮段 + 帧级踩点拟音（脉冲/光刃/12拍翻页/Riser/泰坦Boom）。"""
+    """合成 30 秒漫威影业级片头专属音轨：Lyria 3.5 最强渐强高潮 30 秒段 + 五幕帧级精准拟音踩点。"""
     n = int(round(intro_sec * HZ))
     bus = np.zeros((n, 2), dtype=np.float32)
 
@@ -136,17 +136,17 @@ def build_intro_audio(intro_sec: float, rng: np.random.Generator) -> np.ndarray:
 
     full = decode_stereo(intro_bgm)
     win = n
-    # 扫描能量最充沛的 12 秒黄金高潮段（避开首尾 6 秒淡入淡出）
-    best_off = 8.0
+    # 扫描最贴合“蓄势 -> 爬升 -> 后段 23s 核爆高潮”的 30 秒黄金交响段
+    best_off = 12.0
     if len(full) > win + int(16 * HZ):
         best_e = -1.0
-        for sec in range(6, int(len(full) / HZ) - int(intro_sec) - 6, 2):
+        for sec in range(6, int(len(full) / HZ) - int(intro_sec) - 6, 3):
             s0 = sec * HZ
             seg = full[s0 : s0 + win]
-            # 偏好后半段能量更高的段落（天然形成 0->8s 爬升 + 8s 高潮）
-            e_first = rms(seg[: win // 2])
-            e_second = rms(seg[win // 2 :])
-            score = e_second * 1.35 + e_first * 0.65
+            e_early = rms(seg[: int(win * 0.45)])
+            e_mid = rms(seg[int(win * 0.45) : int(win * 0.75)])
+            e_climax = rms(seg[int(win * 0.75) :])
+            score = e_climax * 1.6 + e_mid * 1.1 + e_early * 0.5
             if score > best_e:
                 best_e = score
                 best_off = float(sec)
@@ -154,16 +154,23 @@ def build_intro_audio(intro_sec: float, rng: np.random.Generator) -> np.ndarray:
     music = load_pcm_stereo(intro_bgm, best_off, intro_sec)
     mr = rms(music)
     if mr > 1e-4:
-        music *= 0.145 / mr
+        music *= 0.142 / mr
 
-    # 片头音乐动态塑形：前 1.2s 低吟蓄势 -> 1.2-7.5s 渐强 -> 7.5-10.8s 史诗全开 -> 10.8-12s 丝滑落幕
+    # 30 秒交响动态塑形：0-1.5s 脉冲蓄势 -> 1.5-12.5s 翻页渐强 -> 12.5-23.1s 英雄群像重燃 -> 23.1-28.5s 王者全开 -> 28.5-30s 宏大余韵收尾
     t_arr = np.arange(n, dtype=np.float32) / HZ
+    s_scale = intro_sec / 30.0
+    t1, t2, t3, t4 = 1.5 * s_scale, 12.5 * s_scale, 23.1 * s_scale, 28.2 * s_scale
     env = np.ones(n, dtype=np.float32)
-    env = np.where(t_arr < 0.25, t_arr / 0.25 * 0.35, env)
-    env = np.where((t_arr >= 0.25) & (t_arr < 1.2), 0.35 + 0.25 * ((t_arr - 0.25) / 0.95), env)
-    env = np.where((t_arr >= 1.2) & (t_arr < 7.5), 0.60 + 0.48 * ((t_arr - 1.2) / 6.3), env)
-    env = np.where((t_arr >= 7.5) & (t_arr < 10.6), 1.12, env)
-    env = np.where(t_arr >= 10.6, 1.12 * np.cos(np.clip((t_arr - 10.6) / max(0.1, intro_sec - 10.6), 0, 1) * (math.pi / 2)), env)
+    env = np.where(t_arr < 0.35, t_arr / 0.35 * 0.32, env)
+    env = np.where((t_arr >= 0.35) & (t_arr < t1), 0.32 + 0.24 * ((t_arr - 0.35) / max(0.1, t1 - 0.35)), env)
+    env = np.where((t_arr >= t1) & (t_arr < t2), 0.56 + 0.28 * ((t_arr - t1) / max(0.1, t2 - t1)), env)
+    env = np.where((t_arr >= t2) & (t_arr < t3), 0.84 + 0.22 * ((t_arr - t2) / max(0.1, t3 - t2)), env)
+    env = np.where((t_arr >= t3) & (t_arr < t4), 1.14, env)
+    env = np.where(
+        t_arr >= t4,
+        1.14 * np.cos(np.clip((t_arr - t4) / max(0.1, intro_sec - t4), 0, 1) * (math.pi / 2)),
+        env,
+    )
     bus += music * env[:, None]
 
     def add_mono(st_sec: float, wave: np.ndarray, gain: float, pan: float = 0.0):
@@ -181,41 +188,70 @@ def build_intro_audio(intro_sec: float, rng: np.random.Generator) -> np.ndarray:
         x = rng.normal(size=int(sec * HZ)).astype(np.float32)
         return blur(x, smooth) if smooth > 0 else x
 
-    # 0.05s 心电脉冲滴声
+    # Act 1: 0.10s 心电双脉冲 + 1.35s 光刃破幕 + 3.0s 世界切换低频脉冲
     t = np.arange(int(0.32 * HZ), dtype=np.float32) / HZ
-    add_mono(0.05, (np.sin(2 * np.pi * 1180 * t) + 0.4 * np.sin(2 * np.pi * 590 * t)) * np.exp(-t * 14), 0.075)
+    beep = (np.sin(2 * np.pi * 1180 * t) + 0.4 * np.sin(2 * np.pi * 590 * t)) * np.exp(-t * 14)
+    add_mono(0.10, beep, 0.072)
+    add_mono(0.75, beep, 0.068)
 
-    # 0.90s 光刃撕裂（帧 27）
-    t = np.arange(int(0.45 * HZ), dtype=np.float32) / HZ
-    blade = np.sin(2 * np.pi * (140 + 1800 * (t / 0.45) ** 1.8) * t) * 0.45 + noise(0.45, 1.2)
-    add_mono(0.90, blade * np.sin(np.pi * t / 0.45) ** 1.2, 0.115)
+    t = np.arange(int(0.55 * HZ), dtype=np.float32) / HZ
+    blade = np.sin(2 * np.pi * (120 + 1850 * (t / 0.55) ** 1.8) * t) * 0.45 + noise(0.55, 1.2)
+    add_mono(1.30, blade * np.sin(np.pi * t / 0.55) ** 1.2, 0.120)
 
-    # 12 拍漫威翻页机械快门 + 低频撞击（精确对齐 SeriesIntro.tsx 的 BEATS 帧号！）
-    beat_frames = [36, 50, 64, 78, 92, 105, 118, 130, 141, 151, 161, 170]
-    for bi, bf in enumerate(beat_frames):
+    t = np.arange(int(0.65 * HZ), dtype=np.float32) / HZ
+    world_hit = np.sin(2 * np.pi * (88 * np.exp(-t * 6.0) + 38) * t) * np.exp(-t * 3.8) + noise(0.65, 2.2) * np.exp(-t * 6.0) * 0.4
+    add_mono(3.00, world_hit, 0.115)
+
+    # Act 2: 16 拍漫威式翻页快门 + 低频撞击（精确对齐 SeriesIntro.tsx 的 MONTAGE_BEATS 帧号）
+    montage_frames = [135, 153, 171, 189, 207, 223, 239, 255, 271, 285, 299, 313, 327, 339, 351, 363]
+    for bi, bf in enumerate(montage_frames):
         st = bf / FPS
-        t = np.arange(int(0.14 * HZ), dtype=np.float32) / HZ
-        click = noise(0.14, 0.6) * np.exp(-t * 38) + np.sin(2 * np.pi * (95 * np.exp(-t * 16) + 38) * t) * np.exp(-t * 18) * 0.85
-        pan = -0.22 if bi % 2 == 0 else 0.22
-        add_mono(st, click, 0.085 + bi * 0.004, pan=pan)
+        t = np.arange(int(0.15 * HZ), dtype=np.float32) / HZ
+        click = noise(0.15, 0.65) * np.exp(-t * 36) + np.sin(2 * np.pi * (98 * np.exp(-t * 15) + 38) * t) * np.exp(-t * 17) * 0.85
+        pan = -0.24 if bi % 2 == 0 else 0.24
+        add_mono(st, click, 0.080 + bi * 0.003, pan=pan)
 
-    # 6.00s -> 7.53s 坍缩蓄力 Riser
-    t = np.arange(int(1.53 * HZ), dtype=np.float32) / HZ
-    f_sweep = 90 + 1450 * (t / 1.53) ** 2.6
-    riser = (np.sin(2 * np.pi * np.cumsum(f_sweep) / HZ) * 0.42 + noise(1.53, 2.2) * 0.78) * (t / 1.53) ** 1.8
-    add_mono(6.00, riser, 0.105)
+    # Act 3: 6 位核心角色“漫威英雄登场”重金属 Whoosh-Hit 撞击（帧 375..550）
+    hero_frames = [375, 410, 445, 480, 515, 550]
+    for hi, hf in enumerate(hero_frames):
+        st = hf / FPS
+        t = np.arange(int(0.48 * HZ), dtype=np.float32) / HZ
+        hit = (
+            np.sin(2 * np.pi * (115 * np.exp(-t * 7.5) + 42) * t) * np.exp(-t * 4.5)
+            + np.sin(2 * np.pi * 620 * t) * np.exp(-t * 22) * 0.35
+            + noise(0.48, 1.4) * np.exp(-t * 8.5) * 0.65
+        )
+        add_mono(st, hit, 0.125, pan=-0.18 if hi % 2 == 0 else 0.18)
 
-    # 7.53s（帧 226）意识裂缝大爆发：泰坦级 Sub-Bass Boom + 神经晶碎
-    t = np.arange(int(2.4 * HZ), dtype=np.float32) / HZ
-    boom = np.sin(2 * np.pi * (105 * np.exp(-t * 5.2) + 34) * t) * np.exp(-t * 1.8)
-    crackle = noise(2.4, 0.9) * np.exp(-t * 5.0) * 0.65
-    shimmer = (np.sin(2 * np.pi * 1320 * t) + 0.5 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 3.2) * 0.22
-    add_mono(7.53, boom + crackle + shimmer, 0.175)
+    # Act 4A: 6 拍 10 帧极速冲刺连切（帧 585..635）
+    sprint_frames = [585, 595, 605, 615, 625, 635]
+    for si, sf in enumerate(sprint_frames):
+        st = sf / FPS
+        t = np.arange(int(0.12 * HZ), dtype=np.float32) / HZ
+        snap = noise(0.12, 0.5) * np.exp(-t * 42) + np.sin(2 * np.pi * (120 + si * 24) * t) * np.exp(-t * 24) * 0.7
+        add_mono(st, snap, 0.098 + si * 0.006, pan=-0.28 if si % 2 == 0 else 0.28)
 
-    # 11.35s 干净神经接入尾音
-    t = np.arange(int(0.60 * HZ), dtype=np.float32) / HZ
-    chime = (np.sin(2 * np.pi * 660 * t) + 0.5 * np.sin(2 * np.pi * 990 * t)) * np.exp(-t * 5.5)
-    add_mono(11.35, chime, 0.055)
+    # Act 4B: 21.50s -> 23.13s 坍缩终极蓄力 Riser
+    t = np.arange(int(1.63 * HZ), dtype=np.float32) / HZ
+    f_sweep = 85 + 1650 * (t / 1.63) ** 2.6
+    riser = (np.sin(2 * np.pi * np.cumsum(f_sweep) / HZ) * 0.44 + noise(1.63, 2.0) * 0.80) * (t / 1.63) ** 1.8
+    add_mono(21.50, riser, 0.118)
+
+    # 23.13s（帧 694）意识裂缝核爆：泰坦级 Sub-Bass Boom + 晶体神经碎裂
+    t = np.arange(int(2.8 * HZ), dtype=np.float32) / HZ
+    boom = np.sin(2 * np.pi * (108 * np.exp(-t * 4.8) + 33) * t) * np.exp(-t * 1.6)
+    crackle = noise(2.8, 0.9) * np.exp(-t * 4.8) * 0.65
+    shimmer = (np.sin(2 * np.pi * 1320 * t) + 0.5 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 2.8) * 0.24
+    add_mono(23.13, boom + crackle + shimmer, 0.185)
+
+    # Act 5: 25.0s 第二轮金属扫光微闪 + 29.15s 神经接入确认尾音
+    t = np.arange(int(0.55 * HZ), dtype=np.float32) / HZ
+    shing = (np.sin(2 * np.pi * (900 + 1100 * t) * t) * 0.3 + noise(0.55, 1.5) * 0.5) * np.sin(np.pi * t / 0.55)
+    add_mono(24.50, shing, 0.048)
+
+    t = np.arange(int(0.70 * HZ), dtype=np.float32) / HZ
+    chime = (np.sin(2 * np.pi * 660 * t) + 0.5 * np.sin(2 * np.pi * 990 * t)) * np.exp(-t * 5.2)
+    add_mono(29.15, chime, 0.058)
 
     return bus
 
@@ -431,7 +467,7 @@ def main():
     manifest = json.loads((ep_dir / "assets/audio/manifest.json").read_text(encoding="utf-8"))
 
     use_intro = bool(meta.get("seriesIntro", True))
-    intro_sec = float(meta.get("introSec", 12.0)) if use_intro else 0.0
+    intro_sec = float(meta.get("introSec", 30.0)) if use_intro else 0.0
     open_sec = float(meta.get("openSec", 3.5))
     end_sec = float(meta.get("endSec", 5.0))
     default_bgm = meta.get("defaultBgm", "bgm_wasteland_dawn")

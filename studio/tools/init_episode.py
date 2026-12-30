@@ -45,7 +45,9 @@ def main():
         "nextPreview": f"下集预告 · {args.next_title}",
         "scriptSource": args.script or f"02-分集剧本/第{args.num:02d}集-{args.title}.md",
         "defaultBgm": "bgm_wasteland_dawn",
-        "openSec": 4.0,
+        "seriesIntro": True,
+        "introSec": 30.0,
+        "openSec": 3.5,
         "endSec": 5.0,
     }
     meta_path = ep_dir / "meta.json"

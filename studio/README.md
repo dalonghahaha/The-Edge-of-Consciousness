@@ -10,7 +10,7 @@
 ```text
 studio/
 ├── engine/                 # 全系列唯一 Remotion 4 渲染引擎（共用 1 份 node_modules）
-│   ├── src/                # SeriesIntro（12s漫威式片头）/ Cards（三幕章节卡）/ ComicScene（双世界画幅+35mm胶片颗粒）/ Overlays（打字机HUD）
+│   ├── src/                # SeriesIntro（30s漫威五幕片头）/ Cards（三幕章节卡）/ ComicScene（双世界画幅+35mm胶片颗粒）/ Overlays（打字机HUD）
 │   ├── public/current      # [运行时软链，gitignored] 指向当前渲染分集的 assets/
 │   └── public/shared       # [运行时软链，gitignored] 指向 studio/shared/
 ├── shared/                 # 跨集复用的全局设定与资产
@@ -24,12 +24,12 @@ studio/
 │   ├── gen_images.mjs      # 静默后台调用 gemini-mac-mcp 批量生图（不抢焦点、无角标）
 │   ├── gen_tts.mjs         # MiniMax 按内容 SHA1 指纹增量合成对白（零重复计费）
 │   ├── gen_bgm.py          # Gemini lyria-3.5 生成共享主题配乐与片头史诗曲
-│   ├── mix_master.py       # 12s片头帧级踩点音轨 + J-Cut + 双世界底噪床 + BGM情绪抽空 + 立体声场 + 逐字字幕
+│   ├── mix_master.py       # 30s片头帧级踩点音轨 + J-Cut + 双世界底噪床 + BGM情绪抽空 + 立体声场 + 逐字字幕
 │   ├── audit_episode.py    # 强制质检门：缺图/冗余检查 + 3x4 编号联系表 + 逐镜台词表
 │   ├── render_episode.sh   # 软链绑定 + 8 分块渲染 + 连续母带音轨混流（支持 --smoke）
 │   └── cut_teaser.sh       # 一鱼两吃：按镜号从成片快速切出 16:9 与 9:16 竖屏宣发切片
 └── episodes/
-    └── ep01-dawn/          # 第 01 集《黎明》（v2 准番剧标杆：12s漫威片头 + 84 镜精修插画 + 三幕章节卡）
+    └── ep01-dawn/          # 第 01 集《黎明》（v2 准番剧标杆：30s漫威片头 + 84 镜精修插画 + 三幕章节卡）
         ├── meta.json       # 分集元数据（片头/片尾卡文案、默认 BGM）
         ├── shots.json      # 逐镜分镜脚本（转场、旁白/对白、情绪、滤波、拟音）
         ├── prompts.json    # 分镜插画索引 / 生图提示词

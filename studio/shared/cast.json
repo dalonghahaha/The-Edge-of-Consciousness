@@ -1,0 +1,31 @@
+{
+  "provider": "minimax",
+  "model": "speech-2.8-hd",
+  "sampleRate": 32000,
+  "roles": {
+    "旁白":       { "voice": "Chinese (Mandarin)_Lyrical_Voice",      "speed": 1.05, "pitch": -1, "faction": "narrator" },
+    "林夏":       { "voice": "Chinese (Mandarin)_Wise_Women",         "speed": 1.00, "pitch": -1, "faction": "protagonist" },
+    "少女林夏":   { "voice": "Chinese (Mandarin)_Warm_Girl",          "speed": 1.03, "pitch": 1,  "faction": "protagonist" },
+    "老汤姆":     { "voice": "Chinese (Mandarin)_Reliable_Executive", "speed": 0.96, "pitch": -3, "faction": "reality" },
+    "晨光":       { "voice": "Chinese (Mandarin)_Crisp_Girl",         "speed": 1.05, "pitch": -1, "faction": "reality" },
+    "帕斯卡":     { "voice": "clever_boy",                            "speed": 1.02, "pitch": 1,  "faction": "reality", "defaultFilter": "robot" },
+    "阿轩":       { "voice": "cute_boy",                              "speed": 1.00, "pitch": 1,  "faction": "reality" },
+    "陈博士":     { "voice": "Chinese (Mandarin)_Gentleman",          "speed": 0.94, "pitch": -2, "faction": "reality" },
+    "玛莎":       { "voice": "Chinese (Mandarin)_Warm_Bestie",        "speed": 0.98, "pitch": 0,  "faction": "protagonist" },
+    "霍恩":       { "voice": "male-qn-badao",                         "speed": 1.05, "pitch": 0,  "faction": "other" },
+    "老妇人":     { "voice": "Chinese (Mandarin)_Kind-hearted_Elder", "speed": 0.96, "pitch": 0,  "faction": "protagonist" },
+    "轮椅老人":   { "voice": "Chinese (Mandarin)_Humorous_Elder",     "speed": 0.88, "pitch": -3, "faction": "other" },
+    "小女孩":     { "voice": "lovely_girl",                           "speed": 1.00, "pitch": 1,  "faction": "protagonist" },
+    "母亲":       { "voice": "female-chengshu",                       "speed": 0.96, "pitch": -1, "faction": "protagonist" },
+    "医监官":     { "voice": "Chinese (Mandarin)_News_Anchor",        "speed": 1.02, "pitch": 0,  "faction": "system" },
+    "护理员":     { "voice": "Chinese (Mandarin)_Gentle_Youth",       "speed": 1.02, "pitch": 0,  "faction": "other" },
+    "前台服务者": { "voice": "Chinese (Mandarin)_Sweet_Lady",         "speed": 1.02, "pitch": 0,  "faction": "system" },
+    "主管":       { "voice": "Chinese (Mandarin)_Gentleman",          "speed": 1.03, "pitch": -1, "faction": "system" },
+    "主持人":     { "voice": "Chinese (Mandarin)_Male_Announcer",     "speed": 1.05, "pitch": 0,  "faction": "system" },
+    "周芮":       { "voice": "Chinese (Mandarin)_Gentle_Senior",      "speed": 1.00, "pitch": -1, "faction": "other" },
+    "委员会":     { "voice": "Chinese (Mandarin)_Mature_Woman",       "speed": 0.94, "pitch": -2, "faction": "system" },
+    "联邦中枢":   { "voice": "lengdan_xiongzhang",                    "speed": 0.96, "pitch": -2, "faction": "system", "defaultFilter": "system" },
+    "系统":       { "voice": "Chinese (Mandarin)_Radio_Host",         "speed": 1.02, "pitch": 0,  "faction": "system", "defaultFilter": "system" },
+    "镜面讯息":   { "voice": "lengdan_xiongzhang",                    "speed": 0.93, "pitch": -2, "faction": "system", "defaultFilter": "mirror" }
+  }
+}

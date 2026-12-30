@@ -1,0 +1,10 @@
+{
+  "name": "1995-japanese-cyberpunk-theatrical-anime",
+  "referenceBible": "00-项目管理/30-漫画化标准/11-漫画化风格圣经.md",
+  "promptPrefix": "Use the attached reference image to strictly match the exact 1995 Production I.G / Ghost in the Shell theatrical Japanese sci-fi anime aesthetic: fine hand-drawn ink lineart, mature realistic anime proportions, restrained cel-shaded shadows, rich gouache architectural background, subtle 35mm film grain, muted desaturated palette. NO 3D CGI, NO glossy plastic skin, NO moe big eyes, NO neon cyberpunk pink/purple, NO readable text or watermarks. 16:9 widescreen cinematic anime frame. ",
+  "cropFilter": "scale=2088:1175:force_original_aspect_ratio=increase,crop=1920:1080:0:0",
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+}

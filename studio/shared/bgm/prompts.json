@@ -1,0 +1,9 @@
+{
+  "model": "lyria-3.5",
+  "tracks": {
+    "bgm_wasteland_dawn": "Compose a full three minute original stereo instrumental underscore for a gritty 1995 Japanese cyberpunk anime film in D minor. No voices, no lyrics, no choir. Leave open midrange space for spoken dialogue. Desolate low bowed cello, subtle wind-swept analog synth pad, sparse muted metallic industrial pulses and restrained acoustic guitar harmonics. Melancholic, weathered, grounded human warmth beneath decay, never bombastic.",
+    "bgm_endless_mirage": "Compose a full three minute original stereo instrumental underscore for a clinical futuristic sci-fi anime in F minor. No voices, no lyrics, no choir. Leave open midrange space for spoken dialogue. Crystalline glassy electric piano arpeggios, shimmering high string harmonics, sterile warm-cold hybrid synth bed with subtle uneasy half-step harmonic tension. Ethereal, eerily perfect paradise with hidden cracks underneath, slow breathing tempo.",
+    "bgm_memory_fracture": "Compose a full three minute original stereo instrumental underscore for an intimate philosophical sci-fi drama in A minor. No voices, no lyrics, no choir. Leave generous silence and open midrange space for dialogue. Sparse fragile solo felt piano, quiet resonant solo cello, distant warm tape-saturated pads. Deeply humane, tender nostalgia mixed with quiet grief, minimal and unhurried.",
+    "bgm_terminator_pulse": "Compose a full three minute original stereo instrumental underscore for a dark cyberpunk conspiracy thriller in C minor. No voices, no lyrics, no choir. Leave clear midrange space for whispered dialogue. Deep sub-bass sonar pulse, tense ticking muted synth ostinato, cold low tremolo strings slowly building dread toward 130 seconds, unresolved haunting final sustain with no heroic release."
+  }
+}

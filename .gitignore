@@ -1,4 +1,34 @@
+# OS & Editor
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Dependencies
+**/node_modules/
+
+# Generated Videos & Audio Binaries (NEVER commit to Git)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Studio Ephemeral Runtime, Caches & Render Outputs
+studio/engine/public/current
+studio/engine/src/current_episode.json
+studio/episodes/*/output/
+studio/episodes/*/qc/
+studio/episodes/*/assets/_raw*/
+studio/episodes/*/assets/audio/
+studio/shared/bgm/*.mp3

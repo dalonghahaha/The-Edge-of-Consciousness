@@ -1,0 +1,15 @@
+{
+  "id": "ep01-dawn",
+  "episodeNumber": 1,
+  "seriesTitle": "意识的边疆",
+  "seriesEnglish": "THE EDGE OF CONSCIOUSNESS",
+  "episodeLabel": "第一集",
+  "title": "黎明之前",
+  "subtitle": "第一集 · 黎明之前",
+  "endTitle": "第一集 完",
+  "nextPreview": "下集预告 · 东区旧教堂",
+  "scriptSource": "02-分集剧本/第01集-黎明之前.md",
+  "defaultBgm": "bgm_wasteland_dawn",
+  "openSec": 4.0,
+  "endSec": 5.0
+}

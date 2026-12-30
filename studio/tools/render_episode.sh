@@ -38,9 +38,10 @@ case "${NODE_OPTIONS:-}" in
   *node-language-shim*) unset NODE_OPTIONS ;;
 esac
 
-# 1. 软链绑定当前分集 assets（0 字节拷贝）并生成引擎读取的 current_episode.json
-mkdir -p "$ENGINE/public" "$EP_DIR/output"
+# 1. 软链绑定当前分集 assets 与全局 shared（0 字节拷贝）并生成引擎读取的 current_episode.json
+mkdir -p "$ENGINE/public" "$EP_DIR/output" "$EP_DIR/qc"
 ln -sfn "../../episodes/$EP/assets" "$ENGINE/public/current"
+ln -sfn "../../shared" "$ENGINE/public/shared"
 
 node -e '
 const fs = require("fs");

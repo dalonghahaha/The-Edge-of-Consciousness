@@ -102,16 +102,17 @@ for (let idx = 0; idx < tasks.length; idx++) {
     console.log(`\n[GEN ${idx + 1}/${tasks.length}] ${filename} (ref: ${refs[0] ? refs[0].split("/").pop() : "none"}) ...`);
     for (let attempt = 1; attempt <= 2 && !info; attempt++) {
       try {
-        const res = await call("gemini_generate_image", {
+        const genArgs = {
           prompt,
-          referenceImages: refs,
           width: style.width || 1920,
           height: style.height || 1080,
           outputDir: RAW_DIR,
           filename: item.id,
           newChat: false, // 严格后台静默，不抢占桌面焦点
           timeoutSeconds: 240,
-        });
+        };
+        if (refs.length > 0) genArgs.referenceImages = refs;
+        const res = await call("gemini_generate_image", genArgs);
         info = res.structuredContent;
       } catch (err) {
         console.log(`  [WARN] ${filename} (try ${attempt}) threw: ${err.message}`);

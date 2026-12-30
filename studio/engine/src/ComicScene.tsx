@@ -1,15 +1,17 @@
 import React from "react";
 import {
   AbsoluteFill,
+  Easing,
   Img,
   interpolate,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { ChapterOverlay } from "./Cards";
+import { LocationStamp, SubtitleBand } from "./Overlays";
 import { C, H, W } from "./tokens";
 import type { Scene } from "./types";
-import { LocationStamp, SubtitleBand } from "./Overlays";
 
 function seeded(n: number): number {
   const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453;
@@ -17,6 +19,86 @@ function seeded(n: number): number {
 }
 
 const shotUrl = (filename: string) => staticFile(`current/shots/${filename}`);
+
+/**
+ * 35mm 胶片细微动态颗粒（仅用于现实世界 reality，赋予粗粝物理肉身感）
+ */
+const FilmGrainLayer: React.FC<{ frame: number }> = ({ frame }) => {
+  const ox = Math.round(seeded(frame * 3.1 + 1) * 140) - 70;
+  const oy = Math.round(seeded(frame * 5.7 + 2) * 140) - 70;
+  return (
+    <svg
+      width={W + 160}
+      height={H + 160}
+      style={{
+        position: "absolute",
+        left: -80 + ox,
+        top: -80 + oy,
+        opacity: 0.055,
+        mixBlendMode: "overlay",
+        pointerEvents: "none",
+      }}
+    >
+      <filter id="filmGrainNoise">
+        <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" seed={frame % 17} stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#filmGrainNoise)" />
+    </svg>
+  );
+};
+
+/**
+ * 双世界画幅语言：
+ * - reality：2.39:1 电影宽银幕上下黑边（80px）
+ * - network：平滑展开成无边框满屏 16:9（0px）
+ */
+const WorldLetterbox: React.FC<{
+  world: "reality" | "network";
+  prevWorld?: "reality" | "network";
+  frame: number;
+}> = ({ world, prevWorld, frame }) => {
+  const targetH = world === "reality" ? 78 : 0;
+  const startH = prevWorld ? (prevWorld === "reality" ? 78 : 0) : targetH;
+  const barH =
+    startH === targetH
+      ? targetH
+      : interpolate(frame, [0, 20], [startH, targetH], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+          easing: Easing.inOut(Easing.cubic),
+        });
+  if (barH <= 0.5) return null;
+
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: barH,
+          backgroundColor: "#040608",
+          zIndex: 10,
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: barH,
+          backgroundColor: "#040608",
+          zIndex: 10,
+          pointerEvents: "none",
+        }}
+      />
+    </>
+  );
+};
 
 const AmbientParticles: React.FC<{
   world: "reality" | "network";
@@ -323,7 +405,7 @@ const TransitionOverlay: React.FC<{
     const t = 1 - frame / 11;
     const shift = (frame % 2 === 0 ? 1 : -1) * Math.round(18 * t);
     layers.push(
-      <AbsoluteFill key="glitch-slice" style={{ pointerEvents: "none", overflow: "hidden" }}>
+      <AbsoluteFill key="glitch-slice" style={{ pointerEvents: "none", overflow: "hidden", zIndex: 18 }}>
         <AbsoluteFill
           style={{
             clipPath: "inset(18% 0 58% 0)",
@@ -350,21 +432,21 @@ const TransitionOverlay: React.FC<{
 
   if (transitionIn === "white_flash" && frame < 14) {
     const op = interpolate(frame, [0, 3, 13], [0.95, 0.88, 0], { extrapolateRight: "clamp" });
-    layers.push(<AbsoluteFill key="wflash" style={{ backgroundColor: "#F5F9FC", opacity: op, pointerEvents: "none" }} />);
+    layers.push(<AbsoluteFill key="wflash" style={{ backgroundColor: "#F5F9FC", opacity: op, pointerEvents: "none", zIndex: 18 }} />);
   }
 
   if (transitionIn === "dip_black" && frame < 12) {
     const op = interpolate(frame, [0, 12], [1, 0], { extrapolateRight: "clamp" });
-    layers.push(<AbsoluteFill key="dipin" style={{ backgroundColor: "#06080B", opacity: op, pointerEvents: "none" }} />);
+    layers.push(<AbsoluteFill key="dipin" style={{ backgroundColor: "#06080B", opacity: op, pointerEvents: "none", zIndex: 18 }} />);
   }
 
   if (transitionIn === "fade_in" && frame < 18) {
     const op = interpolate(frame, [0, 18], [1, 0], { extrapolateRight: "clamp" });
-    layers.push(<AbsoluteFill key="fadein" style={{ backgroundColor: "#06080B", opacity: op, pointerEvents: "none" }} />);
+    layers.push(<AbsoluteFill key="fadein" style={{ backgroundColor: "#06080B", opacity: op, pointerEvents: "none", zIndex: 18 }} />);
   }
 
   if (transitionOut === "smash_black" && frame >= durationInFrames - 10) {
-    layers.push(<AbsoluteFill key="smash" style={{ backgroundColor: "#000000", pointerEvents: "none" }} />);
+    layers.push(<AbsoluteFill key="smash" style={{ backgroundColor: "#000000", pointerEvents: "none", zIndex: 25 }} />);
   }
 
   return <>{layers}</>;
@@ -373,87 +455,66 @@ const TransitionOverlay: React.FC<{
 export const ComicScene: React.FC<{
   scene: Scene;
   prevImage?: string;
+  prevWorld?: "reality" | "network";
   index: number;
-}> = ({ scene, prevImage, index }) => {
+}> = ({ scene, prevImage, prevWorld, index }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
-  const p = interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
 
-  const durSec = durationInFrames / 30;
-  let beatIdx = 0;
-  if (durSec > 8.5 && scene.clauses.length >= 2) {
-    if (durSec > 16.5) {
-      if (frame >= Math.round(durationInFrames * 0.76)) beatIdx = 3;
-      else if (frame >= Math.round(durationInFrames * 0.52)) beatIdx = 2;
-      else if (frame >= Math.round(durationInFrames * 0.28)) beatIdx = 1;
-    } else if (durSec > 13.0) {
-      if (frame >= Math.round(durationInFrames * 0.68)) beatIdx = 2;
-      else if (frame >= Math.round(durationInFrames * 0.36)) beatIdx = 1;
-    } else {
-      if (frame >= Math.round(durationInFrames * 0.48)) beatIdx = 1;
-    }
-  }
+  // 平滑导演运镜（废除生硬百分比盲跳，全程连续三次贝塞尔缓动 + 可选 cam 焦点锚点）
+  const pSmooth = interpolate(frame, [0, durationInFrames], [0, 1], {
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.sin),
+  });
 
-  const baseScale = scene.image === "ch04_s02.jpg" ? 1.085 : 1.04;
-  const amp = scene.still ? 0.025 : 0.055;
-  const mode = (index + beatIdx) % 4;
+  const baseScale = scene.image === "ch04_s02.jpg" ? 1.085 : 1.035;
+  const amp = scene.still ? 0.028 : 0.068;
 
   let scale = baseScale;
   let x = 0;
   let y = 0;
-  if (beatIdx === 0) {
-    if (mode === 0) {
-      scale = baseScale + amp * p;
-      x = interpolate(p, [0, 1], [-0.7, 0.7]);
-      y = interpolate(p, [0, 1], [0.25, -0.25]);
-    } else if (mode === 1) {
-      scale = baseScale + amp * (1 - p);
-      x = interpolate(p, [0, 1], [0.75, -0.75]);
-      y = interpolate(p, [0, 1], [-0.25, 0.25]);
-    } else if (mode === 2) {
-      scale = baseScale + amp * 0.85 * p;
-      x = interpolate(p, [0, 1], [-0.35, 0.35]);
-      y = interpolate(p, [0, 1], [0.65, -0.55]);
-    } else {
-      scale = baseScale + amp * 0.85 * (1 - p);
-      x = interpolate(p, [0, 1], [0.35, -0.35]);
-      y = interpolate(p, [0, 1], [-0.55, 0.65]);
-    }
-  } else if (beatIdx === 1) {
-    const p2 = interpolate(frame, [durationInFrames * 0.28, durationInFrames], [0, 1], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    });
-    scale = baseScale + 0.075 + 0.035 * p2;
-    x = index % 2 === 0 ? interpolate(p2, [0, 1], [1.4, 2.2]) : interpolate(p2, [0, 1], [-1.4, -2.2]);
-    y = interpolate(p2, [0, 1], [0.8, 1.4]);
-  } else if (beatIdx === 2) {
-    const p3 = interpolate(frame, [durationInFrames * 0.52, durationInFrames], [0, 1], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    });
-    scale = baseScale + 0.11 + 0.03 * p3;
-    x = index % 2 === 0 ? interpolate(p3, [0, 1], [-1.8, -2.5]) : interpolate(p3, [0, 1], [1.8, 2.5]);
-    y = interpolate(p3, [0, 1], [1.0, 0.3]);
+
+  if (scene.cam) {
+    scale = interpolate(pSmooth, [0, 1], [scene.cam.fromScale ?? baseScale, scene.cam.toScale ?? baseScale + amp]);
+    x = interpolate(pSmooth, [0, 1], [scene.cam.fromX ?? 0, scene.cam.toX ?? 0]);
+    y = interpolate(pSmooth, [0, 1], [scene.cam.fromY ?? 0, scene.cam.toY ?? 0]);
   } else {
-    const p4 = interpolate(frame, [durationInFrames * 0.76, durationInFrames], [0, 1], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-    });
-    scale = baseScale + 0.08 - 0.035 * p4;
-    x = interpolate(p4, [0, 1], [index % 2 === 0 ? -1.0 : 1.0, 0]);
-    y = interpolate(p4, [0, 1], [0.4, 0]);
+    const mode = index % 4;
+    if (mode === 0) {
+      // 电影缓慢推进
+      scale = baseScale + amp * pSmooth;
+      x = interpolate(pSmooth, [0, 1], [-0.9, 0.9]);
+      y = interpolate(pSmooth, [0, 1], [0.35, -0.35]);
+    } else if (mode === 1) {
+      // 缓慢拉远揭示环境
+      scale = baseScale + amp * (1 - pSmooth);
+      x = interpolate(pSmooth, [0, 1], [0.95, -0.95]);
+      y = interpolate(pSmooth, [0, 1], [-0.3, 0.3]);
+    } else if (mode === 2) {
+      // 细腻竖向仰拍/俯拍推镜
+      scale = baseScale + amp * 0.85 * pSmooth;
+      x = interpolate(pSmooth, [0, 1], [-0.45, 0.45]);
+      y = interpolate(pSmooth, [0, 1], [0.85, -0.75]);
+    } else {
+      // 对角缓慢舒展拉镜
+      scale = baseScale + amp * 0.85 * (1 - pSmooth);
+      x = interpolate(pSmooth, [0, 1], [0.55, -0.55]);
+      y = interpolate(pSmooth, [0, 1], [-0.65, 0.65]);
+    }
   }
 
-  let jx = 0;
-  let jy = 0;
+  // 现实世界极轻微手持呼吸感，无尽网络则绝对冰冷机械精准
+  let jx = scene.world === "reality" && !scene.still ? Math.sin(frame * 0.045 + index) * 1.1 : 0;
+  let jy = scene.world === "reality" && !scene.still ? Math.cos(frame * 0.038 + index) * 0.8 : 0;
+
+  const pLin = interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
   if (scene.fx === "billboard_flicker") {
-    if (Math.abs(p - 0.28) < 0.025 || Math.abs(p - 0.68) < 0.028) {
-      jx = (frame % 2 === 0 ? 1 : -1) * 5.0;
+    if (Math.abs(pLin - 0.28) < 0.025 || Math.abs(pLin - 0.68) < 0.028) {
+      jx += (frame % 2 === 0 ? 1 : -1) * 5.0;
     }
   } else if (scene.fx === "drone_shake") {
-    jx = Math.sin(frame * 0.39) * 3.0 + Math.cos(frame * 0.67) * 1.4;
-    jy = Math.cos(frame * 0.47) * 2.0;
+    jx += Math.sin(frame * 0.39) * 3.0 + Math.cos(frame * 0.67) * 1.4;
+    jy += Math.cos(frame * 0.47) * 2.0;
   } else if (scene.fx === "red_alarm") {
     scale += 0.008 * Math.pow(0.5 + 0.5 * Math.sin(frame * 0.34), 2);
   }
@@ -462,6 +523,7 @@ export const ComicScene: React.FC<{
   const isCrossfade = scene.transitionIn === "crossfade" && prevImage && frame < 12;
   const incomingOp = isCrossfade ? interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" }) : 1;
   const lockFx = ["red_alarm", "green_flash", "memory_tree", "pupil_glow", "starmap"].includes(scene.fx);
+  const worldFilter = scene.world === "network" ? "contrast(1.03) saturate(0.96)" : "contrast(1.02)";
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg, overflow: "hidden" }}>
@@ -480,6 +542,7 @@ export const ComicScene: React.FC<{
               height: "100%",
               objectFit: "cover",
               transform: lockFx ? undefined : baseTransform,
+              filter: worldFilter,
             }}
           />
           {lockFx && (
@@ -487,19 +550,52 @@ export const ComicScene: React.FC<{
           )}
         </AbsoluteFill>
 
+        {/* 无尽网络专属：极微弱边缘 1px 临床冷色差 */}
+        {scene.world === "network" && (
+          <AbsoluteFill
+            style={{
+              opacity: 0.08,
+              mixBlendMode: "screen",
+              transform: "translateX(1.5px)",
+              pointerEvents: "none",
+            }}
+          >
+            <Img
+              src={shotUrl(scene.image)}
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                transform: baseTransform,
+                filter: "hue-rotate(175deg) saturate(1.8)",
+              }}
+            />
+          </AbsoluteFill>
+        )}
+
         {!lockFx && (
           <ShotFx fx={scene.fx} image={scene.image} frame={frame} durationInFrames={durationInFrames} baseTransform={baseTransform} />
         )}
 
         <AmbientParticles world={scene.world} frame={frame} seedOffset={index + 17} count={scene.fx === "memory_tree" ? 28 : 16} />
 
+        {/* 现实世界专属：35mm 动态胶片颗粒 */}
+        {scene.world === "reality" && <FilmGrainLayer frame={frame} />}
+
+        {/* 双世界光学暗角：现实偏暖锈压暗，网络偏冷银通透 */}
         <AbsoluteFill
           style={{
-            boxShadow: scene.world === "network" ? "inset 0 0 90px rgba(12,18,24,0.32)" : "inset 0 0 115px rgba(8,12,16,0.48)",
+            boxShadow:
+              scene.world === "network"
+                ? "inset 0 0 90px rgba(10,20,30,0.28)"
+                : "inset 0 0 130px rgba(10,8,6,0.52)",
             pointerEvents: "none",
           }}
         />
       </AbsoluteFill>
+
+      {/* 双世界画幅转换黑边 */}
+      <WorldLetterbox world={scene.world} prevWorld={prevWorld} frame={frame} />
 
       <TransitionOverlay
         transitionIn={scene.transitionIn}
@@ -509,8 +605,14 @@ export const ComicScene: React.FC<{
         image={scene.image}
       />
 
-      <LocationStamp tag={scene.locationTag} />
-      <SubtitleBand clauses={scene.clauses} />
+      {scene.chapterCard && <ChapterOverlay card={scene.chapterCard} />}
+
+      <LocationStamp
+        tag={scene.locationTag}
+        world={scene.world}
+        delayFrames={scene.chapterCard ? scene.chapterCard.frames || 48 : 0}
+      />
+      <SubtitleBand clauses={scene.clauses} world={scene.world} heroQuote={scene.heroQuote} />
     </AbsoluteFill>
   );
 };

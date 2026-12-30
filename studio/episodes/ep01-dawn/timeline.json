@@ -1,8 +1,9 @@
 {
   "fps": 30,
-  "openFrames": 120,
+  "introFrames": 360,
+  "openFrames": 105,
   "endFrames": 150,
-  "totalFrames": 31098,
+  "totalFrames": 31636,
   "masterAudio": "current/audio/master.mp3",
   "scenes": [
     {
@@ -14,26 +15,44 @@
       "locationTag": "2157 · 黎明  |  穹顶之外 · 荒原",
       "fx": "dust",
       "still": false,
-      "startFrame": 120,
-      "frames": 459,
+      "cam": {
+        "fromScale": 1.02,
+        "toScale": 1.11,
+        "fromX": -1.2,
+        "toX": 0.8,
+        "fromY": 0.5,
+        "toY": -0.3
+      },
+      "chapterCard": {
+        "numeral": "I",
+        "title": "地 面",
+        "subtitle": "穹顶之外的两百万原住民",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 465,
+      "frames": 506,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "公元二一五七年，黎明",
-          "startFrame": 14,
-          "endFrame": 113
+          "startFrame": 61,
+          "endFrame": 161,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "人类早就学会把意识从肉体里取出，存入云端",
-          "startFrame": 113,
-          "endFrame": 279
+          "startFrame": 161,
+          "endFrame": 327,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "而现实，成了一段被取消维护的旧程序",
-          "startFrame": 279,
-          "endFrame": 447
+          "startFrame": 327,
+          "endFrame": 495,
+          "hud": false
         }
       ]
     },
@@ -46,32 +65,39 @@
       "locationTag": "",
       "fx": "billboard_flicker",
       "still": false,
-      "startFrame": 579,
-      "frames": 408,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 971,
+      "frames": 407,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "沙丘里半埋的旧时代电子牌",
           "startFrame": 7,
-          "endFrame": 74
+          "endFrame": 74,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "还在一明一灭地闪着“上传意识",
           "startFrame": 74,
-          "endFrame": 175
+          "endFrame": 175,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "开启永恒幸福”",
           "startFrame": 175,
-          "endFrame": 264
+          "endFrame": 264,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "风一卷，彻底暗了下去",
           "startFrame": 264,
-          "endFrame": 396
+          "endFrame": 396,
+          "hud": false
         }
       ]
     },
@@ -84,20 +110,25 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 987,
-      "frames": 285,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 1378,
+      "frames": 284,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "百分之九十九的人走进了无尽网络",
           "startFrame": 4,
-          "endFrame": 104
+          "endFrame": 104,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "留在地面承受风沙与损耗的，只剩两百万原住民",
           "startFrame": 104,
-          "endFrame": 273
+          "endFrame": 273,
+          "hud": false
         }
       ]
     },
@@ -110,20 +141,25 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 1272,
-      "frames": 259,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 1662,
+      "frames": 258,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "他们未必更高尚——只是直到今天",
           "startFrame": 7,
-          "endFrame": 118
+          "endFrame": 118,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "仍有人不肯把天色交给系统代看",
           "startFrame": 118,
-          "endFrame": 247
+          "endFrame": 247,
+          "hud": false
         }
       ]
     },
@@ -136,32 +172,46 @@
       "locationTag": "清晨  |  曙光穹顶",
       "fx": "dust",
       "still": false,
-      "startFrame": 1531,
-      "frames": 517,
+      "cam": {
+        "fromScale": 1.09,
+        "toScale": 1.03,
+        "fromX": 0,
+        "toX": 0,
+        "fromY": 0.4,
+        "toY": -0.6
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 1920,
+      "frames": 542,
       "clauses": [
         {
           "speaker": "小女孩",
           "text": "妈妈，外面的天，真的有过蓝色吗？",
           "startFrame": 7,
-          "endFrame": 169
+          "endFrame": 169,
+          "hud": false
         },
         {
           "speaker": "母亲",
           "text": "有过，很久以前",
           "startFrame": 175,
-          "endFrame": 248
+          "endFrame": 248,
+          "hud": false
         },
         {
           "speaker": "小女孩",
           "text": "那我们为什么不去网络里看蓝天？",
           "startFrame": 254,
-          "endFrame": 380
+          "endFrame": 380,
+          "hud": false
         },
         {
           "speaker": "母亲",
           "text": "因为看到和拥有，不是一回事",
           "startFrame": 386,
-          "endFrame": 506
+          "endFrame": 506,
+          "hud": false
         }
       ]
     },
@@ -174,20 +224,25 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 2048,
-      "frames": 273,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2462,
+      "frames": 272,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "穹顶地底，修补者基地的闸门轰然抬起",
           "startFrame": 4,
-          "endFrame": 144
+          "endFrame": 144,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "油污与旧机械的热气扑面而来",
           "startFrame": 144,
-          "endFrame": 261
+          "endFrame": 261,
+          "hud": false
         }
       ]
     },
@@ -200,20 +255,25 @@
       "locationTag": "早晨  |  修补者基地 · 主工坊",
       "fx": "dust",
       "still": false,
-      "startFrame": 2321,
-      "frames": 232,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2734,
+      "frames": 231,
       "clauses": [
         {
           "speaker": "帕斯卡",
           "text": "M3短螺丝十二枚，长螺丝九枚，损耗件三枚",
           "startFrame": 4,
-          "endFrame": 165
+          "endFrame": 165,
+          "hud": false
         },
         {
           "speaker": "帕斯卡",
           "text": "建议回炉……",
           "startFrame": 165,
-          "endFrame": 220
+          "endFrame": 220,
+          "hud": false
         }
       ]
     },
@@ -226,26 +286,32 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 2553,
-      "frames": 363,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2965,
+      "frames": 356,
       "clauses": [
         {
           "speaker": "晨光",
           "text": "别建议了，回炉不起，坏的也得留着",
-          "startFrame": 4,
-          "endFrame": 116
+          "startFrame": 0,
+          "endFrame": 111,
+          "hud": false
         },
         {
           "speaker": "帕斯卡",
           "text": "按标准流程，不建议继续使用",
-          "startFrame": 122,
-          "endFrame": 234
+          "startFrame": 117,
+          "endFrame": 229,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "这里没标准流程，只有老汤姆流程",
-          "startFrame": 240,
-          "endFrame": 351
+          "startFrame": 235,
+          "endFrame": 345,
+          "hud": false
         }
       ]
     },
@@ -258,32 +324,39 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 2916,
-      "frames": 340,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 3321,
+      "frames": 333,
       "clauses": [
         {
           "speaker": "老汤姆",
           "text": "谁又在背后编排我？",
-          "startFrame": 4,
-          "endFrame": 46
+          "startFrame": 0,
+          "endFrame": 41,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "东三段循环泵中午前换轴，再拖两天",
-          "startFrame": 46,
-          "endFrame": 187
+          "startFrame": 41,
+          "endFrame": 183,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "东区得闻一礼拜厕所味",
-          "startFrame": 187,
-          "endFrame": 255
+          "startFrame": 183,
+          "endFrame": 251,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "外出队准备得怎么样？",
-          "startFrame": 255,
-          "endFrame": 328
+          "startFrame": 251,
+          "endFrame": 322,
+          "hud": false
         }
       ]
     },
@@ -296,32 +369,39 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 3256,
-      "frames": 386,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 3654,
+      "frames": 379,
       "clauses": [
         {
           "speaker": "晨光",
           "text": "北面工业废区有一批旧型量子散热芯片",
-          "startFrame": 4,
-          "endFrame": 105
+          "startFrame": 0,
+          "endFrame": 101,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "可能够我们撑三个月",
-          "startFrame": 105,
-          "endFrame": 176
+          "startFrame": 101,
+          "endFrame": 170,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "“可能”这词我不喜欢",
-          "startFrame": 182,
-          "endFrame": 235
+          "startFrame": 176,
+          "endFrame": 229,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "那就改成——不去，就肯定撑不过三个月",
-          "startFrame": 241,
-          "endFrame": 374
+          "startFrame": 235,
+          "endFrame": 368,
+          "hud": false
         }
       ]
     },
@@ -334,26 +414,32 @@
       "locationTag": "",
       "fx": "dust",
       "still": true,
-      "startFrame": 3642,
-      "frames": 266,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 4033,
+      "frames": 264,
       "clauses": [
         {
           "speaker": "晨光",
           "text": "汤姆叔，昨天偷渡商透了风",
           "startFrame": 7,
-          "endFrame": 85
+          "endFrame": 85,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "联邦最近不是在找物资",
           "startFrame": 85,
-          "endFrame": 162
+          "endFrame": 162,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "是在清扫地面异常接入点",
           "startFrame": 162,
-          "endFrame": 249
+          "endFrame": 249,
+          "hud": false
         }
       ]
     },
@@ -366,32 +452,39 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 3908,
-      "frames": 243,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 4297,
+      "frames": 232,
       "clauses": [
         {
           "speaker": "老汤姆",
           "text": "晨光，我问你。净水泵坏了怎么办？",
-          "startFrame": 4,
-          "endFrame": 119
+          "startFrame": 0,
+          "endFrame": 108,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "修",
-          "startFrame": 125,
-          "endFrame": 151
+          "startFrame": 114,
+          "endFrame": 141,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "孩子咳血了怎么办？",
-          "startFrame": 157,
-          "endFrame": 206
+          "startFrame": 147,
+          "endFrame": 196,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "救",
-          "startFrame": 212,
-          "endFrame": 232
+          "startFrame": 202,
+          "endFrame": 221,
+          "hud": false
         }
       ]
     },
@@ -404,20 +497,25 @@
       "locationTag": "",
       "fx": "dust",
       "still": true,
-      "startFrame": 4151,
-      "frames": 218,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 4529,
+      "frames": 233,
       "clauses": [
         {
           "speaker": "老汤姆",
           "text": "我们留在这儿，不是为了证明自己多硬气——",
-          "startFrame": 4,
-          "endFrame": 110
+          "startFrame": 0,
+          "endFrame": 105,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "是谁快掉下去，就先把谁接住",
-          "startFrame": 110,
-          "endFrame": 201
+          "startFrame": 105,
+          "endFrame": 195,
+          "hud": false
         }
       ]
     },
@@ -430,20 +528,25 @@
       "locationTag": "",
       "fx": "dust",
       "still": true,
-      "startFrame": 4369,
-      "frames": 185,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 4762,
+      "frames": 184,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "帕斯卡默默抬头",
           "startFrame": 7,
-          "endFrame": 49
+          "endFrame": 49,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "像把这句话录进了某个很深的地方",
           "startFrame": 49,
-          "endFrame": 168
+          "endFrame": 168,
+          "hud": false
         }
       ]
     },
@@ -456,32 +559,51 @@
       "locationTag": "同一时间  |  无尽网络 · 晴海湾",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 4554,
-      "frames": 494,
+      "cam": {
+        "fromScale": 1.04,
+        "toScale": 1.1,
+        "fromX": -1.8,
+        "toX": 1.8,
+        "fromY": 0,
+        "toY": 0
+      },
+      "chapterCard": {
+        "numeral": "II",
+        "title": "无 尽",
+        "subtitle": "百分之九十九的云端乐园",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 4946,
+      "frames": 541,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "而在同一秒的另一个世界",
-          "startFrame": 7,
-          "endFrame": 66
+          "startFrame": 55,
+          "endFrame": 114,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "晴海湾的晨光正像蜜一样流淌下来",
-          "startFrame": 66,
-          "endFrame": 194
+          "startFrame": 114,
+          "endFrame": 242,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "没有雾霾，没有锈蚀，没有呼吸的痛感——",
-          "startFrame": 194,
-          "endFrame": 354
+          "startFrame": 242,
+          "endFrame": 402,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "这里所有东西都正好，太正好了",
-          "startFrame": 354,
-          "endFrame": 482
+          "startFrame": 402,
+          "endFrame": 530,
+          "hud": false
         }
       ]
     },
@@ -494,32 +616,39 @@
       "locationTag": "林夏公寓",
       "fx": "mirror_lag",
       "still": true,
-      "startFrame": 5048,
-      "frames": 351,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 5487,
+      "frames": 349,
       "clauses": [
         {
           "speaker": "系统",
           "text": "林医生，您九点钟的客户已抵达知觉手术室",
           "startFrame": 7,
-          "endFrame": 113
+          "endFrame": 113,
+          "hud": true
         },
         {
           "speaker": "林夏",
           "text": "我马上到",
           "startFrame": 119,
-          "endFrame": 156
+          "endFrame": 156,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "她整好手套准备出门，玻璃里她的倒影",
           "startFrame": 162,
-          "endFrame": 264
+          "endFrame": 264,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "却慢了半拍才跟上",
           "startFrame": 264,
-          "endFrame": 334
+          "endFrame": 334,
+          "hud": false
         }
       ]
     },
@@ -532,32 +661,39 @@
       "locationTag": "无尽网络 · 知觉手术室",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 5399,
-      "frames": 280,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 5836,
+      "frames": 279,
       "clauses": [
         {
           "speaker": "霍恩",
           "text": "林医生，我不要疗养",
           "startFrame": 4,
-          "endFrame": 51
+          "endFrame": 51,
+          "hud": false
         },
         {
           "speaker": "霍恩",
           "text": "我要回到二十五岁第一次融资成功——",
           "startFrame": 51,
-          "endFrame": 146
+          "endFrame": 146,
+          "hud": false
         },
         {
           "speaker": "霍恩",
           "text": "那种全世界都信我会改变世界的感觉",
           "startFrame": 146,
-          "endFrame": 235
+          "endFrame": 235,
+          "hud": false
         },
         {
           "speaker": "霍恩",
           "text": "一点都不能少",
           "startFrame": 235,
-          "endFrame": 269
+          "endFrame": 269,
+          "hud": false
         }
       ]
     },
@@ -570,32 +706,39 @@
       "locationTag": "",
       "fx": "memory_tree",
       "still": false,
-      "startFrame": 5679,
-      "frames": 397,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6115,
+      "frames": 390,
       "clauses": [
         {
           "speaker": "林夏",
           "text": "辉煌可以重构，但情绪峰值一旦锁死",
-          "startFrame": 4,
-          "endFrame": 118
+          "startFrame": 0,
+          "endFrame": 114,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "您以后很难再获得新鲜满足感",
-          "startFrame": 118,
-          "endFrame": 224
+          "startFrame": 114,
+          "endFrame": 219,
+          "hud": false
         },
         {
           "speaker": "霍恩",
           "text": "我都活到九十九岁了，不需要新东西",
-          "startFrame": 230,
-          "endFrame": 316
+          "startFrame": 225,
+          "endFrame": 310,
+          "hud": false
         },
         {
           "speaker": "霍恩",
           "text": "只要最好的旧东西",
-          "startFrame": 316,
-          "endFrame": 385
+          "startFrame": 310,
+          "endFrame": 379,
+          "hud": false
         }
       ]
     },
@@ -608,32 +751,39 @@
       "locationTag": "",
       "fx": "pupil_glow",
       "still": false,
-      "startFrame": 6076,
-      "frames": 333,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6505,
+      "frames": 332,
       "clauses": [
         {
           "speaker": "林夏",
           "text": "目标情境载入",
           "startFrame": 4,
-          "endFrame": 44
+          "endFrame": 44,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "多巴胺阈值上调百分之十八",
           "startFrame": 44,
-          "endFrame": 128
+          "endFrame": 128,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "挫败感保留百分之七，痛觉回忆稀释——",
           "startFrame": 128,
-          "endFrame": 276
+          "endFrame": 276,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "青春体感重建",
           "startFrame": 276,
-          "endFrame": 322
+          "endFrame": 322,
+          "hud": false
         }
       ]
     },
@@ -646,20 +796,25 @@
       "locationTag": "",
       "fx": "memory_tree",
       "still": false,
-      "startFrame": 6409,
-      "frames": 114,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6837,
+      "frames": 113,
       "clauses": [
         {
           "speaker": "霍恩",
           "text": "就是这个……就是这个……",
           "startFrame": 7,
-          "endFrame": 68
+          "endFrame": 68,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "定型",
           "startFrame": 74,
-          "endFrame": 102
+          "endFrame": 102,
+          "hud": false
         }
       ]
     },
@@ -672,26 +827,32 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 6523,
-      "frames": 372,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6950,
+      "frames": 371,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "霍恩像二十五岁那样轻快离去",
           "startFrame": 8,
-          "endFrame": 95
+          "endFrame": 95,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "空荡的纯白手术室里，林夏低声对着空台开口",
           "startFrame": 95,
-          "endFrame": 274
+          "endFrame": 274,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "可那已经不是你了",
           "startFrame": 280,
-          "endFrame": 355
+          "endFrame": 355,
+          "hud": false
         }
       ]
     },
@@ -704,38 +865,46 @@
       "locationTag": "无尽网络 · 手术室后廊",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 6895,
-      "frames": 518,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 7321,
+      "frames": 506,
       "clauses": [
         {
           "speaker": "老妇人",
           "text": "那不是舒缓，那是删除！",
-          "startFrame": 4,
-          "endFrame": 83
+          "startFrame": 0,
+          "endFrame": 79,
+          "hud": false
         },
         {
           "speaker": "老妇人",
           "text": "我丈夫忘了我们的女儿！",
-          "startFrame": 83,
-          "endFrame": 150
+          "startFrame": 79,
+          "endFrame": 145,
+          "hud": false
         },
         {
           "speaker": "老妇人",
           "text": "上周他还记得她吹蜡烛闭眼许愿",
-          "startFrame": 150,
-          "endFrame": 264
+          "startFrame": 145,
+          "endFrame": 260,
+          "hud": false
         },
         {
           "speaker": "老妇人",
           "text": "昨天只记得自己喜欢蓝色！",
-          "startFrame": 264,
-          "endFrame": 358
+          "startFrame": 260,
+          "endFrame": 347,
+          "hud": false
         },
         {
           "speaker": "医监官",
           "text": "女士，联邦从不删除人格，只会优化负面负载",
-          "startFrame": 364,
-          "endFrame": 506
+          "startFrame": 353,
+          "endFrame": 495,
+          "hud": false
         }
       ]
     },
@@ -748,26 +917,32 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 7413,
-      "frames": 293,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 7827,
+      "frames": 285,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "林夏指尖微微收紧——",
-          "startFrame": 4,
-          "endFrame": 75
+          "startFrame": 0,
+          "endFrame": 71,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "她认得医监官胸前那枚二级徽章",
-          "startFrame": 75,
-          "endFrame": 194
+          "startFrame": 71,
+          "endFrame": 190,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "回收与安置委员会",
-          "startFrame": 194,
-          "endFrame": 276
+          "startFrame": 190,
+          "endFrame": 270,
+          "hud": false
         }
       ]
     },
@@ -780,20 +955,25 @@
       "locationTag": "",
       "fx": "overhead_beam",
       "still": true,
-      "startFrame": 7706,
-      "frames": 195,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 8112,
+      "frames": 194,
       "clauses": [
         {
           "speaker": "医监官",
           "text": "您现在感觉好多了，对吗？",
           "startFrame": 8,
-          "endFrame": 82
+          "endFrame": 82,
+          "hud": false
         },
         {
           "speaker": "老妇人",
           "text": "……我刚刚，在说什么来着？",
           "startFrame": 88,
-          "endFrame": 178
+          "endFrame": 178,
+          "hud": false
         }
       ]
     },
@@ -806,32 +986,39 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 7901,
-      "frames": 510,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 8306,
+      "frames": 509,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "老妇人温顺地随医监官走远",
           "startFrame": 7,
-          "endFrame": 89
+          "endFrame": 89,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏站在冰冷的长廊里浑身发冷——",
           "startFrame": 89,
-          "endFrame": 228
+          "endFrame": 228,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "这是她第一次怀疑，这个没有痛苦的世界",
           "startFrame": 228,
-          "endFrame": 345
+          "endFrame": 345,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "正在用“幸福”的名义把人一点点吃掉",
           "startFrame": 345,
-          "endFrame": 493
+          "endFrame": 493,
+          "hud": false
         }
       ]
     },
@@ -844,44 +1031,70 @@
       "locationTag": "上午  |  现实世界 · 北部工业废区",
       "fx": "dust",
       "still": false,
-      "startFrame": 8411,
-      "frames": 682,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 8815,
+      "frames": 439,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "同一片天空下的现实荒原",
-          "startFrame": 16,
-          "endFrame": 85
+          "startFrame": 15,
+          "endFrame": 83,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "北部工业废区黄沙翻卷",
-          "startFrame": 85,
-          "endFrame": 186
+          "startFrame": 83,
+          "endFrame": 184,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "晨光带队穿过塌陷的厂房",
-          "startFrame": 186,
-          "endFrame": 264
+          "startFrame": 184,
+          "endFrame": 262,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "从砂土里挖出一块崭新的联邦运输机蒙皮",
-          "startFrame": 264,
-          "endFrame": 430
-        },
+          "startFrame": 262,
+          "endFrame": 428,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s25a_2",
+      "image": "v6_s25a_2.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 9254,
+      "frames": 243,
+      "clauses": [
         {
           "speaker": "晨光",
           "text": "不是搜物资——他们在地面投了大机器",
-          "startFrame": 436,
-          "endFrame": 547
+          "startFrame": 0,
+          "endFrame": 111,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "顺着这排新履带痕迹找，前面一定有入口",
-          "startFrame": 547,
-          "endFrame": 670
+          "startFrame": 111,
+          "endFrame": 232,
+          "hud": false
         }
       ]
     },
@@ -894,32 +1107,56 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 9093,
-      "frames": 612,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 9497,
+      "frames": 415,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "半塌的冷库后方，晨光扒开厚沙",
           "startFrame": 4,
-          "endFrame": 107
+          "endFrame": 107,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "露出一块刻着联邦量子锁纹的金属舱盖",
           "startFrame": 107,
-          "endFrame": 246
+          "endFrame": 246,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "耳朵贴上去，地底传来低沉的机械轰鸣",
           "startFrame": 246,
-          "endFrame": 404
-        },
+          "endFrame": 404,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s25_2",
+      "image": "v6_s25_2.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 9912,
+      "frames": 199,
+      "clauses": [
         {
           "speaker": "晨光",
           "text": "下面还有大型装置在运转……拍照，记录坐标，别碰锁！",
-          "startFrame": 410,
-          "endFrame": 600
+          "startFrame": 0,
+          "endFrame": 188,
+          "hud": false
         }
       ]
     },
@@ -932,32 +1169,39 @@
       "locationTag": "",
       "fx": "drone_shake",
       "still": false,
-      "startFrame": 9705,
-      "frames": 300,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 10111,
+      "frames": 298,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "话音未落",
           "startFrame": 4,
-          "endFrame": 27
+          "endFrame": 27,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "天边三架黑色联邦侦察机像闻到血味的秃鹫",
           "startFrame": 27,
-          "endFrame": 190
+          "endFrame": 190,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "猛然扑出尘雾！",
           "startFrame": 190,
-          "endFrame": 259
+          "endFrame": 259,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "撤！",
           "startFrame": 265,
-          "endFrame": 288
+          "endFrame": 288,
+          "hud": false
         }
       ]
     },
@@ -970,26 +1214,32 @@
       "locationTag": "",
       "fx": "drone_shake",
       "still": false,
-      "startFrame": 10005,
-      "frames": 311,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 10409,
+      "frames": 310,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "探照光束死死扫过废墟断墙",
           "startFrame": 4,
-          "endFrame": 91
+          "endFrame": 91,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "晨光与队员紧贴残柱屏住呼吸",
           "startFrame": 91,
-          "endFrame": 207
+          "endFrame": 207,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "趁机摸出了电磁干扰弹",
           "startFrame": 207,
-          "endFrame": 299
+          "endFrame": 299,
+          "hud": false
         }
       ]
     },
@@ -1002,38 +1252,46 @@
       "locationTag": "",
       "fx": "drone_shake",
       "still": false,
-      "startFrame": 10316,
-      "frames": 499,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 10719,
+      "frames": 497,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "冷蓝电弧在半空骤然炸开",
           "startFrame": 4,
-          "endFrame": 100
+          "endFrame": 100,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "几人纵身扑进报废的地下运输管线",
           "startFrame": 100,
-          "endFrame": 214
+          "endFrame": 214,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "终于甩脱了追兵",
           "startFrame": 214,
-          "endFrame": 302
+          "endFrame": 302,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "联邦为了一个地下舱盖追成这样……说明下面的东西",
           "startFrame": 308,
-          "endFrame": 427
+          "endFrame": 427,
+          "hud": false
         },
         {
           "speaker": "晨光",
           "text": "比我们想的还重要",
           "startFrame": 427,
-          "endFrame": 487
+          "endFrame": 487,
+          "hud": false
         }
       ]
     },
@@ -1046,32 +1304,39 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 10815,
-      "frames": 405,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 11216,
+      "frames": 404,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "黄昏时分",
           "startFrame": 7,
-          "endFrame": 32
+          "endFrame": 32,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "满身砂土的小队终于沿着暗道摸回穹顶外缘",
           "startFrame": 32,
-          "endFrame": 186
+          "endFrame": 186,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "等夜幕彻底落下，穹顶上方的人造光层",
           "startFrame": 186,
-          "endFrame": 307
+          "endFrame": 307,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "调成了温柔的深蓝色",
           "startFrame": 307,
-          "endFrame": 393
+          "endFrame": 393,
+          "hud": false
         }
       ]
     },
@@ -1084,38 +1349,63 @@
       "locationTag": "夜晚  |  曙光穹顶 · 中央广场",
       "fx": "starmap",
       "still": false,
-      "startFrame": 11220,
-      "frames": 688,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 11620,
+      "frames": 352,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "每周的这一晚",
-          "startFrame": 16,
-          "endFrame": 49
+          "startFrame": 15,
+          "endFrame": 48,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "老汤姆总会搬出吱呀作响的老式投影仪",
-          "startFrame": 49,
-          "endFrame": 168
+          "startFrame": 48,
+          "endFrame": 166,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "给孩子们放一幅现实里早已被污染遮蔽的星图",
-          "startFrame": 168,
-          "endFrame": 343
-        },
+          "startFrame": 166,
+          "endFrame": 341,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s27a_2",
+      "image": "v6_s27a_2.jpg",
+      "world": "reality",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "starmap",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 11972,
+      "frames": 339,
+      "clauses": [
         {
           "speaker": "阿轩",
           "text": "汤姆叔，网络里也有星星，比这个亮一万倍",
-          "startFrame": 349,
-          "endFrame": 556
+          "startFrame": 1,
+          "endFrame": 209,
+          "hud": false
         },
         {
           "speaker": "阿轩",
           "text": "为什么还要记真的呀？",
-          "startFrame": 556,
-          "endFrame": 676
+          "startFrame": 209,
+          "endFrame": 329,
+          "hud": false
         }
       ]
     },
@@ -1128,38 +1418,46 @@
       "locationTag": "",
       "fx": "starmap",
       "still": false,
-      "startFrame": 11908,
-      "frames": 533,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 12311,
+      "frames": 532,
       "clauses": [
         {
           "speaker": "老汤姆",
           "text": "因为亮和真，不是一回事",
           "startFrame": 7,
-          "endFrame": 70
+          "endFrame": 70,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "真的东西会坏、会变、会让你失望——",
           "startFrame": 70,
-          "endFrame": 221
+          "endFrame": 221,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "可也正因为会失去，才值得你记住",
           "startFrame": 221,
-          "endFrame": 320
+          "endFrame": 320,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "总得有人留在这边，替那些回不来的人记住",
           "startFrame": 326,
-          "endFrame": 441
+          "endFrame": 441,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "他们最开始为什么要活着",
           "startFrame": 441,
-          "endFrame": 521
+          "endFrame": 521,
+          "hud": false
         }
       ]
     },
@@ -1172,32 +1470,39 @@
       "locationTag": "",
       "fx": "dust",
       "still": true,
-      "startFrame": 12441,
-      "frames": 365,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 12843,
+      "frames": 364,
       "clauses": [
         {
           "speaker": "帕斯卡",
           "text": "如果一个人的记忆被改掉了",
           "startFrame": 7,
-          "endFrame": 66
+          "endFrame": 66,
+          "hud": false
         },
         {
           "speaker": "帕斯卡",
           "text": "那他还算原来那个人吗？",
           "startFrame": 66,
-          "endFrame": 138
+          "endFrame": 138,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "连自己为什么爱过",
           "startFrame": 144,
-          "endFrame": 193
+          "endFrame": 193,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "怕过都被改没了……那他至少，不再完整了",
           "startFrame": 193,
-          "endFrame": 348
+          "endFrame": 348,
+          "hud": false
         }
       ]
     },
@@ -1210,20 +1515,25 @@
       "locationTag": "",
       "fx": "starmap",
       "still": true,
-      "startFrame": 12806,
-      "frames": 279,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 13207,
+      "frames": 277,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "穹顶模拟出的深蓝夜空静静罩在众人头顶",
           "startFrame": 7,
-          "endFrame": 140
+          "endFrame": 140,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "孩子们仰望着那些早已看不见的星",
           "startFrame": 140,
-          "endFrame": 262
+          "endFrame": 262,
+          "hud": false
         }
       ]
     },
@@ -1236,56 +1546,84 @@
       "locationTag": "同夜  |  无尽网络 · 联邦中枢",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 13085,
-      "frames": 804,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 13484,
+      "frames": 548,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "就在同一夜，无尽网络最深处的黑银大厅里",
           "startFrame": 7,
-          "endFrame": 133
+          "endFrame": 133,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "一份关于情绪异常的密报，正被呈上高位",
           "startFrame": 133,
-          "endFrame": 285
+          "endFrame": 285,
+          "hud": false
         },
         {
           "speaker": "医监官",
           "text": "对象B-731已平复",
           "startFrame": 291,
-          "endFrame": 380
+          "endFrame": 380,
+          "hud": false
         },
         {
           "speaker": "医监官",
           "text": "她今早前往投诉区时",
           "startFrame": 380,
-          "endFrame": 440
+          "endFrame": 440,
+          "hud": false
         },
         {
           "speaker": "医监官",
           "text": "曾与意识雕刻师林夏同处一条走廊",
           "startFrame": 440,
-          "endFrame": 537
-        },
+          "endFrame": 537,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s29_2",
+      "image": "v6_s29_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14032,
+      "frames": 258,
+      "clauses": [
         {
           "speaker": "联邦中枢",
           "text": "林夏？",
-          "startFrame": 543,
-          "endFrame": 555
+          "startFrame": 0,
+          "endFrame": 12,
+          "hud": true
         },
         {
           "speaker": "联邦中枢",
           "text": "近三月两次拒绝晋升",
-          "startFrame": 555,
-          "endFrame": 631
+          "startFrame": 12,
+          "endFrame": 88,
+          "hud": true
         },
         {
           "speaker": "联邦中枢",
           "text": "也未做情绪优化……继续观察，别打草惊蛇",
-          "startFrame": 631,
-          "endFrame": 792
+          "startFrame": 88,
+          "endFrame": 247,
+          "hud": true
         }
       ]
     },
@@ -1298,20 +1636,25 @@
       "locationTag": "",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 13889,
-      "frames": 239,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14290,
+      "frames": 238,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "林夏的名字",
           "startFrame": 4,
-          "endFrame": 37
+          "endFrame": 37,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "在冷蓝色监控框里被无声打上了重点观察标记",
           "startFrame": 37,
-          "endFrame": 227
+          "endFrame": 227,
+          "hud": false
         }
       ]
     },
@@ -1324,32 +1667,39 @@
       "locationTag": "深夜  |  修补者基地 · 老汤姆隔间",
       "fx": "dust",
       "still": false,
-      "startFrame": 14128,
-      "frames": 534,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14528,
+      "frames": 533,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "同一夜的地底深处，老汤姆反锁隔间门",
           "startFrame": 7,
-          "endFrame": 120
+          "endFrame": 120,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "点开了加密硬盘里的“陈博士备忘录”",
           "startFrame": 120,
-          "endFrame": 233
+          "endFrame": 233,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "老式终端卡顿着，亮起一张熟悉而憔悴的脸",
           "startFrame": 233,
-          "endFrame": 426
+          "endFrame": 426,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "陈，你最好别真把那玩意留下来了……",
           "startFrame": 432,
-          "endFrame": 523
+          "endFrame": 523,
+          "hud": false
         }
       ]
     },
@@ -1362,32 +1712,39 @@
       "locationTag": "",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 14662,
-      "frames": 593,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 15061,
+      "frames": 592,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "视频已被损毁无声",
           "startFrame": 4,
-          "endFrame": 63
+          "endFrame": 63,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "老汤姆又点开同目录下标注“二一零二年十一月十七日”的古老录音",
           "startFrame": 63,
-          "endFrame": 333
+          "endFrame": 333,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "汤姆，第一代上传协议不是把人送去永生——",
           "startFrame": 339,
-          "endFrame": 477
+          "endFrame": 477,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "它只是把人压缩成系统更容易管理的样子",
           "startFrame": 477,
-          "endFrame": 581
+          "endFrame": 581,
+          "hud": false
         }
       ]
     },
@@ -1400,44 +1757,70 @@
       "locationTag": "",
       "fx": "dust",
       "still": true,
-      "startFrame": 15255,
-      "frames": 795,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 15653,
+      "frames": 403,
       "clauses": [
         {
           "speaker": "玛莎",
           "text": "守诚，别总把未来想得那么坏",
           "startFrame": 7,
-          "endFrame": 93
+          "endFrame": 93,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "玛莎，如果有一天你忘了为什么爱一个人",
           "startFrame": 99,
-          "endFrame": 234
+          "endFrame": 234,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "那不是释怀，是系统替你决定了它不重要",
           "startFrame": 234,
-          "endFrame": 387
-        },
+          "endFrame": 387,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s32_2",
+      "image": "v6_s32_2.jpg",
+      "world": "reality",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": true,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 16056,
+      "frames": 433,
+      "clauses": [
         {
           "speaker": "旁白",
           "text": "那是老汤姆四十年前上传意识的妻子玛莎的声音",
-          "startFrame": 393,
-          "endFrame": 535
+          "startFrame": 7,
+          "endFrame": 149,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "他眼眶微红，伸手轻轻触碰墙上泛黄的旧照",
-          "startFrame": 535,
-          "endFrame": 703
+          "startFrame": 149,
+          "endFrame": 317,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "所以你后来才变成那样……",
-          "startFrame": 709,
-          "endFrame": 778
+          "startFrame": 323,
+          "endFrame": 392,
+          "hud": false
         }
       ]
     },
@@ -1450,32 +1833,39 @@
       "locationTag": "",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 16050,
-      "frames": 515,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 16489,
+      "frames": 514,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "录音骤然截断，老汤姆把屏幕上的闪烁坐标放大",
           "startFrame": 4,
-          "endFrame": 153
+          "endFrame": 153,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "底端只剩一行小字：如果曙光穹顶还在",
           "startFrame": 153,
-          "endFrame": 313
+          "endFrame": 313,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "去找汤姆",
           "startFrame": 313,
-          "endFrame": 363
+          "endFrame": 363,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "行，我等了这么多年，不差把真相等到头",
           "startFrame": 369,
-          "endFrame": 503
+          "endFrame": 503,
+          "hud": false
         }
       ]
     },
@@ -1488,32 +1878,39 @@
       "locationTag": "修补者基地 · 主工坊",
       "fx": "dust",
       "still": false,
-      "startFrame": 16565,
-      "frames": 426,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 17003,
+      "frames": 425,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "老汤姆推开隔间门",
           "startFrame": 4,
-          "endFrame": 51
+          "endFrame": 51,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "迎面撞上满身尘土归来的晨光小队",
           "startFrame": 51,
-          "endFrame": 169
+          "endFrame": 169,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "确认众人无恙，他立刻伸手接过了记录晶片",
           "startFrame": 169,
-          "endFrame": 325
+          "endFrame": 325,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "把今天拍到的坐标，投到台面上",
           "startFrame": 331,
-          "endFrame": 415
+          "endFrame": 415,
+          "hud": false
         }
       ]
     },
@@ -1526,38 +1923,63 @@
       "locationTag": "",
       "fx": "dust",
       "still": false,
-      "startFrame": 16991,
-      "frames": 619,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 17428,
+      "frames": 344,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "老汤姆把陈博士三年前遗留的坐标与晨光带回的废区坐标叠在一起—",
           "startFrame": 4,
-          "endFrame": 220
+          "endFrame": 220,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "—光影交汇，百分百重合",
           "startFrame": 220,
-          "endFrame": 333
-        },
+          "endFrame": 333,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s41_2",
+      "image": "v6_s41_2.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 17772,
+      "frames": 277,
+      "clauses": [
         {
           "speaker": "晨光",
           "text": "是同一个地方？林夏她爸留的？里面到底是什么？",
-          "startFrame": 339,
-          "endFrame": 477
+          "startFrame": 0,
+          "endFrame": 136,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "要么是答案",
-          "startFrame": 483,
-          "endFrame": 506
+          "startFrame": 142,
+          "endFrame": 165,
+          "hud": false
         },
         {
           "speaker": "老汤姆",
           "text": "要么是足够让所有人都没法再装睡的东西",
-          "startFrame": 506,
-          "endFrame": 607
+          "startFrame": 165,
+          "endFrame": 266,
+          "hud": false
         }
       ]
     },
@@ -1570,26 +1992,32 @@
       "locationTag": "同一夜  |  无尽网络 · 林夏公寓",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 17610,
-      "frames": 382,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 18049,
+      "frames": 379,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "云端之上，陈守诚的女儿",
-          "startFrame": 16,
-          "endFrame": 96
+          "startFrame": 15,
+          "endFrame": 94,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "这一夜罕见地没有接下一单手术",
-          "startFrame": 96,
-          "endFrame": 199
+          "startFrame": 94,
+          "endFrame": 198,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "白天那道落下的白光，一遍遍在她脑海里重放",
-          "startFrame": 199,
-          "endFrame": 365
+          "startFrame": 198,
+          "endFrame": 363,
+          "hud": false
         }
       ]
     },
@@ -1602,44 +2030,70 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 17992,
-      "frames": 713,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 18428,
+      "frames": 352,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "她打开个人终端",
           "startFrame": 4,
-          "endFrame": 46
+          "endFrame": 46,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "键入“回收与安置委员会”和“记忆柔化”",
           "startFrame": 46,
-          "endFrame": 188
+          "endFrame": 188,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "屏幕上统统弹出刺眼的权限驳回",
           "startFrame": 188,
-          "endFrame": 342
-        },
+          "endFrame": 342,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s33_2",
+      "image": "v6_s33_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 18780,
+      "frames": 363,
+      "clauses": [
         {
           "speaker": "旁白",
           "text": "林夏抿紧唇，输入了“陈博士”",
-          "startFrame": 348,
-          "endFrame": 437
+          "startFrame": 0,
+          "endFrame": 89,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "公开档案冷冰冰写着：陈守诚",
-          "startFrame": 437,
-          "endFrame": 567
+          "startFrame": 89,
+          "endFrame": 219,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "三年前因系统事故殉职",
-          "startFrame": 567,
-          "endFrame": 701
+          "startFrame": 219,
+          "endFrame": 352,
+          "hud": false
         }
       ]
     },
@@ -1652,20 +2106,25 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 18705,
-      "frames": 276,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 19143,
+      "frames": 275,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "她眼底像有冰裂开，关掉终端",
           "startFrame": 7,
-          "endFrame": 112
+          "endFrame": 112,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "独自走向公寓最深处那扇很少开启的暗门",
           "startFrame": 112,
-          "endFrame": 264
+          "endFrame": 264,
+          "hud": false
         }
       ]
     },
@@ -1678,32 +2137,39 @@
       "locationTag": "林夏私人记忆室",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 18981,
-      "frames": 479,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 19418,
+      "frames": 477,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "那是一间她私藏的记忆室，没有奢华布景",
           "startFrame": 7,
-          "endFrame": 132
+          "endFrame": 132,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "只有一段偏暗发黄的旧厨房晚餐影像——",
           "startFrame": 132,
-          "endFrame": 291
+          "endFrame": 291,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "那种不够完美的亮度",
           "startFrame": 291,
-          "endFrame": 367
+          "endFrame": 367,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "在无尽网络里反而格外刺眼",
           "startFrame": 367,
-          "endFrame": 467
+          "endFrame": 467,
+          "hud": false
         }
       ]
     },
@@ -1716,32 +2182,39 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 19460,
-      "frames": 457,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 19895,
+      "frames": 455,
       "clauses": [
         {
           "speaker": "少女林夏",
           "text": "爸爸，为什么你总说上传有风险？",
           "startFrame": 7,
-          "endFrame": 86
+          "endFrame": 86,
+          "hud": false
         },
         {
           "speaker": "少女林夏",
           "text": "老师都说，意识数字化是人类文明的新边疆",
           "startFrame": 86,
-          "endFrame": 217
+          "endFrame": 217,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "夏夏，所有技术最后只回答一个问题",
           "startFrame": 223,
-          "endFrame": 317
+          "endFrame": 317,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "它让人更自由，还是更方便被关起来？",
           "startFrame": 317,
-          "endFrame": 445
+          "endFrame": 445,
+          "hud": false
         }
       ]
     },
@@ -1754,44 +2227,70 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 19917,
-      "frames": 668,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 20350,
+      "frames": 236,
       "clauses": [
         {
           "speaker": "陈博士",
           "text": "边疆从来不只是机会，边疆也意味着",
           "startFrame": 7,
-          "endFrame": 119
+          "endFrame": 119,
+          "hud": false
         },
         {
           "speaker": "陈博士",
           "text": "人一不小心就会把自己走丢",
           "startFrame": 119,
-          "endFrame": 221
-        },
+          "endFrame": 221,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s35_2",
+      "image": "v6_s35_2.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": true,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 20586,
+      "frames": 471,
+      "clauses": [
         {
           "speaker": "旁白",
           "text": "影像定格熄灭，房间重新暗了下来",
-          "startFrame": 227,
-          "endFrame": 344
+          "startFrame": 7,
+          "endFrame": 124,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "成年后的林夏忽然明白",
-          "startFrame": 344,
-          "endFrame": 412
+          "startFrame": 124,
+          "endFrame": 193,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "父亲早就看见了这套系统的另一面",
-          "startFrame": 412,
-          "endFrame": 519
+          "startFrame": 193,
+          "endFrame": 300,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "爸……你到底把自己埋进了哪里？",
-          "startFrame": 525,
-          "endFrame": 651
+          "startFrame": 306,
+          "endFrame": 432,
+          "hud": false
         }
       ]
     },
@@ -1804,50 +2303,82 @@
       "locationTag": "深夜  |  无尽网络 · 幸福维护中心",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 20585,
-      "frames": 725,
+      "cam": null,
+      "chapterCard": {
+        "numeral": "III",
+        "title": "裂 缝",
+        "subtitle": "当幸福开始需要被维持",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 21057,
+      "frames": 534,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "她决定不再等系统的答案",
-          "startFrame": 16,
-          "endFrame": 81
+          "startFrame": 63,
+          "endFrame": 128,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "换下雕刻师白袍",
-          "startFrame": 81,
-          "endFrame": 141
+          "startFrame": 128,
+          "endFrame": 187,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏来到白天老妇人被带走的地方——",
-          "startFrame": 141,
-          "endFrame": 271
+          "startFrame": 187,
+          "endFrame": 318,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "幸福维护中心",
-          "startFrame": 271,
-          "endFrame": 320
+          "startFrame": 318,
+          "endFrame": 366,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "我找今早送来的那位老妇人，灰发，穿蓝色披肩",
-          "startFrame": 326,
-          "endFrame": 477
-        },
+          "startFrame": 372,
+          "endFrame": 523,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s36a_2",
+      "image": "v6_s36a_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 21591,
+      "frames": 239,
+      "clauses": [
         {
           "speaker": "前台服务者",
           "text": "抱歉女士，我们不能泄露用户隐私",
-          "startFrame": 483,
-          "endFrame": 567
+          "startFrame": 0,
+          "endFrame": 84,
+          "hud": false
         },
         {
           "speaker": "前台服务者",
           "text": "若您压力增高，可免费为您做幸福指数校正",
-          "startFrame": 567,
-          "endFrame": 713
+          "startFrame": 84,
+          "endFrame": 229,
+          "hud": false
         }
       ]
     },
@@ -1860,26 +2391,32 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 21310,
-      "frames": 392,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 21830,
+      "frames": 390,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "服务者微笑着挪步挡住走廊",
           "startFrame": 4,
-          "endFrame": 85
+          "endFrame": 85,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "可林夏已经透过半开的门缝看见——",
           "startFrame": 85,
-          "endFrame": 203
+          "endFrame": 203,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "一排排静止的人坐在白椅上，额角连着细密光纤",
           "startFrame": 203,
-          "endFrame": 380
+          "endFrame": 380,
+          "hud": false
         }
       ]
     },
@@ -1892,44 +2429,70 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 21702,
-      "frames": 676,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 22220,
+      "frames": 329,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "她冷声拒绝，刚迈出侧门",
           "startFrame": 4,
-          "endFrame": 72
+          "endFrame": 72,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "背后一位被推出来的轮椅老人忽然死死攥住扶手",
           "startFrame": 72,
-          "endFrame": 230
+          "endFrame": 230,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "压低声音叫住了她",
           "startFrame": 230,
-          "endFrame": 314
-        },
+          "endFrame": 314,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s37_2",
+      "image": "v6_s37_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 22549,
+      "frames": 344,
+      "clauses": [
         {
           "speaker": "轮椅老人",
           "text": "林医生……你是陈博士的女儿吧？",
-          "startFrame": 320,
-          "endFrame": 420
+          "startFrame": 0,
+          "endFrame": 100,
+          "hud": false
         },
         {
           "speaker": "轮椅老人",
           "text": "别相信联邦的幸福！",
-          "startFrame": 420,
-          "endFrame": 505
+          "startFrame": 100,
+          "endFrame": 185,
+          "hud": false
         },
         {
           "speaker": "轮椅老人",
           "text": "他们不是在照顾我们，他们在磨平我们——",
-          "startFrame": 505,
-          "endFrame": 659
+          "startFrame": 185,
+          "endFrame": 333,
+          "hud": false
         }
       ]
     },
@@ -1942,44 +2505,53 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 22378,
-      "frames": 560,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 22893,
+      "frames": 559,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "护理员手腕一翻",
           "startFrame": 4,
-          "endFrame": 48
+          "endFrame": 48,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "一枚冷白光针瞬间扎入老人颈侧",
           "startFrame": 48,
-          "endFrame": 164
+          "endFrame": 164,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "眼中的清明像灯一样被当场掐灭",
           "startFrame": 164,
-          "endFrame": 299
+          "endFrame": 299,
+          "hud": false
         },
         {
           "speaker": "护理员",
           "text": "抱歉，用户偶发认知紊乱",
           "startFrame": 305,
-          "endFrame": 379
+          "endFrame": 379,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏僵在原地，一句话都没说",
           "startFrame": 385,
-          "endFrame": 468
+          "endFrame": 468,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "指尖却止不住地发抖",
           "startFrame": 468,
-          "endFrame": 548
+          "endFrame": 548,
+          "hud": false
         }
       ]
     },
@@ -1992,32 +2564,39 @@
       "locationTag": "次日夜  |  无尽网络 · 联邦创作层礼堂",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 22938,
-      "frames": 515,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 23452,
+      "frames": 512,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "还没等她从寒意里缓过神",
-          "startFrame": 16,
-          "endFrame": 79
+          "startFrame": 15,
+          "endFrame": 77,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "一纸临时表彰通知已经发到终端——",
-          "startFrame": 79,
-          "endFrame": 208
+          "startFrame": 77,
+          "endFrame": 206,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "联邦仿佛急着把她重新按回最光鲜的位置上",
-          "startFrame": 208,
-          "endFrame": 365
+          "startFrame": 206,
+          "endFrame": 364,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏扣好白领，走进了掌声如潮的大礼堂",
-          "startFrame": 365,
-          "endFrame": 503
+          "startFrame": 364,
+          "endFrame": 501,
+          "hud": false
         }
       ]
     },
@@ -2030,26 +2609,32 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 23453,
-      "frames": 306,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 23964,
+      "frames": 305,
       "clauses": [
         {
           "speaker": "主持人",
           "text": "本季度最受用户信赖的意识雕刻师——林夏！",
           "startFrame": 7,
-          "endFrame": 132
+          "endFrame": 132,
+          "hud": false
         },
         {
           "speaker": "主持人",
           "text": "请问您如何理解幸福？",
           "startFrame": 132,
-          "endFrame": 196
+          "endFrame": 196,
+          "hud": false
         },
         {
           "speaker": "林夏",
           "text": "幸福，应该是一种选择",
           "startFrame": 202,
-          "endFrame": 294
+          "endFrame": 294,
+          "hud": false
         }
       ]
     },
@@ -2062,32 +2647,39 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 23759,
-      "frames": 490,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 24269,
+      "frames": 483,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "主持人微怔着圆场，台下响起整齐而空洞的掌声",
-          "startFrame": 4,
-          "endFrame": 146
+          "startFrame": 0,
+          "endFrame": 141,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏的目光却越过人群，锁死在礼堂尽头——",
-          "startFrame": 146,
-          "endFrame": 317
+          "startFrame": 141,
+          "endFrame": 313,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "两名黑衣卫兵胸前的徽章",
-          "startFrame": 317,
-          "endFrame": 387
+          "startFrame": 313,
+          "endFrame": 383,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "与回收委员会一模一样",
-          "startFrame": 387,
-          "endFrame": 478
+          "startFrame": 383,
+          "endFrame": 472,
+          "hud": false
         }
       ]
     },
@@ -2100,50 +2692,77 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 24249,
-      "frames": 692,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 24752,
+      "frames": 510,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "散场边廊，创作层主管笑着拦住她",
           "startFrame": 4,
-          "endFrame": 119
+          "endFrame": 119,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "主动递出委员会的深层权限邀请",
           "startFrame": 119,
-          "endFrame": 236
+          "endFrame": 236,
+          "hud": false
         },
         {
           "speaker": "主管",
           "text": "林医生，你已经两次拒绝晋升",
           "startFrame": 242,
-          "endFrame": 324
+          "endFrame": 324,
+          "hud": false
         },
         {
           "speaker": "主管",
           "text": "有些人适合安抚个体",
           "startFrame": 324,
-          "endFrame": 386
+          "endFrame": 386,
+          "hud": false
         },
         {
           "speaker": "主管",
           "text": "你属于参与人类未来设计的那一类",
           "startFrame": 386,
-          "endFrame": 499
-        },
+          "endFrame": 499,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s43b_2",
+      "image": "v6_s43b_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 25262,
+      "frames": 184,
+      "clauses": [
         {
           "speaker": "林夏",
           "text": "我更适合现在的岗位",
-          "startFrame": 505,
-          "endFrame": 569
+          "startFrame": 0,
+          "endFrame": 62,
+          "hud": false
         },
         {
           "speaker": "主管",
           "text": "希望你能保持这份优秀，别被无意义的信息污染",
-          "startFrame": 575,
-          "endFrame": 680
+          "startFrame": 68,
+          "endFrame": 173,
+          "hud": false
         }
       ]
     },
@@ -2156,50 +2775,77 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": false,
-      "startFrame": 24941,
-      "frames": 689,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 25446,
+      "frames": 272,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "主管转身离去",
           "startFrame": 4,
-          "endFrame": 43
+          "endFrame": 43,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "同级雕刻师周芮忽然从侧门追了出来",
           "startFrame": 43,
-          "endFrame": 155
+          "endFrame": 155,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "确认没有监听球才压低声音",
           "startFrame": 155,
-          "endFrame": 261
-        },
+          "endFrame": 261,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s44_2",
+      "image": "v6_s44_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 25718,
+      "frames": 419,
+      "clauses": [
         {
           "speaker": "周芮",
           "text": "你刚刚不该那样回答",
-          "startFrame": 267,
-          "endFrame": 320
+          "startFrame": 0,
+          "endFrame": 52,
+          "hud": false
         },
         {
           "speaker": "周芮",
           "text": "前个月有个质疑柔化阈值的师傅",
-          "startFrame": 320,
-          "endFrame": 438
+          "startFrame": 52,
+          "endFrame": 170,
+          "hud": false
         },
         {
           "speaker": "周芮",
           "text": "第二天就被调去深层疗养区了",
-          "startFrame": 438,
-          "endFrame": 526
+          "startFrame": 170,
+          "endFrame": 259,
+          "hud": false
         },
         {
           "speaker": "周芮",
           "text": "在这里，优秀是护身符，但也可能是照妖镜",
-          "startFrame": 526,
-          "endFrame": 677
+          "startFrame": 259,
+          "endFrame": 408,
+          "hud": false
         }
       ]
     },
@@ -2212,32 +2858,39 @@
       "locationTag": "",
       "fx": "net_sparks",
       "still": true,
-      "startFrame": 25630,
-      "frames": 430,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 26137,
+      "frames": 428,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "周芮匆匆走远",
           "startFrame": 7,
-          "endFrame": 51
+          "endFrame": 51,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "空荡的礼堂里，林夏抬头望着冰冷的聚光灯",
           "startFrame": 51,
-          "endFrame": 186
+          "endFrame": 186,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "忽然觉得，这个世界给她的所有嘉奖",
           "startFrame": 186,
-          "endFrame": 316
+          "endFrame": 316,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "越来越像一场温柔的圈养",
           "startFrame": 316,
-          "endFrame": 413
+          "endFrame": 413,
+          "hud": false
         }
       ]
     },
@@ -2250,20 +2903,25 @@
       "locationTag": "同夜  |  无尽网络 · 委员会密室",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 26060,
-      "frames": 339,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 26565,
+      "frames": 338,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "同一时刻，在一间完全封闭的黑室里",
           "startFrame": 4,
-          "endFrame": 103
+          "endFrame": 103,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "三层环形屏幕同时亮着林夏的特写与地面异常坐标",
           "startFrame": 103,
-          "endFrame": 327
+          "endFrame": 327,
+          "hud": false
         }
       ]
     },
@@ -2276,38 +2934,63 @@
       "locationTag": "",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 26399,
-      "frames": 719,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 26903,
+      "frames": 233,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "阴影中的主座女人抬手划过她精确到令人发冷的生命曲线",
           "startFrame": 4,
-          "endFrame": 222
-        },
+          "endFrame": 222,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s45b_2",
+      "image": "v6_s45b_2.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 27136,
+      "frames": 488,
+      "clauses": [
         {
           "speaker": "委员会",
           "text": "她今天接触了回收现场，还查了受限词",
-          "startFrame": 228,
-          "endFrame": 352
+          "startFrame": 0,
+          "endFrame": 124,
+          "hud": false
         },
         {
           "speaker": "委员会",
           "text": "可正因为她是陈守诚的女儿",
-          "startFrame": 352,
-          "endFrame": 449
+          "startFrame": 124,
+          "endFrame": 221,
+          "hud": false
         },
         {
           "speaker": "委员会",
           "text": "她才更有资格理解那项计划——前提是",
-          "startFrame": 449,
-          "endFrame": 601
+          "startFrame": 221,
+          "endFrame": 373,
+          "hud": false
         },
         {
           "speaker": "委员会",
           "text": "我们比真相更快到达她",
-          "startFrame": 601,
-          "endFrame": 707
+          "startFrame": 373,
+          "endFrame": 478,
+          "hud": false
         }
       ]
     },
@@ -2320,44 +3003,70 @@
       "locationTag": "",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 27118,
-      "frames": 700,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 27624,
+      "frames": 402,
       "clauses": [
         {
           "speaker": "委员会",
           "text": "切断外部通路，继续清扫地面旧链路",
           "startFrame": 4,
-          "endFrame": 128
+          "endFrame": 128,
+          "hud": false
         },
         {
           "speaker": "委员会",
           "text": "至于林夏，如果她开始寻找答案",
           "startFrame": 128,
-          "endFrame": 271
+          "endFrame": 271,
+          "hud": false
         },
         {
           "speaker": "委员会",
           "text": "就让她找到我们允许看到的那部分",
           "startFrame": 271,
-          "endFrame": 391
-        },
+          "endFrame": 391,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s46_2",
+      "image": "v6_s46_2.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 28026,
+      "frames": 314,
+      "clauses": [
         {
           "speaker": "旁白",
           "text": "所有屏幕熄灭前",
-          "startFrame": 397,
-          "endFrame": 433
+          "startFrame": 7,
+          "endFrame": 44,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "黑桌倒影里短暂亮起一行冰冷编号——",
-          "startFrame": 433,
-          "endFrame": 594
+          "startFrame": 44,
+          "endFrame": 205,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "终产者计划，预启动阶段",
-          "startFrame": 594,
-          "endFrame": 688
+          "startFrame": 205,
+          "endFrame": 298,
+          "hud": false
         }
       ]
     },
@@ -2370,26 +3079,32 @@
       "locationTag": "深夜  |  林夏公寓",
       "fx": "steam_only",
       "still": false,
-      "startFrame": 27818,
-      "frames": 427,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 28340,
+      "frames": 424,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "同一夜，回到公寓的林夏卸下所有平静",
-          "startFrame": 16,
-          "endFrame": 132
+          "startFrame": 15,
+          "endFrame": 131,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "拧开淋浴，把水温一直调到接近疼痛",
-          "startFrame": 132,
-          "endFrame": 274
+          "startFrame": 131,
+          "endFrame": 272,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "只有滚烫的水，能提醒她自己还在",
-          "startFrame": 274,
-          "endFrame": 415
+          "startFrame": 272,
+          "endFrame": 413,
+          "hud": false
         }
       ]
     },
@@ -2402,32 +3117,46 @@
       "locationTag": "",
       "fx": "mirror_steam",
       "still": true,
-      "startFrame": 28245,
-      "frames": 547,
+      "cam": {
+        "fromScale": 1.03,
+        "toScale": 1.13,
+        "fromX": 0,
+        "toX": 1.4,
+        "fromY": 0.2,
+        "toY": -0.4
+      },
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 28764,
+      "frames": 545,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "水雾漫开，浴室镜面忽然浮起一行模糊白字——",
           "startFrame": 4,
-          "endFrame": 179
+          "endFrame": 179,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "不是系统投影，像是有人直接改写了她的知觉层",
           "startFrame": 179,
-          "endFrame": 346
+          "endFrame": 346,
+          "hud": false
         },
         {
           "speaker": "镜面讯息",
           "text": "如果你想知道你父亲为何失踪",
           "startFrame": 352,
-          "endFrame": 415
+          "endFrame": 415,
+          "hud": true
         },
         {
           "speaker": "镜面讯息",
           "text": "别再相信你亲手做出来的幸福",
           "startFrame": 415,
-          "endFrame": 530
+          "endFrame": 530,
+          "hud": true
         }
       ]
     },
@@ -2440,32 +3169,39 @@
       "locationTag": "",
       "fx": "steam_only",
       "still": false,
-      "startFrame": 28792,
-      "frames": 425,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 29309,
+      "frames": 413,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "林夏猛地转身，身后空无一人",
-          "startFrame": 4,
-          "endFrame": 99
+          "startFrame": 0,
+          "endFrame": 95,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "她急扑上去按住迅速消散的镜面",
-          "startFrame": 99,
-          "endFrame": 210
+          "startFrame": 95,
+          "endFrame": 206,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "最后只留下一串时间和地点",
-          "startFrame": 210,
-          "endFrame": 325
+          "startFrame": 206,
+          "endFrame": 314,
+          "hud": false
         },
         {
           "speaker": "镜面讯息",
           "text": "三天后，东区旧教堂",
-          "startFrame": 331,
-          "endFrame": 413
+          "startFrame": 320,
+          "endFrame": 403,
+          "hud": true
         }
       ]
     },
@@ -2478,32 +3214,39 @@
       "locationTag": "",
       "fx": "mirror_steam",
       "still": true,
-      "startFrame": 29217,
-      "frames": 384,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 29722,
+      "frames": 383,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "水雾里的最后一点白光散去",
           "startFrame": 4,
-          "endFrame": 76
+          "endFrame": 76,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "林夏的呼吸彻底乱了",
           "startFrame": 76,
-          "endFrame": 164
+          "endFrame": 164,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "这是第一次，有人绕过联邦权限",
           "startFrame": 164,
-          "endFrame": 264
+          "endFrame": 264,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "直接碰到了她的感知接口",
           "startFrame": 264,
-          "endFrame": 367
+          "endFrame": 367,
+          "hud": false
         }
       ]
     },
@@ -2516,38 +3259,46 @@
       "locationTag": "未知深度  |  现实世界 · 地下封存设施",
       "fx": "scanlines",
       "still": false,
-      "startFrame": 29601,
-      "frames": 588,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 30105,
+      "frames": 587,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "与此同时，在现实地底无人知晓的深处",
           "startFrame": 7,
-          "endFrame": 126
+          "endFrame": 126,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "冷光照亮无尽金属长廊",
           "startFrame": 126,
-          "endFrame": 218
+          "endFrame": 218,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "成排存储仓像看不到尽头的墓地仍在运转",
           "startFrame": 229,
-          "endFrame": 352
+          "endFrame": 352,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "每一座仓壁上都贴着冰冷标签——待优化",
           "startFrame": 352,
-          "endFrame": 518
+          "endFrame": 518,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "待重组，待回收",
           "startFrame": 518,
-          "endFrame": 576
+          "endFrame": 576,
+          "hud": false
         }
       ]
     },
@@ -2560,32 +3311,56 @@
       "locationTag": "",
       "fx": "green_flash",
       "still": true,
-      "startFrame": 30189,
-      "frames": 589,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 30692,
+      "frames": 411,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "尽头那扇标着“陈守诚项目封禁”的舱门旁",
           "startFrame": 4,
-          "endFrame": 119
+          "endFrame": 119,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "绿灯忽然亮了一瞬",
           "startFrame": 119,
-          "endFrame": 193
+          "endFrame": 193,
+          "hud": false
         },
         {
           "speaker": "旁白",
           "text": "一段极轻的男声，像从漫长深水里艰难浮出",
           "startFrame": 193,
-          "endFrame": 395
-        },
+          "endFrame": 395,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s50_2",
+      "image": "v6_s50_2.jpg",
+      "world": "reality",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "green_flash",
+      "still": true,
+      "cam": null,
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 31103,
+      "frames": 214,
+      "clauses": [
         {
           "speaker": "陈博士",
           "text": "夏夏……别来……但你必须知道真相……",
-          "startFrame": 401,
-          "endFrame": 572
+          "startFrame": 7,
+          "endFrame": 178,
+          "hud": false
         }
       ]
     },
@@ -2598,14 +3373,25 @@
       "locationTag": "",
       "fx": "red_alarm",
       "still": false,
-      "startFrame": 30778,
+      "cam": {
+        "fromScale": 1.04,
+        "toScale": 1.15,
+        "fromX": 0,
+        "toX": 0.8,
+        "fromY": 0,
+        "toY": 0
+      },
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 31317,
       "frames": 169,
       "clauses": [
         {
           "speaker": "旁白",
           "text": "下一秒，整座设施的警报无声亮起",
           "startFrame": 4,
-          "endFrame": 142
+          "endFrame": 142,
+          "hud": false
         }
       ]
     }

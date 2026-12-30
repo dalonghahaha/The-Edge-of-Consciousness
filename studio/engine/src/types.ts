@@ -8,6 +8,8 @@ export type EpisodeMeta = {
   subtitle: string;
   endTitle: string;
   nextPreview: string;
+  seriesIntro?: boolean;
+  introSec?: number;
 };
 
 export type Clause = {
@@ -15,6 +17,23 @@ export type Clause = {
   text: string;
   startFrame: number;
   endFrame: number;
+  hud?: boolean;
+};
+
+export type CameraSpec = {
+  fromX?: number;
+  fromY?: number;
+  fromScale?: number;
+  toX?: number;
+  toY?: number;
+  toScale?: number;
+};
+
+export type ChapterCardSpec = {
+  numeral: string;
+  title: string;
+  subtitle?: string;
+  frames?: number;
 };
 
 export type Scene = {
@@ -26,6 +45,9 @@ export type Scene = {
   locationTag: string;
   fx: string;
   still: boolean;
+  cam?: CameraSpec | null;
+  chapterCard?: ChapterCardSpec | null;
+  heroQuote?: boolean;
   startFrame: number;
   frames: number;
   clauses: Clause[];
@@ -33,6 +55,7 @@ export type Scene = {
 
 export type EpisodeTimeline = {
   fps: number;
+  introFrames: number;
   openFrames: number;
   endFrames: number;
   totalFrames: number;

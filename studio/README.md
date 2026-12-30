@@ -10,23 +10,26 @@
 ```text
 studio/
 ├── engine/                 # 全系列唯一 Remotion 4 渲染引擎（共用 1 份 node_modules）
-│   ├── src/                # 数据驱动渲染组件（OpenCard / EndCard / ComicScene / Overlays）
-│   └── public/current      # [运行时软链，gitignored] 指向当前渲染分集的 assets/
+│   ├── src/                # SeriesIntro（12s漫威式片头）/ Cards（三幕章节卡）/ ComicScene（双世界画幅+35mm胶片颗粒）/ Overlays（打字机HUD）
+│   ├── public/current      # [运行时软链，gitignored] 指向当前渲染分集的 assets/
+│   └── public/shared       # [运行时软链，gitignored] 指向 studio/shared/
 ├── shared/                 # 跨集复用的全局设定与资产
 │   ├── style.json          # 1995 日式硬核科幻动画风格前缀与无角标裁切参数
 │   ├── cast.json           # 全系列 24 角色 MiniMax speech-2.8-hd 音色与声学滤波表
-│   ├── characters/         # 角色视觉锚点参考图（LAOTANGMU / LINXIA / PASCAL 等）
-│   └── bgm/                # prompts.json 入库；生成的 3 分钟 Lyria 3.5 MP3 本地缓存
+│   ├── intro/              # 全系列 40 集共用漫威式片头 6 张专属视觉大片
+│   ├── characters/         # 6 张核心角色视觉锚点参考图（林夏/老汤姆/帕斯卡/晨光/陈博士/医监官）
+│   └── bgm/                # prompts.json 入库（含片头史诗曲）；生成的 Lyria 3.5 MP3 本地缓存
 ├── tools/                  # 全系列通用 CLI 工具链（统一以 --ep <ep-id> 驱动）
 │   ├── init_episode.py     # 初始化新分集目录与脚手架
 │   ├── gen_images.mjs      # 静默后台调用 gemini-mac-mcp 批量生图（不抢焦点、无角标）
 │   ├── gen_tts.mjs         # MiniMax 按内容 SHA1 指纹增量合成对白（零重复计费）
-│   ├── gen_bgm.py          # Gemini lyria-3.5 生成共享主题配乐
-│   ├── mix_master.py       # 连续交叉淡变配乐 + RMS 闪避 + 拟音 SFX + 逐字字幕切片
+│   ├── gen_bgm.py          # Gemini lyria-3.5 生成共享主题配乐与片头史诗曲
+│   ├── mix_master.py       # 12s片头帧级踩点音轨 + J-Cut + 双世界底噪床 + BGM情绪抽空 + 立体声场 + 逐字字幕
 │   ├── audit_episode.py    # 强制质检门：缺图/冗余检查 + 3x4 编号联系表 + 逐镜台词表
-│   └── render_episode.sh   # 软链绑定 + 8 分块渲染 + 连续母带音轨混流（支持 --smoke）
+│   ├── render_episode.sh   # 软链绑定 + 8 分块渲染 + 连续母带音轨混流（支持 --smoke）
+│   └── cut_teaser.sh       # 一鱼两吃：按镜号从成片快速切出 16:9 与 9:16 竖屏宣发切片
 └── episodes/
-    └── ep01-dawn/          # 第 01 集《黎明》（已完成定稿标杆，69 张精修插画）
+    └── ep01-dawn/          # 第 01 集《黎明》（v2 准番剧标杆：12s漫威片头 + 84 镜精修插画 + 三幕章节卡）
         ├── meta.json       # 分集元数据（片头/片尾卡文案、默认 BGM）
         ├── shots.json      # 逐镜分镜脚本（转场、旁白/对白、情绪、滤波、拟音）
         ├── prompts.json    # 分镜插画索引 / 生图提示词

@@ -26,6 +26,7 @@ __pycache__/
 
 # Studio Ephemeral Runtime, Caches & Render Outputs
 studio/engine/public/current
+studio/engine/public/shared
 studio/engine/src/current_episode.json
 studio/episodes/*/output/
 studio/episodes/*/qc/

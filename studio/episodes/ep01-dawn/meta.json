@@ -10,6 +10,8 @@
   "nextPreview": "下集预告 · 东区旧教堂",
   "scriptSource": "02-分集剧本/第01集-黎明之前.md",
   "defaultBgm": "bgm_wasteland_dawn",
-  "openSec": 4.0,
+  "seriesIntro": true,
+  "introSec": 12.0,
+  "openSec": 3.5,
   "endSec": 5.0
 }

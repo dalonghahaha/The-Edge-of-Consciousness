@@ -1,0 +1,17 @@
+{
+  "id": "ep02-endless-network",
+  "episodeNumber": 2,
+  "seriesTitle": "意识的边疆",
+  "seriesEnglish": "THE EDGE OF CONSCIOUSNESS",
+  "episodeLabel": "第二集",
+  "title": "无尽网络",
+  "subtitle": "第二集 · 无尽网络",
+  "endTitle": "第二集 完",
+  "nextPreview": "下集预告 · 裂缝",
+  "scriptSource": "02-分集剧本/第02集-无尽网络.md",
+  "defaultBgm": "bgm_wasteland_dawn",
+  "seriesIntro": true,
+  "introSec": 30.0,
+  "openSec": 3.5,
+  "endSec": 5.0
+}

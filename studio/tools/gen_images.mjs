@@ -124,12 +124,14 @@ for (let idx = 0; idx < tasks.length; idx++) {
           err.message.includes("gemini_download_image") ||
           err.message.includes("-27016") ||
           err.message.includes("-27011") ||
+          err.message.includes("-27022") ||
+          err.message.includes("-27023") ||
           err.message.includes("AppleScript 执行超时")
         ) {
           await sleep(10000);
-          info = await downloadLatestWithRetry(item.id, 16);
+          info = await downloadLatestWithRetry(item.id, 18);
         }
-        if (!info) {
+        if (!info && attempt === 2) {
           console.error(`[FAIL] ${filename} unrecoverable:`, err.message);
           process.exit(1);
         }

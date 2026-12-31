@@ -26,6 +26,15 @@
     "委员会":     { "voice": "Chinese (Mandarin)_Mature_Woman",       "speed": 0.94, "pitch": -2, "faction": "system" },
     "联邦中枢":   { "voice": "lengdan_xiongzhang",                    "speed": 0.96, "pitch": -2, "faction": "system", "defaultFilter": "system" },
     "系统":       { "voice": "Chinese (Mandarin)_Radio_Host",         "speed": 1.02, "pitch": 0,  "faction": "system", "defaultFilter": "system" },
-    "镜面讯息":   { "voice": "lengdan_xiongzhang",                    "speed": 0.93, "pitch": -2, "faction": "system", "defaultFilter": "mirror" }
+    "镜面讯息":   { "voice": "lengdan_xiongzhang",                    "speed": 0.93, "pitch": -2, "faction": "system", "defaultFilter": "mirror" },
+    "高空播报":   { "voice": "Chinese (Mandarin)_Sweet_Lady",         "speed": 0.95, "pitch": 0,  "faction": "system", "defaultFilter": "hall" },
+    "沈岚":       { "voice": "female-chengshu",                       "speed": 0.96, "pitch": -1, "faction": "protagonist" },
+    "苏琴":       { "voice": "Chinese (Mandarin)_Warm_Bestie",        "speed": 0.97, "pitch": -1, "faction": "reality" },
+    "阿泽":       { "voice": "clever_boy",                            "speed": 1.02, "pitch": 0,  "faction": "protagonist" },
+    "心理官":     { "voice": "Chinese (Mandarin)_News_Anchor",        "speed": 0.95, "pitch": -2, "faction": "system" },
+    "老诗人":     { "voice": "Chinese (Mandarin)_Humorous_Elder",     "speed": 0.89, "pitch": -2, "faction": "protagonist" },
+    "小男孩":     { "voice": "cute_boy",                              "speed": 1.00, "pitch": 1,  "faction": "protagonist" },
+    "父亲":       { "voice": "Chinese (Mandarin)_Gentleman",          "speed": 0.98, "pitch": -1, "faction": "protagonist" },
+    "队员":       { "voice": "male-qn-jingying",                      "speed": 1.02, "pitch": -1, "faction": "reality" }
   }
 }

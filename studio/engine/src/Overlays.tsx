@@ -10,13 +10,20 @@ function speakerColor(speaker: string): string {
     case "林夏":
     case "少女林夏":
     case "小女孩":
+    case "小男孩":
     case "母亲":
+    case "父亲":
     case "老妇人":
+    case "沈岚":
+    case "苏琴":
+    case "阿泽":
+    case "老诗人":
     case "玛莎":
     case "艾娃":
       return C.gold;
     case "老汤姆":
     case "晨光":
+    case "队员":
     case "帕斯卡":
     case "阿轩":
     case "陈博士":
@@ -27,8 +34,10 @@ function speakerColor(speaker: string): string {
     case "联邦中枢":
     case "委员会":
     case "医监官":
+    case "心理官":
     case "主管":
     case "前台服务者":
+    case "高空播报":
     case "镜面讯息":
     case "主持人":
     case "清道夫":

@@ -10,8 +10,8 @@ import {
 } from "remotion";
 import { ChapterOverlay } from "./Cards";
 import { LocationStamp, SubtitleBand } from "./Overlays";
-import { C, H, W } from "./tokens";
-import type { Scene } from "./types";
+import { C, H, MONO, W } from "./tokens";
+import type { PanelInsetSpec, Scene } from "./types";
 
 function seeded(n: number): number {
   const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453;
@@ -21,7 +21,7 @@ function seeded(n: number): number {
 const shotUrl = (filename: string) => staticFile(`current/shots/${filename}`);
 
 /**
- * 35mm 胶片细微动态颗粒（仅用于现实世界 reality，赋予粗粝物理肉身感）
+ * 35mm 胶片细微动态颗粒（仅用于现实世界 reality）
  */
 const FilmGrainLayer: React.FC<{ frame: number }> = ({ frame }) => {
   const ox = Math.round(seeded(frame * 3.1 + 1) * 140) - 70;
@@ -49,9 +49,7 @@ const FilmGrainLayer: React.FC<{ frame: number }> = ({ frame }) => {
 };
 
 /**
- * 双世界画幅语言：
- * - reality：2.39:1 电影宽银幕上下黑边（80px）
- * - network：平滑展开成无边框满屏 16:9（0px）
+ * 双世界画幅语言：reality 2.39:1 宽银幕电影黑边 vs network 满屏 16:9
  */
 const WorldLetterbox: React.FC<{
   world: "reality" | "network";
@@ -72,31 +70,113 @@ const WorldLetterbox: React.FC<{
 
   return (
     <>
-      <div
-        style={{
-          position: "absolute",
-          top: 0,
-          left: 0,
-          right: 0,
-          height: barH,
-          backgroundColor: "#040608",
-          zIndex: 10,
-          pointerEvents: "none",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          bottom: 0,
-          left: 0,
-          right: 0,
-          height: barH,
-          backgroundColor: "#040608",
-          zIndex: 10,
-          pointerEvents: "none",
-        }}
-      />
+      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: barH, backgroundColor: "#040608", zIndex: 10, pointerEvents: "none" }} />
+      <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: barH, backgroundColor: "#040608", zIndex: 10, pointerEvents: "none" }} />
     </>
+  );
+};
+
+/**
+ * 漫剧感局部特写分格弹入（Panel Cut-in）：
+ * 在长对峙或情绪爆发镜中，从画面一侧斜切滑入一条局部高对比特写漫画格，零新增生图显著拉升视觉节奏！
+ */
+const PanelInsetOverlay: React.FC<{
+  spec: PanelInsetSpec;
+  image: string;
+  world: "reality" | "network";
+  frame: number;
+  durationInFrames: number;
+}> = ({ spec, image, world, frame, durationInFrames }) => {
+  const stF = Math.round((spec.startRatio ?? 0.34) * durationInFrames);
+  const edF = Math.round((spec.endRatio ?? 0.86) * durationInFrames);
+  if (frame < stF || frame > edF) return null;
+
+  const isRight = (spec.side ?? "right") === "right";
+  const enter = interpolate(frame, [stF, stF + 12], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.out(Easing.cubic),
+  });
+  const exit = interpolate(frame, [edF - 10, edF], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const vis = Math.min(enter, exit);
+  const slideX = (1 - enter) * (isRight ? 120 : -120);
+  const p = interpolate(frame, [stF, edF], [0, 1], { extrapolateRight: "clamp" });
+  const zoom = (spec.zoom ?? 1.55) + p * 0.10;
+  const ox = spec.originX ?? 50;
+  const oy = spec.originY ?? 38;
+  const accent = world === "network" ? C.mistBlue : C.gold;
+  const topOffset = world === "reality" ? 118 : 74;
+  const panelW = 460;
+  const panelH = world === "reality" ? 650 : 720;
+
+  // 精确坐标居中算法：保证原图 (ox%, oy%) 精准落在漫画分格正中央，且永不露黑边
+  const imgH = panelH * zoom;
+  const imgW = imgH * (W / H);
+  const rawLeft = panelW / 2 - (ox / 100) * imgW;
+  const rawTop = panelH / 2 - (oy / 100) * imgH;
+  const imgLeft = Math.min(0, Math.max(panelW - imgW, rawLeft));
+  const imgTop = Math.min(0, Math.max(panelH - imgH, rawTop));
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: topOffset,
+        ...(isRight ? { right: 54 } : { left: 54 }),
+        width: panelW,
+        height: panelH,
+        opacity: vis,
+        transform: `translateX(${slideX}px)`,
+        border: `2px solid ${accent}aa`,
+        boxShadow: "0 18px 54px rgba(0,0,0,0.78), 0 0 24px rgba(0,0,0,0.5)",
+        overflow: "hidden",
+        backgroundColor: "#06080B",
+        zIndex: 11,
+        pointerEvents: "none",
+      }}
+    >
+      <Img
+        src={shotUrl(image)}
+        style={{
+          position: "absolute",
+          left: imgLeft,
+          top: imgTop,
+          width: imgW,
+          height: imgH,
+          maxWidth: "none",
+          maxHeight: "none",
+          filter: "contrast(1.10) brightness(1.03)",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          boxShadow: "inset 0 0 42px rgba(0,0,0,0.45)",
+        }}
+      />
+      {spec.label && (
+        <div
+          style={{
+            position: "absolute",
+            top: 14,
+            left: 14,
+            padding: "4px 12px",
+            backgroundColor: "rgba(8,12,16,0.78)",
+            borderLeft: `2px solid ${accent}`,
+            fontFamily: MONO,
+            fontSize: 13,
+            letterSpacing: 3,
+            color: accent,
+          }}
+        >
+          {spec.label}
+        </div>
+      )}
+    </div>
   );
 };
 
@@ -461,11 +541,11 @@ export const ComicScene: React.FC<{
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
-  // 平滑导演运镜（废除生硬百分比盲跳，全程连续三次贝塞尔缓动 + 可选 cam 焦点锚点）
   const pSmooth = interpolate(frame, [0, durationInFrames], [0, 1], {
     extrapolateRight: "clamp",
     easing: Easing.inOut(Easing.sin),
   });
+  const pLin = interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
 
   const baseScale = scene.image === "ch04_s02.jpg" ? 1.085 : 1.035;
   const amp = scene.still ? 0.028 : 0.068;
@@ -474,40 +554,74 @@ export const ComicScene: React.FC<{
   let x = 0;
   let y = 0;
 
-  if (scene.cam) {
+  if (scene.cutIn) {
+    // 2688p 超清“一图两镜”二次景别切镜：前半段优雅建立空间，转折点干净切入局部特写！
+    const cutAt = Math.round((scene.cutIn.atRatio ?? 0.50) * durationInFrames);
+    const targetScale = scene.cutIn.scale ?? 1.26;
+    const endScale = scene.cutIn.endScale ?? targetScale + 0.055;
+    const tx = scene.cutIn.x ?? 0;
+    const ty = scene.cutIn.y ?? 0;
+    const isPush = scene.cutIn.style === "push";
+
+    if (frame < cutAt) {
+      const p1 = interpolate(frame, [0, Math.max(1, cutAt)], [0, 1], {
+        extrapolateRight: "clamp",
+        easing: Easing.inOut(Easing.sin),
+      });
+      scale = baseScale + 0.045 * p1;
+      x = interpolate(p1, [0, 1], [-0.8, 0.4]);
+      y = interpolate(p1, [0, 1], [0.25, -0.15]);
+    } else if (isPush) {
+      const p2 = interpolate(frame, [cutAt, Math.min(durationInFrames, cutAt + 18)], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: Easing.out(Easing.cubic),
+      });
+      const pTail = interpolate(frame, [cutAt + 18, durationInFrames], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      scale = interpolate(p2, [0, 1], [baseScale + 0.045, targetScale]) + (endScale - targetScale) * pTail;
+      x = interpolate(p2, [0, 1], [0.4, tx]);
+      y = interpolate(p2, [0, 1], [-0.15, ty]);
+    } else {
+      const p2 = interpolate(frame, [cutAt, durationInFrames], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: Easing.out(Easing.sin),
+      });
+      scale = interpolate(p2, [0, 1], [targetScale, endScale]);
+      x = tx + interpolate(p2, [0, 1], [0, tx >= 0 ? 0.6 : -0.6]);
+      y = ty + interpolate(p2, [0, 1], [0, -0.4]);
+    }
+  } else if (scene.cam) {
     scale = interpolate(pSmooth, [0, 1], [scene.cam.fromScale ?? baseScale, scene.cam.toScale ?? baseScale + amp]);
     x = interpolate(pSmooth, [0, 1], [scene.cam.fromX ?? 0, scene.cam.toX ?? 0]);
     y = interpolate(pSmooth, [0, 1], [scene.cam.fromY ?? 0, scene.cam.toY ?? 0]);
   } else {
     const mode = index % 4;
     if (mode === 0) {
-      // 电影缓慢推进
       scale = baseScale + amp * pSmooth;
       x = interpolate(pSmooth, [0, 1], [-0.9, 0.9]);
       y = interpolate(pSmooth, [0, 1], [0.35, -0.35]);
     } else if (mode === 1) {
-      // 缓慢拉远揭示环境
       scale = baseScale + amp * (1 - pSmooth);
       x = interpolate(pSmooth, [0, 1], [0.95, -0.95]);
       y = interpolate(pSmooth, [0, 1], [-0.3, 0.3]);
     } else if (mode === 2) {
-      // 细腻竖向仰拍/俯拍推镜
       scale = baseScale + amp * 0.85 * pSmooth;
       x = interpolate(pSmooth, [0, 1], [-0.45, 0.45]);
       y = interpolate(pSmooth, [0, 1], [0.85, -0.75]);
     } else {
-      // 对角缓慢舒展拉镜
       scale = baseScale + amp * 0.85 * (1 - pSmooth);
       x = interpolate(pSmooth, [0, 1], [0.55, -0.55]);
       y = interpolate(pSmooth, [0, 1], [-0.65, 0.65]);
     }
   }
 
-  // 现实世界极轻微手持呼吸感，无尽网络则绝对冰冷机械精准
   let jx = scene.world === "reality" && !scene.still ? Math.sin(frame * 0.045 + index) * 1.1 : 0;
   let jy = scene.world === "reality" && !scene.still ? Math.cos(frame * 0.038 + index) * 0.8 : 0;
 
-  const pLin = interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
   if (scene.fx === "billboard_flicker") {
     if (Math.abs(pLin - 0.28) < 0.025 || Math.abs(pLin - 0.68) < 0.028) {
       jx += (frame % 2 === 0 ? 1 : -1) * 5.0;
@@ -524,6 +638,16 @@ export const ComicScene: React.FC<{
   const incomingOp = isCrossfade ? interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" }) : 1;
   const lockFx = ["red_alarm", "green_flash", "memory_tree", "pupil_glow", "starmap"].includes(scene.fx);
   const worldFilter = scene.world === "network" ? "contrast(1.03) saturate(0.96)" : "contrast(1.02)";
+
+  // 随情绪触发的光影聚焦（focusCue）
+  let focusDim = 0;
+  if (scene.focusCue) {
+    const fAt = Math.round((scene.focusCue.atRatio ?? 0.5) * durationInFrames);
+    focusDim = interpolate(frame, [fAt, fAt + 20], [0, scene.focusCue.dimOuter ?? 0.34], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    });
+  }
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg, overflow: "hidden" }}>
@@ -550,7 +674,6 @@ export const ComicScene: React.FC<{
           )}
         </AbsoluteFill>
 
-        {/* 无尽网络专属：极微弱边缘 1px 临床冷色差 */}
         {scene.world === "network" && (
           <AbsoluteFill
             style={{
@@ -579,10 +702,8 @@ export const ComicScene: React.FC<{
 
         <AmbientParticles world={scene.world} frame={frame} seedOffset={index + 17} count={scene.fx === "memory_tree" ? 28 : 16} />
 
-        {/* 现实世界专属：35mm 动态胶片颗粒 */}
         {scene.world === "reality" && <FilmGrainLayer frame={frame} />}
 
-        {/* 双世界光学暗角：现实偏暖锈压暗，网络偏冷银通透 */}
         <AbsoluteFill
           style={{
             boxShadow:
@@ -592,9 +713,27 @@ export const ComicScene: React.FC<{
             pointerEvents: "none",
           }}
         />
+
+        {focusDim > 0.01 && (
+          <AbsoluteFill
+            style={{
+              background: `radial-gradient(ellipse 58% 58% at 50% 45%, transparent 35%, rgba(4,6,10,${focusDim.toFixed(3)}) 100%)`,
+              pointerEvents: "none",
+            }}
+          />
+        )}
       </AbsoluteFill>
 
-      {/* 双世界画幅转换黑边 */}
+      {scene.panelInset && (
+        <PanelInsetOverlay
+          spec={scene.panelInset}
+          image={scene.image}
+          world={scene.world}
+          frame={frame}
+          durationInFrames={durationInFrames}
+        />
+      )}
+
       <WorldLetterbox world={scene.world} prevWorld={prevWorld} frame={frame} />
 
       <TransitionOverlay

@@ -1,0 +1,152 @@
+{
+  "rain_window": {
+    "file": "rain_window.mp3",
+    "duration": 15.0,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2393/2393-preview.mp3"
+  },
+  "rain_ambient": {
+    "file": "rain_ambient.mp3",
+    "duration": 29.0,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2390/2390-preview.mp3"
+  },
+  "wind_desert": {
+    "file": "wind_desert.mp3",
+    "duration": 7.93,
+    "source": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3"
+  },
+  "wind_howl": {
+    "file": "wind_howl.mp3",
+    "duration": 1.27,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2608/2608-preview.mp3"
+  },
+  "footsteps_hall": {
+    "file": "footsteps_hall.mp3",
+    "duration": 5.25,
+    "source": "https://assets.mixkit.co/active_storage/sfx/542/542-preview.mp3"
+  },
+  "footsteps_gravel": {
+    "file": "footsteps_gravel.mp3",
+    "duration": 23.1,
+    "source": "https://assets.mixkit.co/active_storage/sfx/532/532-preview.mp3"
+  },
+  "door_heavy": {
+    "file": "door_heavy.mp3",
+    "duration": 2.68,
+    "source": "https://assets.mixkit.co/active_storage/sfx/195/195-preview.mp3"
+  },
+  "door_click": {
+    "file": "door_click.mp3",
+    "duration": 1.15,
+    "source": "https://assets.mixkit.co/active_storage/sfx/197/197-preview.mp3"
+  },
+  "glass_shatter": {
+    "file": "glass_shatter.mp3",
+    "duration": 8.02,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2826/2826-preview.mp3"
+  },
+  "glass_crack": {
+    "file": "glass_crack.mp3",
+    "duration": 1.44,
+    "source": "https://assets.mixkit.co/active_storage/sfx/759/759-preview.mp3"
+  },
+  "crowd_plaza": {
+    "file": "crowd_plaza.mp3",
+    "duration": 4.12,
+    "source": "https://assets.mixkit.co/active_storage/sfx/424/424-preview.mp3"
+  },
+  "restaurant_chatter": {
+    "file": "restaurant_chatter.mp3",
+    "duration": 120.0,
+    "source": "https://assets.mixkit.co/active_storage/sfx/444/444-preview.mp3"
+  },
+  "crowd_applause": {
+    "file": "crowd_applause.mp3",
+    "duration": 10.6,
+    "source": "https://assets.mixkit.co/active_storage/sfx/518/518-preview.mp3"
+  },
+  "heartbeat_slow": {
+    "file": "heartbeat_slow.mp3",
+    "duration": 8.11,
+    "source": "https://assets.mixkit.co/active_storage/sfx/488/488-preview.mp3"
+  },
+  "heartbeat_tense": {
+    "file": "heartbeat_tense.mp3",
+    "duration": 1.1,
+    "source": "https://assets.mixkit.co/active_storage/sfx/490/490-preview.mp3"
+  },
+  "scifi_ui_chime": {
+    "file": "scifi_ui_chime.mp3",
+    "duration": 0.7,
+    "source": "https://assets.mixkit.co/active_storage/sfx/900/900-preview.mp3"
+  },
+  "scifi_glitch": {
+    "file": "scifi_glitch.mp3",
+    "duration": 1.04,
+    "source": "https://assets.mixkit.co/active_storage/sfx/914/914-preview.mp3"
+  },
+  "scifi_drone": {
+    "file": "scifi_drone.mp3",
+    "duration": 1.72,
+    "source": "https://assets.mixkit.co/active_storage/sfx/911/911-preview.mp3"
+  },
+  "scifi_alarm": {
+    "file": "scifi_alarm.mp3",
+    "duration": 3.7,
+    "source": "https://assets.mixkit.co/active_storage/sfx/1093/1093-preview.mp3"
+  },
+  "cine_boom": {
+    "file": "cine_boom.mp3",
+    "duration": 1.33,
+    "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3"
+  },
+  "cine_whoosh": {
+    "file": "cine_whoosh.mp3",
+    "duration": 4.06,
+    "source": "https://assets.mixkit.co/active_storage/sfx/1143/1143-preview.mp3"
+  },
+  "cine_riser": {
+    "file": "cine_riser.mp3",
+    "duration": 7.93,
+    "source": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3"
+  },
+  "shower_water": {
+    "file": "shower_water.mp3",
+    "duration": 1.17,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2364/2364-preview.mp3"
+  },
+  "water_drip": {
+    "file": "water_drip.mp3",
+    "duration": 38.04,
+    "source": "https://assets.mixkit.co/active_storage/sfx/1185/1185-preview.mp3"
+  },
+  "ui_deny_beep": {
+    "file": "ui_deny_beep.mp3",
+    "duration": 5.03,
+    "source": "https://assets.mixkit.co/active_storage/sfx/995/995-preview.mp3"
+  },
+  "keyboard_type": {
+    "file": "keyboard_type.mp3",
+    "duration": 5.0,
+    "source": "https://assets.mixkit.co/active_storage/sfx/916/916-preview.mp3"
+  },
+  "tape_click": {
+    "file": "tape_click.mp3",
+    "duration": 0.5,
+    "source": "https://assets.mixkit.co/active_storage/sfx/3124/3124-preview.mp3"
+  },
+  "electric_spark": {
+    "file": "electric_spark.mp3",
+    "duration": 25.43,
+    "source": "https://assets.mixkit.co/active_storage/sfx/1000/1000-preview.mp3"
+  },
+  "metal_clank": {
+    "file": "metal_clank.mp3",
+    "duration": 1.1,
+    "source": "https://assets.mixkit.co/active_storage/sfx/2858/2858-preview.mp3"
+  },
+  "heavy_gate": {
+    "file": "heavy_gate.mp3",
+    "duration": 0.77,
+    "source": "https://assets.mixkit.co/active_storage/sfx/833/833-preview.mp3"
+  }
+}

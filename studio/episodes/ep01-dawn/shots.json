@@ -6,7 +6,13 @@
     "transitionIn": "fade_in",
     "locationTag": "2157 · 黎明  |  穹顶之外 · 荒原",
     "bgm": "bgm_wasteland_dawn",
-    "sfx": "wind_low",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "wind_howl",
+        "at": 2.4
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
@@ -35,7 +41,13 @@
     "world": "reality",
     "transitionIn": "crossfade",
     "bgm": "bgm_wasteland_dawn",
-    "sfx": "electric_buzz",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "electric_spark",
+        "at": 1.1
+      }
+    ],
     "fx": "billboard_flicker",
     "lines": [
       {
@@ -56,6 +68,13 @@
         "speaker": "旁白",
         "text": "百分之九十九的人走进了无尽网络。留在地面承受风沙与损耗的，只剩两百万原住民。"
       }
+    ],
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "footsteps_gravel",
+        "at": 0.6
+      }
     ]
   },
   {
@@ -70,6 +89,9 @@
         "speaker": "旁白",
         "text": "他们未必更高尚——只是直到今天，仍有人不肯把天色交给系统代看。"
       }
+    ],
+    "sfx": [
+      "wind_desert"
     ]
   },
   {
@@ -78,7 +100,7 @@
     "world": "reality",
     "transitionIn": "crossfade",
     "locationTag": "清晨  |  曙光穹顶",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_dome_hearth",
     "fx": "dust",
     "lines": [
       {
@@ -109,15 +131,38 @@
       "fromY": 0.4,
       "toY": -0.6
     },
-    "heroQuote": true
+    "heroQuote": true,
+    "sfx": [
+      {
+        "kind": "wind_desert",
+        "gain": 0.025
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 0.0,
+      "y": -2.0,
+      "style": "push"
+    },
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s06",
     "image": "v5_s06.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "heavy_gate",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "heavy_gate",
+      {
+        "kind": "metal_clank",
+        "at": 1.3
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
@@ -132,7 +177,7 @@
     "world": "reality",
     "transitionIn": "hard_cut",
     "locationTag": "早晨  |  修补者基地 · 主工坊",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "lines": [
       {
@@ -140,6 +185,9 @@
         "text": "M3短螺丝十二枚，长螺丝九枚，损耗件三枚，建议回炉……",
         "filter": "robot"
       }
+    ],
+    "sfx": [
+      "metal_clank"
     ]
   },
   {
@@ -147,31 +195,48 @@
     "image": "ch02_s02.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "lines": [
       {
         "speaker": "晨光",
-        "text": "别建议了，回炉不起，坏的也得留着。"
+        "text": "别建议了，回炉不起，坏的也得留着。",
+        "pauseAfter": -0.16,
+        "speed": 1.04
       },
       {
         "speaker": "帕斯卡",
         "text": "按标准流程，不建议继续使用。",
-        "filter": "robot"
+        "filter": "robot",
+        "pauseAfter": -0.18
       },
       {
         "speaker": "晨光",
         "text": "这里没标准流程，只有老汤姆流程。"
       }
     ],
-    "audioLead": 0.38
+    "audioLead": 0.38,
+    "sfx": [
+      {
+        "kind": "metal_clank",
+        "at": 2.4,
+        "gain": 0.045
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.48,
+      "scale": 1.26,
+      "x": -3.2,
+      "y": -1.5,
+      "style": "hard"
+    }
   },
   {
     "id": "s09",
     "image": "ch02_s03.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "lines": [
       {
@@ -179,37 +244,69 @@
         "text": "谁又在背后编排我？东三段循环泵中午前换轴，再拖两天，东区得闻一礼拜厕所味。外出队准备得怎么样？"
       }
     ],
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      "footsteps_gravel",
+      {
+        "kind": "door_heavy",
+        "at": 0.15,
+        "gain": 0.055
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.54,
+      "scale": 1.25,
+      "x": 2.5,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s10",
     "image": "v3_s10.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "lines": [
       {
         "speaker": "晨光",
-        "text": "北面工业废区有一批旧型量子散热芯片，可能够我们撑三个月。"
+        "text": "北面工业废区有一批旧型量子散热芯片，可能够我们撑三个月。",
+        "pauseAfter": -0.15
       },
       {
         "speaker": "老汤姆",
-        "text": "“可能”这词我不喜欢。"
+        "text": "“可能”这词我不喜欢。",
+        "pauseAfter": -0.2
       },
       {
         "speaker": "晨光",
-        "text": "那就改成——不去，就肯定撑不过三个月。"
+        "text": "那就改成——不去，就肯定撑不过三个月。",
+        "speed": 1.05
       }
     ],
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      {
+        "kind": "metal_clank",
+        "at": 3.5,
+        "gain": 0.045
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.28,
+      "x": -2.5,
+      "y": -1.5,
+      "style": "hard"
+    }
   },
   {
     "id": "s11",
     "image": "ch02_s04.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "still": true,
     "lines": [
@@ -225,35 +322,56 @@
     "image": "ch02_s05.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "metal_clank",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "metal_clank",
+        "at": 3.2,
+        "gain": 0.055
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
         "speaker": "老汤姆",
-        "text": "晨光，我问你。净水泵坏了怎么办？"
+        "text": "晨光，我问你。净水泵坏了怎么办？",
+        "pauseAfter": -0.22
       },
       {
         "speaker": "晨光",
-        "text": "修。"
+        "text": "修。",
+        "pauseAfter": -0.14,
+        "speed": 1.08
       },
       {
         "speaker": "老汤姆",
-        "text": "孩子咳血了怎么办？"
+        "text": "孩子咳血了怎么办？",
+        "pauseAfter": -0.22
       },
       {
         "speaker": "晨光",
-        "text": "救。"
+        "text": "救。",
+        "speed": 1.08
       }
     ],
-    "audioLead": 0.4
+    "audioLead": 0.4,
+    "panelInset": {
+      "side": "right",
+      "startRatio": 0.25,
+      "endRatio": 0.9,
+      "originX": 57,
+      "originY": 36,
+      "zoom": 1.48,
+      "label": "MENDER"
+    }
   },
   {
     "id": "s13",
     "image": "v3_s13.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "still": true,
     "lines": [
@@ -265,14 +383,24 @@
     ],
     "audioLead": 0.38,
     "bgmMode": "swell",
-    "heroQuote": true
+    "heroQuote": true,
+    "sfx": [
+      {
+        "kind": "wind_desert",
+        "gain": 0.02
+      }
+    ],
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s14",
     "image": "v3_s14.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_oldtom_grit",
     "fx": "dust",
     "still": true,
     "lines": [
@@ -289,12 +417,18 @@
     "transitionIn": "glitch_cut",
     "locationTag": "同一时间  |  无尽网络 · 晴海湾",
     "bgm": "bgm_endless_mirage",
-    "sfx": "glitch_whoosh",
+    "sfx": [
+      "scifi_glitch",
+      {
+        "kind": "white_chime",
+        "at": 0.65
+      }
+    ],
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
-        "text": "而在同一秒的另一个世界，晴海湾的晨光正像蜜一样流淌下来。没有雾霾，没有锈蚀，没有呼吸的痛感——这里所有东西都正好，太正好了。"
+        "text": "同一秒的另一个世界，晴海湾晨光如蜜。没有雾霾，没有锈蚀——这里一切都正好，太正好了。"
       }
     ],
     "chapterCard": {
@@ -310,6 +444,13 @@
       "toX": 1.8,
       "fromY": 0.0,
       "toY": 0.0
+    },
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.22,
+      "x": 1.8,
+      "y": -1.0,
+      "style": "push"
     }
   },
   {
@@ -318,7 +459,7 @@
     "world": "network",
     "transitionIn": "crossfade",
     "locationTag": "林夏公寓",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_sterile_clinic",
     "fx": "mirror_lag",
     "still": true,
     "lines": [
@@ -335,7 +476,22 @@
         "speaker": "旁白",
         "text": "她整好手套准备出门，玻璃里她的倒影，却慢了半拍才跟上。"
       }
-    ]
+    ],
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "glass_crack",
+        "at": 6.2,
+        "gain": 0.036
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.55,
+      "scale": 1.28,
+      "x": 3.0,
+      "y": -2.0,
+      "style": "hard"
+    }
   },
   {
     "id": "s17",
@@ -343,42 +499,70 @@
     "world": "network",
     "transitionIn": "hard_cut",
     "locationTag": "无尽网络 · 知觉手术室",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_sterile_clinic",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "霍恩",
         "text": "林医生，我不要疗养，我要回到二十五岁第一次融资成功——那种全世界都信我会改变世界的感觉，一点都不能少。"
       }
-    ]
+    ],
+    "sfx": [
+      "door_click"
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": -2.0,
+      "y": -1.8,
+      "style": "push"
+    }
   },
   {
     "id": "s18",
     "image": "ch03_s04.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_sterile_clinic",
     "fx": "memory_tree",
     "lines": [
       {
         "speaker": "林夏",
-        "text": "辉煌可以重构，但情绪峰值一旦锁死，您以后很难再获得新鲜满足感。"
+        "text": "辉煌可以重构，但情绪峰值一旦锁死，您以后很难再获得新鲜满足感。",
+        "pauseAfter": -0.16
       },
       {
         "speaker": "霍恩",
         "text": "我都活到九十九岁了，不需要新东西，只要最好的旧东西。",
-        "emotion": "happy"
+        "emotion": "happy",
+        "speed": 1.04
       }
     ],
-    "audioLead": 0.38
+    "audioLead": 0.38,
+    "sfx": [
+      "scifi_ui_chime"
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.27,
+      "x": 3.0,
+      "y": -1.5,
+      "style": "hard"
+    }
   },
   {
     "id": "s19",
     "image": "ch03_s05.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_endless_mirage",
-    "sfx": "ui_chime",
+    "bgm": "bgm_sterile_clinic",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 4.2
+      }
+    ],
     "fx": "pupil_glow",
     "lines": [
       {
@@ -392,7 +576,7 @@
     "image": "v3_s20.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_sterile_clinic",
     "fx": "memory_tree",
     "lines": [
       {
@@ -404,6 +588,9 @@
         "speaker": "林夏",
         "text": "定型。"
       }
+    ],
+    "sfx": [
+      "white_chime"
     ]
   },
   {
@@ -411,8 +598,15 @@
     "image": "v5_s21.jpg",
     "world": "network",
     "transitionIn": "white_flash",
-    "bgm": "bgm_endless_mirage",
-    "sfx": "white_chime",
+    "bgm": "bgm_sterile_clinic",
+    "sfx": [
+      "white_chime",
+      {
+        "kind": "footsteps_hall",
+        "at": 0.3,
+        "gain": 0.038
+      }
+    ],
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -423,9 +617,15 @@
       {
         "speaker": "林夏",
         "text": "可那已经不是你了。",
-        "emotion": "sad"
+        "emotion": "whisper",
+        "speed": 0.9,
+        "gain": 0.86
       }
-    ]
+    ],
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s22",
@@ -433,27 +633,46 @@
     "world": "network",
     "transitionIn": "hard_cut",
     "locationTag": "无尽网络 · 手术室后廊",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "老妇人",
         "text": "那不是舒缓，那是删除！我丈夫忘了我们的女儿！上周他还记得她吹蜡烛闭眼许愿，昨天只记得自己喜欢蓝色！",
-        "emotion": "angry"
+        "emotion": "angry",
+        "pauseAfter": -0.22,
+        "speed": 1.06
       },
       {
         "speaker": "医监官",
         "text": "女士，联邦从不删除人格，只会优化负面负载。"
       }
     ],
-    "audioLead": 0.45
+    "audioLead": 0.45,
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "heartbeat_tense",
+        "at": 2.8,
+        "gain": 0.048
+      }
+    ],
+    "panelInset": {
+      "side": "left",
+      "startRatio": 0.16,
+      "endRatio": 0.88,
+      "originX": 57,
+      "originY": 54,
+      "zoom": 2.05,
+      "label": "B-731"
+    }
   },
   {
     "id": "s23",
     "image": "v3_s23.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -462,15 +681,24 @@
         "text": "林夏指尖微微收紧——她认得医监官胸前那枚二级徽章，回收与安置委员会。"
       }
     ],
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      "heartbeat_slow"
+    ]
   },
   {
     "id": "s24",
     "image": "ch03_s08.jpg",
     "world": "network",
     "transitionIn": "white_flash",
-    "bgm": "bgm_endless_mirage",
-    "sfx": "white_wipe",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "white_wipe",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.6
+      }
+    ],
     "fx": "overhead_beam",
     "still": true,
     "lines": [
@@ -492,15 +720,30 @@
     "image": "v4_s24b.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "still": true,
     "lines": [
       {
         "speaker": "旁白",
-        "text": "老妇人温顺地随医监官走远。林夏站在冰冷的长廊里浑身发冷——这是她第一次怀疑，这个没有痛苦的世界，正在用“幸福”的名义把人一点点吃掉。"
+        "text": "老妇人温顺地随医监官走远。林夏浑身发冷——这个没有痛苦的世界，正用“幸福”的名义把人一点点吃掉。"
       }
-    ]
+    ],
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "heartbeat_slow",
+        "at": 1.5,
+        "gain": 0.05
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.54,
+      "scale": 1.25,
+      "x": 0.0,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s25a",
@@ -508,8 +751,14 @@
     "world": "reality",
     "transitionIn": "dip_black",
     "locationTag": "上午  |  现实世界 · 北部工业废区",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "wind_low",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "footsteps_gravel",
+        "at": 0.7
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
@@ -522,7 +771,7 @@
     "id": "s25a_2",
     "image": "v6_s25a_2.jpg",
     "world": "reality",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_ruins_recon",
     "fx": "dust",
     "lines": [
       {
@@ -531,15 +780,28 @@
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      "wind_desert"
+    ]
   },
   {
     "id": "s25",
     "image": "ch04_s01.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "sub_hum",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "metal_clank",
+        "at": 1.1
+      },
+      {
+        "kind": "sub_hum",
+        "at": 2.5
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
@@ -552,7 +814,7 @@
     "id": "s25_2",
     "image": "v6_s25_2.jpg",
     "world": "reality",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_ruins_recon",
     "fx": "dust",
     "lines": [
       {
@@ -561,15 +823,29 @@
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.4
+    "audioLead": 0.4,
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.4,
+        "gain": 0.035
+      }
+    ]
   },
   {
     "id": "s26",
     "image": "ch04_s02.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "drone_flyby",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "scifi_drone",
+      {
+        "kind": "cine_whoosh",
+        "at": 0.7
+      }
+    ],
     "fx": "drone_shake",
     "lines": [
       {
@@ -579,17 +855,35 @@
       {
         "speaker": "晨光",
         "text": "撤！",
-        "emotion": "angry"
+        "emotion": "angry",
+        "speed": 1.14,
+        "gain": 1.14
       }
-    ]
+    ],
+    "panelInset": {
+      "side": "left",
+      "startRatio": 0.36,
+      "endRatio": 0.92,
+      "originX": 58,
+      "originY": 28,
+      "zoom": 1.75,
+      "label": "RECON DRONE"
+    }
   },
   {
     "id": "s26a",
     "image": "v4_s26b.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "drone_flyby",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "scifi_drone",
+      {
+        "kind": "heartbeat_tense",
+        "at": 1.2,
+        "gain": 0.058
+      }
+    ],
     "fx": "drone_shake",
     "lines": [
       {
@@ -603,8 +897,18 @@
     "image": "v3_s39.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_wasteland_dawn",
-    "sfx": "emp_burst",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "emp_burst",
+      {
+        "kind": "electric_spark",
+        "at": 0.55
+      },
+      {
+        "kind": "footsteps_gravel",
+        "at": 2.0
+      }
+    ],
     "fx": "drone_shake",
     "lines": [
       {
@@ -615,19 +919,33 @@
         "speaker": "晨光",
         "text": "联邦为了一个地下舱盖追成这样……说明下面的东西，比我们想的还重要。"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -2.5,
+      "y": -1.0,
+      "style": "hard"
+    }
   },
   {
     "id": "s26c",
     "image": "v5_s26c.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_wasteland_dawn",
+    "bgm": "bgm_ruins_recon",
     "fx": "dust",
     "lines": [
       {
         "speaker": "旁白",
         "text": "黄昏时分，满身砂土的小队终于沿着暗道摸回穹顶外缘。等夜幕彻底落下，穹顶上方的人造光层，调成了温柔的深蓝色。"
+      }
+    ],
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "footsteps_gravel",
+        "at": 0.9
       }
     ]
   },
@@ -637,12 +955,19 @@
     "world": "reality",
     "transitionIn": "dip_black",
     "locationTag": "夜晚  |  曙光穹顶 · 中央广场",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_dome_hearth",
     "fx": "starmap",
     "lines": [
       {
         "speaker": "旁白",
         "text": "每周的这一晚，老汤姆总会搬出吱呀作响的老式投影仪，给孩子们放一幅现实里早已被污染遮蔽的星图。"
+      }
+    ],
+    "sfx": [
+      "crowd_plaza",
+      {
+        "kind": "tape_click",
+        "at": 1.1
       }
     ]
   },
@@ -650,7 +975,7 @@
     "id": "s27a_2",
     "image": "v6_s27a_2.jpg",
     "world": "reality",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_dome_hearth",
     "fx": "starmap",
     "lines": [
       {
@@ -659,14 +984,20 @@
       }
     ],
     "transitionIn": "crossfade",
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      {
+        "kind": "crowd_plaza",
+        "gain": 0.025
+      }
+    ]
   },
   {
     "id": "s27",
     "image": "ch04_s03.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_dome_hearth",
     "fx": "starmap",
     "lines": [
       {
@@ -678,14 +1009,25 @@
         "text": "总得有人留在这边，替那些回不来的人记住，他们最开始为什么要活着。",
         "emotion": "sad"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 1.5,
+      "y": -2.2,
+      "style": "push"
+    },
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s28",
     "image": "ch04_s04.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_dome_hearth",
     "fx": "dust",
     "still": true,
     "lines": [
@@ -699,20 +1041,33 @@
         "text": "连自己为什么爱过、怕过都被改没了……那他至少，不再完整了。",
         "emotion": "sad"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": -2.0,
+      "y": -1.8,
+      "style": "hard"
+    }
   },
   {
     "id": "s28b",
     "image": "v4_s28b.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_dome_hearth",
     "fx": "starmap",
     "still": true,
     "lines": [
       {
         "speaker": "旁白",
         "text": "穹顶模拟出的深蓝夜空静静罩在众人头顶，孩子们仰望着那些早已看不见的星。"
+      }
+    ],
+    "sfx": [
+      {
+        "kind": "wind_desert",
+        "gain": 0.022
       }
     ]
   },
@@ -723,7 +1078,13 @@
     "transitionIn": "glitch_cut",
     "locationTag": "同夜  |  无尽网络 · 联邦中枢",
     "bgm": "bgm_terminator_pulse",
-    "sfx": "glitch_whoosh",
+    "sfx": [
+      "scifi_glitch",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 1.3
+      }
+    ],
     "fx": "scanlines",
     "lines": [
       {
@@ -734,7 +1095,14 @@
         "speaker": "医监官",
         "text": "对象B-731已平复。她今早前往投诉区时，曾与意识雕刻师林夏同处一条走廊。"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 2.2,
+      "y": -1.5,
+      "style": "push"
+    }
   },
   {
     "id": "s29_2",
@@ -764,6 +1132,9 @@
         "speaker": "旁白",
         "text": "林夏的名字，在冷蓝色监控框里被无声打上了重点观察标记。"
       }
+    ],
+    "sfx": [
+      "ui_deny_beep"
     ]
   },
   {
@@ -772,7 +1143,7 @@
     "world": "reality",
     "transitionIn": "glitch_cut",
     "locationTag": "深夜  |  修补者基地 · 老汤姆隔间",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "dust",
     "lines": [
       {
@@ -783,15 +1154,36 @@
         "speaker": "老汤姆",
         "text": "陈，你最好别真把那玩意留下来了……"
       }
-    ]
+    ],
+    "sfx": [
+      "door_click",
+      {
+        "kind": "keyboard_type",
+        "at": 1.3
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s31",
     "image": "v3_s31.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_memory_fracture",
-    "sfx": "tape_click",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "tape_click",
+      {
+        "kind": "electric_spark",
+        "at": 0.5,
+        "gain": 0.032
+      }
+    ],
     "fx": "scanlines",
     "lines": [
       {
@@ -804,14 +1196,21 @@
         "emotion": "sad",
         "filter": "tape"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.28,
+      "x": 1.0,
+      "y": -2.2,
+      "style": "push"
+    }
   },
   {
     "id": "s32",
     "image": "v3_s32.jpg",
     "world": "reality",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "dust",
     "still": true,
     "lines": [
@@ -827,13 +1226,20 @@
         "emotion": "sad",
         "filter": "tape"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.48,
+      "scale": 1.25,
+      "x": -2.2,
+      "y": -1.5,
+      "style": "hard"
+    }
   },
   {
     "id": "s32_2",
     "image": "v6_s32_2.jpg",
     "world": "reality",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "dust",
     "lines": [
       {
@@ -856,7 +1262,7 @@
     "image": "v4_s32a.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "scanlines",
     "lines": [
       {
@@ -867,6 +1273,13 @@
         "speaker": "老汤姆",
         "text": "行，我等了这么多年，不差把真相等到头。"
       }
+    ],
+    "sfx": [
+      "tape_click",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.2
+      }
     ]
   },
   {
@@ -875,7 +1288,7 @@
     "world": "reality",
     "transitionIn": "hard_cut",
     "locationTag": "修补者基地 · 主工坊",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_quantum_pulse",
     "fx": "dust",
     "lines": [
       {
@@ -886,6 +1299,13 @@
         "speaker": "老汤姆",
         "text": "把今天拍到的坐标，投到台面上。"
       }
+    ],
+    "sfx": [
+      "door_heavy",
+      {
+        "kind": "footsteps_gravel",
+        "at": 0.8
+      }
     ]
   },
   {
@@ -893,8 +1313,15 @@
     "image": "v3_s41.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "ui_chime",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "cine_boom",
+        "at": 4.0,
+        "gain": 0.068
+      }
+    ],
     "fx": "dust",
     "lines": [
       {
@@ -907,7 +1334,7 @@
     "id": "s41_2",
     "image": "v6_s41_2.jpg",
     "world": "reality",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_quantum_pulse",
     "fx": "dust",
     "lines": [
       {
@@ -921,7 +1348,17 @@
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      "heartbeat_tense"
+    ],
+    "cutIn": {
+      "atRatio": 0.45,
+      "scale": 1.26,
+      "x": 5.5,
+      "y": -1.5,
+      "style": "hard"
+    }
   },
   {
     "id": "s32b",
@@ -929,7 +1366,7 @@
     "world": "network",
     "transitionIn": "dip_black",
     "locationTag": "同一夜  |  无尽网络 · 林夏公寓",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -937,6 +1374,9 @@
         "speaker": "旁白",
         "text": "云端之上，陈守诚的女儿，这一夜罕见地没有接下一单手术。白天那道落下的白光，一遍遍在她脑海里重放。"
       }
+    ],
+    "sfx": [
+      "footsteps_hall"
     ]
   },
   {
@@ -944,8 +1384,14 @@
     "image": "v3_s33.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_memory_fracture",
-    "sfx": "ui_deny",
+    "bgm": "bgm_linxia_theme",
+    "sfx": [
+      "keyboard_type",
+      {
+        "kind": "ui_deny_beep",
+        "at": 3.0
+      }
+    ],
     "fx": "net_sparks",
     "lines": [
       {
@@ -958,7 +1404,7 @@
     "id": "s33_2",
     "image": "v6_s33_2.jpg",
     "world": "network",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_linxia_theme",
     "fx": "scanlines",
     "lines": [
       {
@@ -967,19 +1413,33 @@
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.3
+    "audioLead": 0.3,
+    "sfx": [
+      "keyboard_type",
+      {
+        "kind": "ui_deny_beep",
+        "at": 2.4
+      }
+    ]
   },
   {
     "id": "s33b",
     "image": "v4_s33b.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
         "text": "她眼底像有冰裂开，关掉终端，独自走向公寓最深处那扇很少开启的暗门。"
+      }
+    ],
+    "sfx": [
+      "door_click",
+      {
+        "kind": "footsteps_hall",
+        "at": 1.1
       }
     ]
   },
@@ -989,12 +1449,19 @@
     "world": "network",
     "transitionIn": "crossfade",
     "locationTag": "林夏私人记忆室",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
         "text": "那是一间她私藏的记忆室，没有奢华布景，只有一段偏暗发黄的旧厨房晚餐影像——那种不够完美的亮度，在无尽网络里反而格外刺眼。"
+      }
+    ],
+    "sfx": [
+      "door_heavy",
+      {
+        "kind": "tape_click",
+        "at": 1.7
       }
     ]
   },
@@ -1003,7 +1470,7 @@
     "image": "v4_s34b.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1014,14 +1481,21 @@
         "speaker": "陈博士",
         "text": "夏夏，所有技术最后只回答一个问题：它让人更自由，还是更方便被关起来？"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.4,
+      "y": -1.8,
+      "style": "hard"
+    }
   },
   {
     "id": "s35",
     "image": "ch05_s03.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -1029,13 +1503,17 @@
         "speaker": "陈博士",
         "text": "边疆从来不只是机会，边疆也意味着，人一不小心就会把自己走丢。"
       }
-    ]
+    ],
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s35_2",
     "image": "v6_s35_2.jpg",
     "world": "network",
-    "bgm": "bgm_memory_fracture",
+    "bgm": "bgm_drchen_echo",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1052,7 +1530,15 @@
     "transitionIn": "crossfade",
     "still": true,
     "bgmMode": "drop_out",
-    "heroQuote": true
+    "heroQuote": true,
+    "sfx": [
+      "tape_click",
+      {
+        "kind": "heartbeat_slow",
+        "at": 2.4,
+        "gain": 0.045
+      }
+    ]
   },
   {
     "id": "s36a",
@@ -1060,7 +1546,7 @@
     "world": "network",
     "transitionIn": "dip_black",
     "locationTag": "深夜  |  无尽网络 · 幸福维护中心",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1077,13 +1563,20 @@
       "title": "裂 缝",
       "subtitle": "当幸福开始需要被维持",
       "frames": 48
-    }
+    },
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "door_click",
+        "at": 1.4
+      }
+    ]
   },
   {
     "id": "s36a_2",
     "image": "v6_s36a_2.jpg",
     "world": "network",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1099,12 +1592,20 @@
     "image": "v5_s36.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
         "text": "服务者微笑着挪步挡住走廊，可林夏已经透过半开的门缝看见——一排排静止的人坐在白椅上，额角连着细密光纤。"
+      }
+    ],
+    "sfx": [
+      "door_click",
+      {
+        "kind": "heartbeat_tense",
+        "at": 1.9,
+        "gain": 0.055
       }
     ]
   },
@@ -1113,7 +1614,7 @@
     "image": "v5_s37.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -1121,31 +1622,63 @@
         "speaker": "旁白",
         "text": "她冷声拒绝，刚迈出侧门，背后一位被推出来的轮椅老人忽然死死攥住扶手，压低声音叫住了她。"
       }
+    ],
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "door_click",
+        "at": 0.55
+      }
     ]
   },
   {
     "id": "s37_2",
     "image": "v6_s37_2.jpg",
     "world": "network",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_interrogation_cold",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "轮椅老人",
         "text": "林医生……你是陈博士的女儿吧？别相信联邦的幸福！他们不是在照顾我们，他们在磨平我们——",
-        "emotion": "fearful"
+        "emotion": "whisper",
+        "speed": 1.05
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.42
+    "audioLead": 0.42,
+    "sfx": [
+      "heartbeat_tense"
+    ],
+    "panelInset": {
+      "side": "left",
+      "startRatio": 0.18,
+      "endRatio": 0.92,
+      "originX": 57,
+      "originY": 28,
+      "zoom": 1.65,
+      "label": "WARNING"
+    }
   },
   {
     "id": "s38",
     "image": "v5_s38.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "needle_zap",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "needle_zap",
+      {
+        "kind": "cine_boom",
+        "at": 0.35,
+        "gain": 0.072
+      },
+      {
+        "kind": "heartbeat_tense",
+        "at": 3.0,
+        "gain": 0.062
+      }
+    ],
     "fx": "net_sparks",
     "lines": [
       {
@@ -1160,7 +1693,14 @@
         "speaker": "旁白",
         "text": "林夏僵在原地，一句话都没说，指尖却止不住地发抖。"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.46,
+      "scale": 1.3,
+      "x": 0.0,
+      "y": -2.2,
+      "style": "hard"
+    }
   },
   {
     "id": "s42a",
@@ -1168,12 +1708,19 @@
     "world": "network",
     "transitionIn": "dip_black",
     "locationTag": "次日夜  |  无尽网络 · 联邦创作层礼堂",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_upload_ceremony",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
-        "text": "还没等她从寒意里缓过神，一纸临时表彰通知已经发到终端——联邦仿佛急着把她重新按回最光鲜的位置上。林夏扣好白领，走进了掌声如潮的大礼堂。"
+        "text": "还没从寒意里缓过神，表彰通知就弹上终端。林夏扣好白领，走进掌声如潮的大礼堂。"
+      }
+    ],
+    "sfx": [
+      "crowd_applause",
+      {
+        "kind": "footsteps_hall",
+        "at": 1.4
       }
     ]
   },
@@ -1182,7 +1729,7 @@
     "image": "ch06_s01.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_endless_mirage",
+    "bgm": "bgm_upload_ceremony",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1195,14 +1742,24 @@
         "speaker": "林夏",
         "text": "幸福，应该是一种选择。"
       }
-    ]
+    ],
+    "sfx": [
+      "crowd_applause"
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.28,
+      "x": 2.0,
+      "y": -2.0,
+      "style": "hard"
+    }
   },
   {
     "id": "s43",
     "image": "v3_s43.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1210,14 +1767,22 @@
         "text": "主持人微怔着圆场，台下响起整齐而空洞的掌声。林夏的目光却越过人群，锁死在礼堂尽头——两名黑衣卫兵胸前的徽章，与回收委员会一模一样。"
       }
     ],
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "sfx": [
+      "crowd_applause",
+      {
+        "kind": "heartbeat_tense",
+        "at": 4.2,
+        "gain": 0.055
+      }
+    ]
   },
   {
     "id": "s43b",
     "image": "v4_s43b.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
@@ -1228,18 +1793,29 @@
         "speaker": "主管",
         "text": "林医生，你已经两次拒绝晋升。有些人适合安抚个体，你属于参与人类未来设计的那一类。"
       }
-    ]
+    ],
+    "sfx": [
+      "footsteps_hall"
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -2.5,
+      "y": -1.6,
+      "style": "push"
+    }
   },
   {
     "id": "s43b_2",
     "image": "v6_s43b_2.jpg",
     "world": "network",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "林夏",
-        "text": "我更适合现在的岗位。"
+        "text": "我更适合现在的岗位。",
+        "pauseAfter": -0.14
       },
       {
         "speaker": "主管",
@@ -1254,12 +1830,19 @@
     "image": "ch06_s02.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "旁白",
         "text": "主管转身离去，同级雕刻师周芮忽然从侧门追了出来，确认没有监听球才压低声音。"
+      }
+    ],
+    "sfx": [
+      "door_click",
+      {
+        "kind": "footsteps_hall",
+        "at": 0.45
       }
     ]
   },
@@ -1267,24 +1850,32 @@
     "id": "s44_2",
     "image": "v6_s44_2.jpg",
     "world": "network",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "lines": [
       {
         "speaker": "周芮",
         "text": "你刚刚不该那样回答。前个月有个质疑柔化阈值的师傅，第二天就被调去深层疗养区了。在这里，优秀是护身符，但也可能是照妖镜。",
-        "emotion": "fearful"
+        "emotion": "whisper",
+        "speed": 1.03
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.38
+    "audioLead": 0.38,
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.26,
+      "x": 1.5,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s44b",
     "image": "v4_s44b.jpg",
     "world": "network",
     "transitionIn": "crossfade",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_linxia_theme",
     "fx": "net_sparks",
     "still": true,
     "lines": [
@@ -1306,6 +1897,13 @@
       {
         "speaker": "旁白",
         "text": "同一时刻，在一间完全封闭的黑室里，三层环形屏幕同时亮着林夏的特写与地面异常坐标。"
+      }
+    ],
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "sub_hum",
+        "at": 0.45
       }
     ]
   },
@@ -1336,7 +1934,14 @@
       }
     ],
     "transitionIn": "hard_cut",
-    "audioLead": 0.35
+    "audioLead": 0.35,
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.26,
+      "x": 0.0,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s46",
@@ -1344,7 +1949,14 @@
     "world": "network",
     "transitionIn": "hard_cut",
     "bgm": "bgm_terminator_pulse",
-    "sfx": "ui_deny",
+    "sfx": [
+      "ui_deny_beep",
+      {
+        "kind": "cine_riser",
+        "at": 3.4,
+        "gain": 0.05
+      }
+    ],
     "fx": "scanlines",
     "lines": [
       {
@@ -1367,7 +1979,14 @@
     ],
     "transitionIn": "crossfade",
     "bgmMode": "swell",
-    "still": true
+    "still": true,
+    "sfx": [
+      "cine_boom"
+    ],
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s47",
@@ -1375,8 +1994,15 @@
     "world": "network",
     "transitionIn": "dip_black",
     "locationTag": "深夜  |  林夏公寓",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "shower_steam",
+    "bgm": "bgm_mirror_anomaly",
+    "sfx": [
+      "shower_water",
+      {
+        "kind": "heartbeat_slow",
+        "at": 2.8,
+        "gain": 0.048
+      }
+    ],
     "fx": "steam_only",
     "lines": [
       {
@@ -1390,8 +2016,19 @@
     "image": "ch06_s05.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "mirror_pulse",
+    "bgm": "bgm_mirror_anomaly",
+    "sfx": [
+      "shower_water",
+      {
+        "kind": "mirror_pulse",
+        "at": 1.7
+      },
+      {
+        "kind": "glass_crack",
+        "at": 1.9,
+        "gain": 0.042
+      }
+    ],
     "fx": "mirror_steam",
     "still": true,
     "lines": [
@@ -1413,6 +2050,13 @@
       "toX": 1.4,
       "fromY": 0.2,
       "toY": -0.4
+    },
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.28,
+      "x": 0.0,
+      "y": -2.4,
+      "style": "push"
     }
   },
   {
@@ -1420,8 +2064,19 @@
     "image": "v4_s48b.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "mirror_pulse",
+    "bgm": "bgm_mirror_anomaly",
+    "sfx": [
+      "shower_water",
+      {
+        "kind": "mirror_pulse",
+        "at": 1.3
+      },
+      {
+        "kind": "heartbeat_tense",
+        "at": 2.1,
+        "gain": 0.062
+      }
+    ],
     "fx": "steam_only",
     "lines": [
       {
@@ -1434,20 +2089,35 @@
         "filter": "mirror"
       }
     ],
-    "audioLead": 0.42
+    "audioLead": 0.42,
+    "cutIn": {
+      "atRatio": 0.46,
+      "scale": 1.24,
+      "x": 4.2,
+      "y": -2.0,
+      "style": "push"
+    }
   },
   {
     "id": "s48c",
     "image": "v4_s48c.jpg",
     "world": "network",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_mirror_anomaly",
     "fx": "mirror_steam",
     "still": true,
     "lines": [
       {
         "speaker": "旁白",
         "text": "水雾里的最后一点白光散去，林夏的呼吸彻底乱了。这是第一次，有人绕过联邦权限，直接碰到了她的感知接口。"
+      }
+    ],
+    "sfx": [
+      "water_drip",
+      {
+        "kind": "heartbeat_tense",
+        "at": 0.9,
+        "gain": 0.055
       }
     ]
   },
@@ -1457,23 +2127,42 @@
     "world": "reality",
     "transitionIn": "glitch_cut",
     "locationTag": "未知深度  |  现实世界 · 地下封存设施",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "sub_hum",
+    "bgm": "bgm_awakening_dawn",
+    "sfx": [
+      "water_drip",
+      {
+        "kind": "sub_hum",
+        "at": 0.35
+      }
+    ],
     "fx": "scanlines",
     "lines": [
       {
         "speaker": "旁白",
-        "text": "与此同时，在现实地底无人知晓的深处，冷光照亮无尽金属长廊。成排存储仓像看不到尽头的墓地仍在运转，每一座仓壁上都贴着冰冷标签——待优化，待重组，待回收。"
+        "text": "现实地底无人知晓的深处，冷光照亮无尽金属长廊。成排存储仓仍在运转，仓壁冷冰冰贴着标签：待优化，待重组，待回收。"
       }
-    ]
+    ],
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 1.8,
+      "y": -1.0,
+      "style": "push"
+    }
   },
   {
     "id": "s50",
     "image": "v3_s50.jpg",
     "world": "reality",
     "transitionIn": "hard_cut",
-    "bgm": "bgm_terminator_pulse",
-    "sfx": "green_unlock",
+    "bgm": "bgm_awakening_dawn",
+    "sfx": [
+      "green_unlock",
+      {
+        "kind": "door_click",
+        "at": 0.5
+      }
+    ],
     "fx": "green_flash",
     "still": true,
     "lines": [
@@ -1487,22 +2176,27 @@
     "id": "s50_2",
     "image": "v6_s50_2.jpg",
     "world": "reality",
-    "bgm": "bgm_terminator_pulse",
+    "bgm": "bgm_awakening_dawn",
     "fx": "green_flash",
     "lines": [
       {
         "speaker": "陈博士",
         "text": "夏夏……别来……但你必须知道真相……",
-        "emotion": "sad",
-        "speed": 0.85,
+        "emotion": "whisper",
+        "speed": 0.86,
         "filter": "deepwater",
-        "pauseAfter": 0.7
+        "pauseAfter": 0.7,
+        "gain": 0.86
       }
     ],
     "transitionIn": "crossfade",
     "bgmMode": "drop_out",
     "still": true,
-    "heroQuote": true
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.45,
+      "dimOuter": 0.42
+    }
   },
   {
     "id": "s51",
@@ -1511,7 +2205,14 @@
     "transitionIn": "hard_cut",
     "transitionOut": "smash_black",
     "bgm": "bgm_terminator_pulse",
-    "sfx": "red_alarm",
+    "sfx": [
+      "scifi_alarm",
+      {
+        "kind": "cine_boom",
+        "at": 0.2,
+        "gain": 0.088
+      }
+    ],
     "fx": "red_alarm",
     "lines": [
       {

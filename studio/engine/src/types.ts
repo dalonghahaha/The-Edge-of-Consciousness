@@ -29,6 +29,30 @@ export type CameraSpec = {
   toScale?: number;
 };
 
+export type CutInSpec = {
+  atRatio?: number;
+  scale?: number;
+  x?: number;
+  y?: number;
+  endScale?: number;
+  style?: "hard" | "push";
+};
+
+export type PanelInsetSpec = {
+  side?: "left" | "right";
+  startRatio?: number;
+  endRatio?: number;
+  originX?: number; // 0..100 (%)
+  originY?: number; // 0..100 (%)
+  zoom?: number;
+  label?: string;
+};
+
+export type FocusCueSpec = {
+  atRatio?: number;
+  dimOuter?: number;
+};
+
 export type ChapterCardSpec = {
   numeral: string;
   title: string;
@@ -46,6 +70,9 @@ export type Scene = {
   fx: string;
   still: boolean;
   cam?: CameraSpec | null;
+  cutIn?: CutInSpec | null;
+  panelInset?: PanelInsetSpec | null;
+  focusCue?: FocusCueSpec | null;
   chapterCard?: ChapterCardSpec | null;
   heroQuote?: boolean;
   startFrame: number;

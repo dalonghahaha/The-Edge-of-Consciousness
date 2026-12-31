@@ -10,142 +10,60 @@ import {
 import { C, H, MONO, SANS, SERIF, W } from "./tokens";
 import type { EpisodeMeta } from "./types";
 
-const INTRO_IMAGES = [
-  "shared/intro/intro_01.jpg", // 0: 荒原裂隙穹顶
-  "shared/intro/intro_02.jpg", // 1: 神经义眼虹膜
-  "shared/intro/intro_03.jpg", // 2: 纯白记忆巨树
-  "shared/intro/intro_04.jpg", // 3: 碎镜双面林夏
-  "shared/intro/intro_05.jpg", // 4: 联邦黑银监控塔
-  "shared/intro/intro_06.jpg", // 5: 人手与数字手触碰的意识边疆
-];
-
-type Beat = {
+type MirrorPair = {
   start: number;
   end: number;
-  imgIdx: number;
-  altImgIdx: number;
-  layout: "full" | "split_diag" | "triptych" | "zoom_punch" | "page_flip";
-  code: string;
-  accent: string;
+  leftImg: string;
+  leftShiftX: number;
+  leftTag: string;
+  rightImg: string;
+  rightShiftX: number;
+  rightTag: string;
 };
 
-// 第二幕（帧 135 -> 375，共 240 帧 = 8.0s）：16 拍漫威式高速翻页蒙太奇（先 18 帧 -> 15 帧 -> 12 帧加速）
-const MONTAGE_BEATS: Beat[] = [
-  { start: 135, end: 153, imgIdx: 1, altImgIdx: 0, layout: "page_flip", code: "NEURAL // IRIS", accent: "#9FB6C3" },
-  { start: 153, end: 171, imgIdx: 3, altImgIdx: 2, layout: "split_diag", code: "MIRROR // LAG_0.3S", accent: "#D8EBF5" },
-  { start: 171, end: 189, imgIdx: 4, altImgIdx: 5, layout: "zoom_punch", code: "FEDERATION // SPIRE", accent: "#D85C4A" },
-  { start: 189, end: 207, imgIdx: 5, altImgIdx: 0, layout: "page_flip", code: "BOUNDARY // CONTACT", accent: "#F0D99C" },
-  { start: 207, end: 223, imgIdx: 0, altImgIdx: 3, layout: "triptych", code: "REALITY // 2,000,000", accent: "#C48A5A" },
-  { start: 223, end: 239, imgIdx: 2, altImgIdx: 1, layout: "split_diag", code: "ENDLESS // MEMORY_TREE", accent: "#F2E2B6" },
-  { start: 239, end: 255, imgIdx: 3, altImgIdx: 4, layout: "page_flip", code: "ANOMALY // DETECTED", accent: "#B8D6E8" },
-  { start: 255, end: 271, imgIdx: 4, altImgIdx: 2, layout: "zoom_punch", code: "SURVEILLANCE // LOCK", accent: "#E05246" },
-  { start: 271, end: 285, imgIdx: 1, altImgIdx: 5, layout: "split_diag", code: "SYNAPSE // OVERRIDE", accent: "#FFE8A8" },
-  { start: 285, end: 299, imgIdx: 5, altImgIdx: 3, layout: "triptych", code: "FRACTURE // LAYER_01", accent: "#9FB6C3" },
-  { start: 299, end: 313, imgIdx: 0, altImgIdx: 4, layout: "page_flip", code: "DOME // OUTER_WASTE", accent: "#D6A870" },
-  { start: 313, end: 327, imgIdx: 2, altImgIdx: 5, layout: "zoom_punch", code: "UPLOAD // PROTOCOL", accent: "#E6F4FC" },
-  { start: 327, end: 339, imgIdx: 3, altImgIdx: 1, layout: "split_diag", code: "MEMORY // PRUNE", accent: "#F0DDA6" },
-  { start: 339, end: 351, imgIdx: 4, altImgIdx: 0, layout: "page_flip", code: "TERMINATOR // INIT", accent: "#E05246" },
-  { start: 351, end: 363, imgIdx: 1, altImgIdx: 2, layout: "triptych", code: "CONSCIOUSNESS // DRIFT", accent: "#C6DAE6" },
-  { start: 363, end: 375, imgIdx: 5, altImgIdx: 3, layout: "zoom_punch", code: "THE EDGE // AWAKEN", accent: "#FFF0C2" },
-];
-
-// 第三幕（帧 375 -> 585，共 210 帧 = 7.0s）：6 大核心角色“漫威英雄登场”电影定格连击（每人 35 帧）
-type HeroCard = {
-  start: number;
-  end: number;
-  charImg: string;
-  charShiftX: number;
-  bgIdx: number;
-  name: string;
-  enName: string;
-  role: string;
-  accent: string;
-  side: "left" | "right";
-};
-
-const HERO_CARDS: HeroCard[] = [
+// 方案 A《边界线 / 1% vs 99%》— 22.0 秒（660 帧 @ 30fps）冷峻哲学电影片头
+// 4 组双世界对位镜像（帧 66 -> 402，每组约 84 帧 = 2.8s，带 18 帧丝滑交叉淡变）
+const PAIRS: MirrorPair[] = [
   {
-    start: 375,
-    end: 410,
-    charImg: "shared/characters/LINXIA.jpg",
-    charShiftX: -12,
-    bgIdx: 3,
-    name: "林 夏",
-    enName: "LIN XIA",
-    role: "CONSCIOUSNESS SCULPTOR · 意识雕刻师",
-    accent: "#F0DDA6",
-    side: "left",
+    start: 66,
+    end: 156,
+    leftImg: "shared/intro/intro_01.jpg",
+    leftShiftX: 0,
+    leftTag: "REALITY · 1%",
+    rightImg: "shared/intro/intro_03.jpg",
+    rightShiftX: 0,
+    rightTag: "ENDLESS · 99%",
   },
   {
-    start: 410,
-    end: 445,
-    charImg: "shared/characters/LAOTANGMU.jpg",
-    charShiftX: 6,
-    bgIdx: 0,
-    name: "老 汤 姆",
-    enName: "OLD TOM",
-    role: "THE MENDER · 地面修补者领袖",
-    accent: "#D69B66",
-    side: "right",
+    start: 142,
+    end: 240,
+    leftImg: "shared/characters/LAOTANGMU.jpg",
+    leftShiftX: -12,
+    leftTag: "THE MENDER",
+    rightImg: "shared/characters/LINXIA.jpg",
+    rightShiftX: 14,
+    rightTag: "THE SCULPTOR",
   },
   {
-    start: 445,
-    end: 480,
-    charImg: "shared/characters/CHENGUANG.jpg",
-    charShiftX: -17,
-    bgIdx: 0,
-    name: "晨 光",
-    enName: "CHENGUANG",
-    role: "SCAVENGER LEAD · 废区外出队长",
-    accent: "#DFB87C",
-    side: "left",
+    start: 226,
+    end: 324,
+    leftImg: "shared/characters/CHENGUANG.jpg",
+    leftShiftX: -18,
+    leftTag: "FLESH & RUST",
+    rightImg: "shared/intro/intro_05.jpg",
+    rightShiftX: 0,
+    rightTag: "ORDER & GLASS",
   },
   {
-    start: 480,
-    end: 515,
-    charImg: "shared/characters/DRCHEN.jpg",
-    charShiftX: 18,
-    bgIdx: 2,
-    name: "陈 守 诚",
-    enName: "DR. CHEN",
-    role: "THE ARCHITECT · 第一代协议缔造者",
-    accent: "#A8C6D8",
-    side: "right",
+    start: 310,
+    end: 408,
+    leftImg: "shared/characters/DRCHEN.jpg",
+    leftShiftX: -18,
+    leftTag: "MEMORY",
+    rightImg: "shared/intro/intro_04.jpg",
+    rightShiftX: 6,
+    rightTag: "ILLUSION",
   },
-  {
-    start: 515,
-    end: 550,
-    charImg: "shared/characters/PASCAL.jpg",
-    charShiftX: -20,
-    bgIdx: 1,
-    name: "帕 斯 卡",
-    enName: "UNIT PASCAL",
-    role: "AUTONOMOUS ARCHIVIST · 旧时代机械体",
-    accent: "#C8BA98",
-    side: "left",
-  },
-  {
-    start: 550,
-    end: 585,
-    charImg: "shared/characters/HORNE.jpg",
-    charShiftX: 18,
-    bgIdx: 4,
-    name: "联 邦 中 枢",
-    enName: "THE FEDERATION",
-    role: "HAPPINESS MAINTENANCE · 秩序与回收",
-    accent: "#E05B4E",
-    side: "right",
-  },
-];
-
-// 第四幕前段（帧 585 -> 645，共 60 帧 = 2.0s）：6 拍 10 帧极速冲刺连切，最终定格人手与数字手火花触碰！
-const SPRINT_BEATS: Beat[] = [
-  { start: 585, end: 595, imgIdx: 0, altImgIdx: 1, layout: "zoom_punch", code: "SYNC // 92%", accent: "#D6C69C" },
-  { start: 595, end: 605, imgIdx: 2, altImgIdx: 3, layout: "split_diag", code: "SYNC // 95%", accent: "#C6DAE6" },
-  { start: 605, end: 615, imgIdx: 4, altImgIdx: 1, layout: "zoom_punch", code: "SYNC // 97%", accent: "#E05246" },
-  { start: 615, end: 625, imgIdx: 3, altImgIdx: 5, layout: "split_diag", code: "SYNC // 99%", accent: "#F2E2B6" },
-  { start: 625, end: 635, imgIdx: 1, altImgIdx: 0, layout: "triptych", code: "BREACH // IMMINENT", accent: "#FFFFFF" },
-  { start: 635, end: 645, imgIdx: 5, altImgIdx: 2, layout: "zoom_punch", code: "THE EDGE // ZERO", accent: "#FFF4C8" },
 ];
 
 function seeded(n: number): number {
@@ -154,810 +72,398 @@ function seeded(n: number): number {
 }
 
 /**
- * 30 秒（900 帧 @ 30fps）漫威影业级系列通用史诗片头动画：
- * Act 1 (0-135 帧, 0.0-4.5s)   ：双轨神经心电唤醒 + 光刃破幕 + 现实荒原/无尽圣殿双世界立威
- * Act 2 (135-375 帧, 4.5-12.5s)：16 拍漫威式 3D 翻页/斜切/三联漫画高速蒙太奇风暴
- * Act 3 (375-585 帧, 12.5-19.5s)：6 大核心角色“英雄登场”电影斜切定格连击
- * Act 4 (585-705 帧, 19.5-23.5s)：6 拍极速冲刺连切 + 3D 坍缩意识裂缝 + 帧 694 圣光核爆与 64 颗突触星海
- * Act 5 (705-900 帧, 23.5-30.0s)：漫威级镂空实时流动画面烫金主标题《意识的边疆》6.5 秒王者定格与两轮金属扫光
+ * 方案 A《边界线 / 1% vs 99%》（22.0 秒 / 660 帧 @ 30fps）：
+ * 0-68 帧（0.0-2.3s）  ：深黑虚空中一根 1.5px 垂直微光边界线缓缓垂落，划分 1% 现实与 99% 无尽网络
+ * 66-408 帧（2.2-13.6s）：4 组冷峻双世界镜像对位呼吸（左 2.39:1 暗暖胶片现实 vs 右无边框临床纯白网络）
+ * 400-516 帧（13.3-17.2s）：边界触碰与碎裂（现实尘土人手与金色数字手隔镜相触 → 帧 456 裂痕蔓延 → 光尘消散）
+ * 512-660 帧（17.1-22.0s）：极简高贵冷白微金衬线主标题《意识的边疆》沉静定格与余韵落黑
  */
 export const SeriesIntro: React.FC<{ meta: EpisodeMeta }> = ({ meta }) => {
   const frame = useCurrentFrame();
 
-  // ===== ACT 1: 0 - 135 唤醒与双世界定调 =====
-  const pulseProgress = interpolate(frame, [2, 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const bladeFlash = interpolate(frame, [38, 44, 52], [0, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-
-  // ===== ACT 2 & ACT 4 前段：翻页蒙太奇 =====
-  const activeBeat =
-    MONTAGE_BEATS.find((b) => frame >= b.start && frame < b.end) ||
-    SPRINT_BEATS.find((b) => frame >= b.start && frame < b.end) ||
-    null;
-
-  // ===== ACT 3: 375 - 585 角色英雄登场 =====
-  const activeHero = HERO_CARDS.find((h) => frame >= h.start && frame < h.end) || null;
-
-  // ===== ACT 4 后段: 645 - 715 3D 坍缩与意识裂缝核爆 =====
-  const collapseP = interpolate(frame, [645, 694], [0, 1], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-    easing: Easing.in(Easing.cubic),
-  });
-  const collapseScale = interpolate(collapseP, [0, 1], [1.14, 0.14]);
-  const collapseRotY = interpolate(collapseP, [0, 1], [0, 62]);
-  const collapseOp = interpolate(frame, [645, 688, 697], [1, 0.92, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-  const riftWidth = interpolate(frame, [666, 694, 718], [0, 24, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-  const superFlash = interpolate(frame, [690, 695, 714], [0, 0.98, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-
-  // ===== ACT 5: 702 - 900 漫威级流动画面烫金主标题 6.5 秒王者定格 =====
-  const logoIn = interpolate(frame, [702, 730], [0, 1], {
+  // 中央垂直边界线高度（0 -> 60 帧优雅垂落；456 帧碎裂淡出）
+  const edgeLineH = interpolate(frame, [4, 62], [0, H], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.out(Easing.cubic),
   });
-  const logoScale = interpolate(frame, [702, 888], [1.18, 1.0], {
+  const edgeLineOp =
+    frame < 456
+      ? interpolate(frame, [4, 24], [0, 0.92], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+      : interpolate(frame, [456, 488], [0.92, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+
+  // Phase 1 极简两侧微字（18-68 帧）
+  const introSubOp = Math.min(
+    interpolate(frame, [18, 36], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+    interpolate(frame, [58, 74], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  );
+
+  // Phase 3: 400-518 边界触碰与碎裂（intro_06.jpg）
+  const touchOp = Math.min(
+    interpolate(frame, [398, 418], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+    interpolate(frame, [494, 520], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  );
+  const touchScale = interpolate(frame, [398, 518], [1.03, 1.13], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
-    easing: Easing.out(Easing.quad),
+    easing: Easing.inOut(Easing.sin),
   });
-  // 两轮金属高光斜扫
-  const sweep1X = interpolate(frame, [726, 782], [-380, 2280], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const sweep2X = interpolate(frame, [806, 862], [-380, 2280], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const engOp = interpolate(frame, [736, 766], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const engTrack = interpolate(frame, [736, 788], [28, 14], {
+  const crackProg = interpolate(frame, [452, 474], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.out(Easing.cubic),
   });
-  const lineW = interpolate(frame, [724, 774], [0, 680], {
+  const crackFlash = interpolate(frame, [454, 459, 478], [0, 0.58, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  // Phase 4: 512-660 极简冷峻主标题定格（无花哨漫画底图，高贵电影质感）
+  const titleIn = interpolate(frame, [514, 552], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.out(Easing.cubic),
   });
-  const outroFade = interpolate(frame, [874, 900], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const titleTrack = interpolate(frame, [514, 595], [46, 30], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.out(Easing.cubic),
+  });
+  const titleSweep = interpolate(frame, [550, 622], [-30, 130], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const axisW = interpolate(frame, [536, 590], [0, 420], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.out(Easing.cubic),
+  });
+  const engOp = interpolate(frame, [552, 584], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const outroFade = interpolate(frame, [634, 660], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
 
-  // 镂空主标题内部持续高速切换 6 张世界观大片（每 16 帧切一张 + 持续推进）
-  const logoBgIdx = Math.floor(Math.max(0, frame - 696) / 16) % INTRO_IMAGES.length;
-  const logoBgScale = 1.06 + ((Math.max(0, frame - 696)) % 16) * 0.011;
-
-  // 64 颗爆发神经突触光粒
-  const particles = Array.from({ length: 64 }, (_, i) => {
-    const angle = seeded(i * 11 + 1) * Math.PI * 2;
-    const speed = 160 + seeded(i * 11 + 2) * 940;
-    const t = interpolate(frame, [694, 860], [0, 1], {
+  // 36 颗极克制冷金光尘（456 帧玻璃裂开后缓缓漂浮收束）
+  const dust = Array.from({ length: 36 }, (_, i) => {
+    const startX = W / 2 + (seeded(i * 7 + 1) - 0.5) * 80;
+    const startY = seeded(i * 7 + 2) * H;
+    const dx = (seeded(i * 7 + 3) - 0.5) * 620;
+    const dy = (seeded(i * 7 + 4) - 0.5) * 280;
+    const t = interpolate(frame, [456, 635], [0, 1], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
       easing: Easing.out(Easing.cubic),
     });
-    const px = W / 2 + Math.cos(angle) * speed * t;
-    const py = H / 2 + Math.sin(angle) * speed * 0.56 * t;
-    const pr = (1.4 + seeded(i * 11 + 3) * 3.4) * (1 - t * 0.42);
-    const pop = frame >= 694 ? (1 - t * 0.78) * (0.45 + 0.55 * seeded(i * 11 + 4)) : 0;
-    const col = i % 3 === 0 ? "#FFE8A8" : i % 3 === 1 ? "#A8D4EB" : "#FFFFFF";
-    return { px, py, pr, pop, col };
+    const op =
+      frame >= 456
+        ? Math.min(
+            interpolate(frame, [456, 470], [0, 0.72], { extrapolateRight: "clamp" }),
+            interpolate(frame, [580, 645], [0.72, 0.12], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          ) * (0.4 + 0.6 * seeded(i * 7 + 5))
+        : 0;
+    return {
+      x: startX + dx * t,
+      y: startY + dy * t,
+      r: 1.0 + seeded(i * 7 + 6) * 2.1,
+      op,
+      col: i % 2 === 0 ? "#EDE0BD" : "#B4CFDF",
+    };
   });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: "#040609", overflow: "hidden", opacity: outroFade }}>
-      {/* ===== ACT 1A (0-46): 双轨神经脉冲唤醒 ===== */}
-      {frame < 48 && (
-        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-          <div
-            style={{
-              position: "absolute",
-              top: 420,
-              fontFamily: MONO,
-              fontSize: 15,
-              letterSpacing: 8,
-              color: "rgba(159,182,195,0.68)",
-              opacity: interpolate(frame, [4, 18, 38, 46], [0, 1, 1, 0], {
-                extrapolateLeft: "clamp",
-                extrapolateRight: "clamp",
-              }),
-            }}
-          >
-            NEURAL LINK INITIALIZING · 2157
-          </div>
-          <svg width={W} height={320} viewBox={`0 0 ${W} 320`}>
-            <defs>
-              <linearGradient id="pulseGrad30" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="rgba(159,182,195,0)" />
-                <stop offset="40%" stopColor="#9FB6C3" />
-                <stop offset="72%" stopColor="#F2DDA2" />
-                <stop offset="100%" stopColor="#FFFFFF" />
-              </linearGradient>
-              <filter id="pulseGlow30">
-                <feGaussianBlur stdDeviation="5" result="b" />
-                <feMerge>
-                  <feMergeNode in="b" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
-            <path
-              d="M 0 160 L 540 160 L 600 160 L 635 124 L 668 210 L 716 36 L 760 282 L 802 132 L 845 160 L 1010 160 L 1050 134 L 1085 196 L 1122 80 L 1165 215 L 1205 160 L 1920 160"
-              fill="none"
-              stroke="url(#pulseGrad30)"
-              strokeWidth="3.5"
-              strokeDasharray="2600"
-              strokeDashoffset={2600 * (1 - pulseProgress)}
-              filter="url(#pulseGlow30)"
-            />
-          </svg>
-        </AbsoluteFill>
-      )}
-
-      {/* ===== ACT 1B (45-135): 现实荒原 & 无尽圣殿 双世界史诗立威 ===== */}
-      {frame >= 45 && frame < 90 && (
-        <WorldEstablish
-          img={INTRO_IMAGES[0]}
-          localFrame={frame - 45}
-          total={45}
-          tag="WORLD 01 // REALITY"
-          caption="现 实 · 1%"
-          accent="#D69B66"
-          letterbox={true}
-        />
-      )}
-      {frame >= 90 && frame < 135 && (
-        <WorldEstablish
-          img={INTRO_IMAGES[2]}
-          localFrame={frame - 90}
-          total={45}
-          tag="WORLD 02 // ENDLESS NETWORK"
-          caption="无 尽 网 络 · 99%"
-          accent="#A8D4EB"
-          letterbox={false}
-        />
-      )}
-
-      {/* 光刃撕裂闪爆 */}
-      {bladeFlash > 0.01 && (
-        <AbsoluteFill
-          style={{
-            background: "linear-gradient(90deg, transparent 40%, rgba(255,244,214,0.95) 50%, transparent 60%)",
-            opacity: bladeFlash,
-            transform: `scaleX(${1 + bladeFlash * 3.8})`,
-            pointerEvents: "none",
-          }}
-        />
-      )}
-
-      {/* ===== ACT 2 & ACT 4A: 漫威式翻页蒙太奇 & 极速冲刺连切 ===== */}
-      {activeBeat && (
-        <BeatPanel beat={activeBeat} localFrame={frame - activeBeat.start} total={activeBeat.end - activeBeat.start} />
-      )}
-
-      {/* ===== ACT 3: 6 大核心角色“漫威英雄登场”电影斜切定格 ===== */}
-      {activeHero && (
-        <HeroShowcase hero={activeHero} localFrame={frame - activeHero.start} total={activeHero.end - activeHero.start} />
-      )}
-
-      {/* ===== ACT 4B (645-700): 3D 透视坍缩吸入中央意识裂缝 ===== */}
-      {frame >= 645 && frame <= 700 && (
-        <AbsoluteFill
-          style={{
-            perspective: 1200,
-            justifyContent: "center",
-            alignItems: "center",
-            opacity: collapseOp,
-          }}
-        >
-          {[0, 1, 2, 3, 4, 5].map((i) => {
-            const delay = i * 3.5;
-            const localScale = Math.max(0.05, collapseScale * (1 + i * 0.14) - delay * 0.01);
-            const dir = i % 2 === 0 ? 1 : -1;
-            const tx = dir * (1 - collapseP) * (130 + i * 65);
-            const ty = (i - 2.5) * (1 - collapseP) * 58;
-            return (
-              <div
-                key={i}
-                style={{
-                  position: "absolute",
-                  width: 1460,
-                  height: 820,
-                  border: "2px solid rgba(242,226,182,0.58)",
-                  boxShadow: "0 0 42px rgba(159,182,195,0.34)",
-                  transform: `translate(${tx}px, ${ty}px) scale(${localScale}) rotateY(${dir * collapseRotY}deg) skewX(${dir * -6}deg)`,
-                  overflow: "hidden",
-                  opacity: 0.74,
-                }}
-              >
-                <Img
-                  src={staticFile(INTRO_IMAGES[(i + Math.floor((frame - 645) / 5)) % INTRO_IMAGES.length])}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.18) saturate(1.12)" }}
-                />
-              </div>
-            );
-          })}
-        </AbsoluteFill>
-      )}
-
-      {/* 中央意识裂缝炽光柱 */}
-      {riftWidth > 0.2 && (
-        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", pointerEvents: "none" }}>
-          <div
-            style={{
-              width: riftWidth,
-              height: H * 1.18,
-              background:
-                "linear-gradient(180deg, transparent 0%, #9FB6C3 18%, #FFFFFF 50%, #F2DDA2 82%, transparent 100%)",
-              boxShadow: "0 0 68px 22px rgba(242,221,162,0.82), 0 0 130px 46px rgba(159,182,195,0.52)",
-              transform: "rotate(8deg)",
-            }}
-          />
-        </AbsoluteFill>
-      )}
-
-      {/* 64 颗爆发神经突触星海 */}
-      {frame >= 694 && (
-        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
-          {particles.map((pt, idx) => (
-            <circle key={idx} cx={pt.px} cy={pt.py} r={pt.pr} fill={pt.col} opacity={pt.pop} />
-          ))}
-        </svg>
-      )}
-
-      {/* ===== ACT 5 (702-900): 漫威级镂空流动画面烫金主标题 6.5s 王者定格 ===== */}
-      {frame >= 700 && (
-        <AbsoluteFill
-          style={{
-            justifyContent: "center",
-            alignItems: "center",
-            opacity: logoIn,
-          }}
-        >
-          <AbsoluteFill
-            style={{
-              background:
-                "radial-gradient(ellipse 72% 46% at 50% 48%, rgba(214,174,104,0.24) 0%, rgba(112,158,184,0.13) 42%, rgba(4,6,9,0.96) 80%)",
-            }}
-          />
-
-          {/* 极克制流动世界观背景虚影 */}
-          <AbsoluteFill style={{ opacity: 0.16 }}>
-            <Img
-              src={staticFile(INTRO_IMAGES[logoBgIdx])}
-              style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                transform: `scale(${logoBgScale.toFixed(4)})`,
-                filter: "blur(6px) contrast(1.25)",
-              }}
-            />
-          </AbsoluteFill>
-
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              transform: `scale(${logoScale.toFixed(4)})`,
-              position: "relative",
-              zIndex: 4,
-            }}
-          >
-            <div
-              style={{
-                fontFamily: MONO,
-                fontSize: 16,
-                letterSpacing: 10,
-                color: C.gold,
-                opacity: engOp * 0.88,
-                marginBottom: 22,
-                textIndent: 10,
-              }}
-            >
-              ORIGINAL SCI-FI PHILOSOPHICAL SERIES · 2157
-            </div>
-
-            <svg width={1680} height={224} viewBox="0 0 1680 224" style={{ overflow: "visible" }}>
-              <defs>
-                <clipPath id="edgeTitleClip30">
-                  <text
-                    x="858"
-                    y="158"
-                    textAnchor="middle"
-                    fontFamily={SERIF}
-                    fontSize="158"
-                    fontWeight="700"
-                    letterSpacing="36"
-                  >
-                    {meta.seriesTitle}
-                  </text>
-                </clipPath>
-                <linearGradient id="goldEdgeStroke30" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#FFF6D6" />
-                  <stop offset="35%" stopColor="#DFC082" />
-                  <stop offset="68%" stopColor="#A8C6D8" />
-                  <stop offset="100%" stopColor="#FFF2C6" />
-                </linearGradient>
-                <linearGradient id="sweepLight30" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="rgba(255,255,255,0)" />
-                  <stop offset="48%" stopColor="rgba(255,248,220,0.88)" />
-                  <stop offset="52%" stopColor="rgba(255,255,255,0.96)" />
-                  <stop offset="100%" stopColor="rgba(255,255,255,0)" />
-                </linearGradient>
-                <filter id="titleDrop30">
-                  <feDropShadow dx="0" dy="12" stdDeviation="18" floodColor="#000000" floodOpacity="0.9" />
-                  <feDropShadow dx="0" dy="0" stdDeviation="14" floodColor="#D6B46E" floodOpacity="0.36" />
-                </filter>
-              </defs>
-
-              <text
-                x="858"
-                y="158"
-                textAnchor="middle"
-                fontFamily={SERIF}
-                fontSize="158"
-                fontWeight="700"
-                letterSpacing="36"
-                fill="#141920"
-                filter="url(#titleDrop30)"
-              >
-                {meta.seriesTitle}
-              </text>
-
-              <g clipPath="url(#edgeTitleClip30)">
-                <image
-                  href={staticFile(INTRO_IMAGES[logoBgIdx])}
-                  x={-80}
-                  y={-180}
-                  width={1840}
-                  height={680}
-                  preserveAspectRatio="xMidYMid slice"
-                  style={{ filter: "brightness(1.38) contrast(1.24) saturate(1.3)" }}
-                />
-                <rect x="0" y="0" width="1680" height="224" fill="url(#goldEdgeStroke30)" opacity="0.32" />
-                <rect
-                  x={sweep1X - 380}
-                  y="-60"
-                  width="240"
-                  height="340"
-                  fill="url(#sweepLight30)"
-                  transform="skewX(-24)"
-                />
-                <rect
-                  x={sweep2X - 380}
-                  y="-60"
-                  width="220"
-                  height="340"
-                  fill="url(#sweepLight30)"
-                  transform="skewX(-24)"
-                  opacity="0.72"
-                />
-              </g>
-
-              <text
-                x="858"
-                y="158"
-                textAnchor="middle"
-                fontFamily={SERIF}
-                fontSize="158"
-                fontWeight="700"
-                letterSpacing="36"
-                fill="none"
-                stroke="url(#goldEdgeStroke30)"
-                strokeWidth="2.8"
-              >
-                {meta.seriesTitle}
-              </text>
-            </svg>
-
-            <div
-              style={{
-                width: lineW,
-                height: 2,
-                background:
-                  "linear-gradient(90deg, transparent 0%, #A64837 22%, #F2DDA2 50%, #9FB6C3 78%, transparent 100%)",
-                boxShadow: "0 0 20px rgba(242,221,162,0.55)",
-                margin: "20px 0 24px",
-              }}
-            />
-
-            <div
-              style={{
-                fontFamily: SANS,
-                fontSize: 25,
-                fontWeight: 600,
-                letterSpacing: engTrack,
-                color: "#E8EFF4",
-                opacity: engOp,
-                textIndent: engTrack,
-                textShadow: "0 0 24px rgba(159,182,195,0.48)",
-              }}
-            >
-              {meta.seriesEnglish}
-            </div>
-          </div>
-        </AbsoluteFill>
-      )}
-
-      {/* 圣光爆发全屏白闪 */}
-      {superFlash > 0.01 && (
-        <AbsoluteFill
-          style={{
-            background: "radial-gradient(circle at 50% 50%, #FFFFFF 0%, #FFF3D4 48%, #9FB6C3 100%)",
-            opacity: superFlash,
-            pointerEvents: "none",
-          }}
-        />
-      )}
-
-      {/* 全程电影扫描微纹与暗角 */}
+    <AbsoluteFill style={{ backgroundColor: "#05070A", overflow: "hidden", opacity: outroFade }}>
+      {/* 左右双世界极微底色呼吸 */}
       <AbsoluteFill
         style={{
-          backgroundImage:
-            "repeating-linear-gradient(180deg, rgba(255,255,255,0.028) 0px, rgba(255,255,255,0.028) 1px, transparent 1px, transparent 4px)",
-          boxShadow: "inset 0 0 165px rgba(0,0,0,0.62)",
+          background:
+            "radial-gradient(ellipse 46% 60% at 24% 52%, rgba(166,94,62,0.12) 0%, transparent 72%), radial-gradient(ellipse 46% 60% at 76% 52%, rgba(146,184,206,0.11) 0%, transparent 72%)",
           pointerEvents: "none",
         }}
       />
-    </AbsoluteFill>
-  );
-};
 
-const WorldEstablish: React.FC<{
-  img: string;
-  localFrame: number;
-  total: number;
-  tag: string;
-  caption: string;
-  accent: string;
-  letterbox: boolean;
-}> = ({ img, localFrame, total, tag, caption, accent, letterbox }) => {
-  const p = interpolate(localFrame, [0, total], [0, 1], { extrapolateRight: "clamp" });
-  const scale = interpolate(p, [0, 1], [1.14, 1.03], { easing: Easing.out(Easing.cubic) });
-  const op = Math.min(
-    interpolate(localFrame, [0, 6], [0, 1], { extrapolateRight: "clamp" }),
-    interpolate(localFrame, [total - 5, total], [1, 0.2], { extrapolateLeft: "clamp" }),
-  );
-  const txtOp = interpolate(localFrame, [6, 16], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const slideY = interpolate(localFrame, [6, 20], [18, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-    easing: Easing.out(Easing.cubic),
-  });
-
-  return (
-    <AbsoluteFill style={{ opacity: op, overflow: "hidden" }}>
-      <Img
-        src={staticFile(img)}
-        style={{
-          width: "100%",
-          height: "100%",
-          objectFit: "cover",
-          transform: `scale(${scale.toFixed(4)})`,
-          filter: "contrast(1.12) brightness(0.86)",
-        }}
-      />
-      <AbsoluteFill
-        style={{
-          background: "linear-gradient(180deg, rgba(4,6,9,0.45) 0%, rgba(4,6,9,0.12) 45%, rgba(4,6,9,0.68) 100%)",
-        }}
-      />
-      {letterbox && (
-        <>
-          <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 84, backgroundColor: "#040608" }} />
-          <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 84, backgroundColor: "#040608" }} />
-        </>
-      )}
-      <div
-        style={{
-          position: "absolute",
-          left: 88,
-          bottom: letterbox ? 118 : 96,
-          opacity: txtOp,
-          transform: `translateY(${slideY}px)`,
-        }}
-      >
-        <div style={{ fontFamily: MONO, fontSize: 16, letterSpacing: 6, color: accent, marginBottom: 10 }}>{tag}</div>
-        <div
-          style={{
-            fontFamily: SERIF,
-            fontSize: 54,
-            fontWeight: 600,
-            letterSpacing: 14,
-            color: C.coldWhite,
-            textShadow: "0 4px 24px rgba(0,0,0,0.85)",
-          }}
-        >
-          {caption}
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const HeroShowcase: React.FC<{ hero: HeroCard; localFrame: number; total: number }> = ({ hero, localFrame, total }) => {
-  const p = interpolate(localFrame, [0, total], [0, 1], { extrapolateRight: "clamp" });
-  const isLeft = hero.side === "left";
-  const charScale = interpolate(p, [0, 1], [1.14, 1.03], { easing: Easing.out(Easing.cubic) });
-  const bgScale = interpolate(p, [0, 1], [1.05, 1.13]);
-  const textSlide = interpolate(localFrame, [2, 14], [isLeft ? 36 : -36, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-    easing: Easing.out(Easing.cubic),
-  });
-  const textOp = interpolate(localFrame, [2, 11], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const hitFlash = localFrame < 2 ? 0.35 : 0;
-
-  const charClip = isLeft
-    ? "polygon(0 0, 59% 0, 48% 100%, 0 100%)"
-    : "polygon(52% 0, 100% 0, 100% 100%, 41% 100%)";
-
-  return (
-    <AbsoluteFill style={{ backgroundColor: "#05070B", overflow: "hidden" }}>
-      {/* 世界观暗调流动底图 */}
-      <AbsoluteFill>
-        <Img
-          src={staticFile(INTRO_IMAGES[hero.bgIdx])}
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            transform: `scale(${bgScale.toFixed(4)})`,
-            filter: "brightness(0.32) contrast(1.25) saturate(0.75) blur(2px)",
-          }}
-        />
-      </AbsoluteFill>
-
-      {/* 漫威式斜切角色半身大图 */}
-      <AbsoluteFill style={{ clipPath: charClip }}>
-        <Img
-          src={staticFile(hero.charImg)}
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            objectPosition: "50% 24%",
-            transform: `translateX(${hero.charShiftX}%) scale(${(charScale + 0.04).toFixed(4)})`,
-            filter: "contrast(1.08) saturate(1.06)",
-          }}
-        />
-        <AbsoluteFill
-          style={{
-            background: `linear-gradient(${isLeft ? "90deg" : "270deg"}, transparent 55%, rgba(6,10,14,0.45) 100%)`,
-          }}
-        />
-      </AbsoluteFill>
-
-      {/* 斜切金属光刃分割线 */}
-      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
-        <line
-          x1={isLeft ? W * 0.59 : W * 0.52}
-          y1={0}
-          x2={isLeft ? W * 0.48 : W * 0.41}
-          y2={H}
-          stroke={hero.accent}
-          strokeWidth="5"
-          opacity="0.92"
-        />
-      </svg>
-
-      {/* 角色大字代号印章 */}
-      <div
-        style={{
-          position: "absolute",
-          top: "50%",
-          left: isLeft ? "58%" : "8%",
-          width: "36%",
-          transform: `translateY(-50%) translateX(${textSlide}px)`,
-          opacity: textOp,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: isLeft ? "flex-start" : "flex-end",
-          textAlign: isLeft ? "left" : "right",
-        }}
-      >
-        <div
-          style={{
-            fontFamily: MONO,
-            fontSize: 18,
-            letterSpacing: 8,
-            color: hero.accent,
-            marginBottom: 14,
-          }}
-        >
-          {hero.enName}
-        </div>
-        <div
-          style={{
-            fontFamily: SERIF,
-            fontSize: 88,
-            fontWeight: 700,
-            letterSpacing: 16,
-            color: C.coldWhite,
-            textShadow: "0 8px 30px rgba(0,0,0,0.88)",
-            lineHeight: 1.1,
-          }}
-        >
-          {hero.name}
-        </div>
-        <div
-          style={{
-            width: 180,
-            height: 2,
-            background: `linear-gradient(${isLeft ? "90deg" : "270deg"}, ${hero.accent}, transparent)`,
-            margin: "22px 0 18px",
-          }}
-        />
-        <div
-          style={{
-            fontFamily: SANS,
-            fontSize: 21,
-            letterSpacing: 4,
-            color: "#C6D6E0",
-            opacity: 0.92,
-          }}
-        >
-          {hero.role}
-        </div>
-      </div>
-
-      {hitFlash > 0 && (
-        <AbsoluteFill style={{ backgroundColor: "#FFFFFF", opacity: hitFlash, pointerEvents: "none" }} />
-      )}
-    </AbsoluteFill>
-  );
-};
-
-const BeatPanel: React.FC<{ beat: Beat; localFrame: number; total: number }> = ({ beat, localFrame, total }) => {
-  const p = interpolate(localFrame, [0, total], [0, 1], { extrapolateRight: "clamp" });
-  const punchScale =
-    beat.layout === "zoom_punch"
-      ? interpolate(p, [0, 1], [1.24, 1.04], { easing: Easing.out(Easing.cubic) })
-      : interpolate(p, [0, 1], [1.04, 1.16]);
-  const hitFlash = localFrame < 2 ? 0.3 : 0;
-  const rgbShift = localFrame < 3 ? (3 - localFrame) * 6 : 0;
-
-  return (
-    <AbsoluteFill style={{ backgroundColor: "#06080B", overflow: "hidden" }}>
-      {beat.layout === "page_flip" ? (
-        /* 漫威招牌：3D 漫画书页翻页透视切入 */
-        <AbsoluteFill style={{ perspective: 1400, justifyContent: "center", alignItems: "center" }}>
-          <AbsoluteFill style={{ opacity: 0.4 }}>
-            <Img
-              src={staticFile(INTRO_IMAGES[beat.altImgIdx])}
-              style={{ width: "100%", height: "100%", objectFit: "cover", filter: "brightness(0.55) blur(3px)" }}
-            />
-          </AbsoluteFill>
+      {/* PHASE 1: 开篇两侧极简比例词 */}
+      {introSubOp > 0.01 && (
+        <AbsoluteFill style={{ pointerEvents: "none", opacity: introSubOp }}>
           <div
             style={{
-              width: "100%",
-              height: "100%",
-              transformOrigin: "left center",
-              transform: `rotateY(${interpolate(p, [0, 0.35, 1], [-22, 0, 4], {
-                easing: Easing.out(Easing.cubic),
-              })}deg) scale(${interpolate(p, [0, 1], [1.12, 1.04])})`,
-              boxShadow: "24px 0 60px rgba(0,0,0,0.85)",
-              borderRight: `3px solid ${beat.accent}`,
-              overflow: "hidden",
+              position: "absolute",
+              right: "54%",
+              top: "50%",
+              transform: "translateY(-50%)",
+              textAlign: "right",
+              fontFamily: MONO,
+              fontSize: 18,
+              letterSpacing: 7,
+              color: "#D6A878",
             }}
           >
-            <Img
-              src={staticFile(INTRO_IMAGES[beat.imgIdx])}
-              style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.16) saturate(1.1)" }}
-            />
+            REALITY · 1%
+          </div>
+          <div
+            style={{
+              position: "absolute",
+              left: "54%",
+              top: "50%",
+              transform: "translateY(-50%)",
+              textAlign: "left",
+              fontFamily: MONO,
+              fontSize: 18,
+              letterSpacing: 7,
+              color: "#B6D2E2",
+            }}
+          >
+            ENDLESS NETWORK · 99%
           </div>
         </AbsoluteFill>
-      ) : beat.layout === "full" || beat.layout === "zoom_punch" ? (
-        <AbsoluteFill>
-          <Img
-            src={staticFile(INTRO_IMAGES[beat.imgIdx])}
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-              transform: `scale(${punchScale.toFixed(4)})`,
-              filter: "contrast(1.14) saturate(1.08)",
-            }}
-          />
-          {rgbShift > 0 && (
-            <Img
-              src={staticFile(INTRO_IMAGES[beat.imgIdx])}
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                transform: `scale(${punchScale.toFixed(4)}) translateX(${rgbShift}px)`,
-                opacity: 0.42,
-                mixBlendMode: "screen",
-                filter: "hue-rotate(150deg) contrast(1.4)",
-              }}
-            />
-          )}
-        </AbsoluteFill>
-      ) : beat.layout === "split_diag" ? (
-        <>
-          <AbsoluteFill style={{ clipPath: "polygon(0 0, 58% 0, 46% 100%, 0 100%)" }}>
-            <Img
-              src={staticFile(INTRO_IMAGES[beat.imgIdx])}
-              style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                transform: `scale(${(1.06 + p * 0.1).toFixed(4)}) translateX(${interpolate(p, [0, 1], [-2, 1])}%)`,
-                filter: "contrast(1.15)",
-              }}
-            />
-          </AbsoluteFill>
-          <AbsoluteFill style={{ clipPath: "polygon(59.2% 0, 100% 0, 100% 100%, 47.2% 100%)" }}>
-            <Img
-              src={staticFile(INTRO_IMAGES[beat.altImgIdx])}
-              style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                transform: `scale(${(1.16 - p * 0.1).toFixed(4)}) translateX(${interpolate(p, [0, 1], [2, -1])}%)`,
-                filter: "contrast(1.18)",
-              }}
-            />
-          </AbsoluteFill>
-          <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
-            <line x1={W * 0.586} y1={0} x2={W * 0.466} y2={H} stroke={beat.accent} strokeWidth="4" opacity="0.88" />
-          </svg>
-        </>
-      ) : (
-        <AbsoluteFill style={{ flexDirection: "row", display: "flex", gap: 10, padding: "70px 28px", backgroundColor: "#040608" }}>
-          {[beat.imgIdx, beat.altImgIdx, (beat.imgIdx + 2) % INTRO_IMAGES.length].map((idx, col) => (
-            <div
-              key={col}
-              style={{
-                flex: 1,
-                height: "100%",
-                overflow: "hidden",
-                border: `1.5px solid ${col === 1 ? beat.accent : "rgba(255,255,255,0.22)"}`,
-                transform: `translateY(${(col - 1) * interpolate(p, [0, 1], [22, -10])}px)`,
-              }}
-            >
+      )}
+
+      {/* PHASE 2: 4 组双世界镜像对位呼吸 */}
+      {PAIRS.map((pair, idx) => {
+        if (frame < pair.start || frame > pair.end) return null;
+        const local = frame - pair.start;
+        const total = pair.end - pair.start;
+        const fadeIn = interpolate(local, [0, 18], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const fadeOut = interpolate(local, [total - 18, total], [1, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const op = Math.min(fadeIn, fadeOut);
+        const p = interpolate(local, [0, total], [0, 1], {
+          extrapolateRight: "clamp",
+          easing: Easing.inOut(Easing.sin),
+        });
+        const scaleL = 1.04 + 0.06 * p;
+        const scaleR = 1.10 - 0.06 * p;
+
+        return (
+          <AbsoluteFill key={idx} style={{ opacity: op }}>
+            {/* 左半屏：现实世界（2.39:1 暗暖胶片裁框 + 微暖对比） */}
+            <AbsoluteFill style={{ clipPath: "inset(78px 50.1% 78px 0)" }}>
               <Img
-                src={staticFile(INTRO_IMAGES[idx])}
+                src={staticFile(pair.leftImg)}
                 style={{
                   width: "100%",
                   height: "100%",
                   objectFit: "cover",
-                  transform: `scale(${(1.12 + col * 0.04 + p * 0.08).toFixed(4)})`,
-                  filter: col === 1 ? "contrast(1.2)" : "brightness(0.8) contrast(1.1)",
+                  objectPosition: "50% 28%",
+                  transform: `translateX(${pair.leftShiftX}%) scale(${scaleL.toFixed(4)})`,
+                  filter: "contrast(1.06) saturate(0.92) sepia(0.08)",
                 }}
               />
+              <AbsoluteFill
+                style={{
+                  background: "linear-gradient(90deg, rgba(8,6,5,0.34) 0%, transparent 32%, rgba(8,6,5,0.22) 100%)",
+                }}
+              />
+            </AbsoluteFill>
+
+            {/* 右半屏：无尽网络（无边框 16:9 临床冷白通透满屏） */}
+            <AbsoluteFill style={{ clipPath: "inset(0 0 0 50.1%)" }}>
+              <Img
+                src={staticFile(pair.rightImg)}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  objectPosition: "50% 26%",
+                  transform: `translateX(${pair.rightShiftX}%) scale(${scaleR.toFixed(4)})`,
+                  filter: "contrast(1.04) brightness(1.03) saturate(0.94)",
+                }}
+              />
+              <AbsoluteFill
+                style={{
+                  background:
+                    "linear-gradient(270deg, rgba(6,12,18,0.28) 0%, transparent 32%, rgba(6,12,18,0.18) 100%), linear-gradient(0deg, rgba(5,10,16,0.68) 0%, rgba(5,10,16,0.22) 9%, transparent 18%)",
+                }}
+              />
+            </AbsoluteFill>
+
+            {/* 底部左右极克制对位文字 */}
+            <div
+              style={{
+                position: "absolute",
+                right: "52.5%",
+                bottom: 28,
+                fontFamily: MONO,
+                fontSize: 15,
+                letterSpacing: 6,
+                color: "rgba(226,188,144,0.88)",
+                textShadow: "0 1px 10px rgba(0,0,0,0.92)",
+              }}
+            >
+              {pair.leftTag}
             </div>
-          ))}
+            <div
+              style={{
+                position: "absolute",
+                left: "52.5%",
+                bottom: 28,
+                fontFamily: MONO,
+                fontSize: 15,
+                letterSpacing: 6,
+                color: "rgba(218,238,250,0.94)",
+                textShadow: "0 1px 12px rgba(4,9,16,0.96), 0 0 24px rgba(4,9,16,0.75)",
+              }}
+            >
+              {pair.rightTag}
+            </div>
+          </AbsoluteFill>
+        );
+      })}
+
+      {/* PHASE 3: 边界触碰与碎裂（现实人手 × 数字手） */}
+      {touchOp > 0.01 && (
+        <AbsoluteFill style={{ opacity: touchOp }}>
+          <Img
+            src={staticFile("shared/intro/intro_06.jpg")}
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              transform: `scale(${touchScale.toFixed(4)})`,
+              filter: "contrast(1.08) brightness(0.94)",
+            }}
+          />
+          <AbsoluteFill
+            style={{
+              boxShadow: "inset 0 0 180px rgba(4,6,9,0.68)",
+              pointerEvents: "none",
+            }}
+          />
+          {/* 帧 452 玻璃裂痕从指尖接触点向四周蔓延 */}
+          {crackProg > 0.01 && (
+            <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
+              <g stroke="#F4FAFF" strokeWidth="1.8" fill="none" opacity={0.85 * (1 - crackProg * 0.25)}>
+                <path d="M 960 540 L 890 430 L 835 310 L 790 180" strokeDasharray="520" strokeDashoffset={520 * (1 - crackProg)} />
+                <path d="M 960 540 L 1035 450 L 1110 340 L 1185 210" strokeDasharray="520" strokeDashoffset={520 * (1 - crackProg)} />
+                <path d="M 960 540 L 870 620 L 760 725 L 650 860" strokeDasharray="520" strokeDashoffset={520 * (1 - crackProg)} />
+                <path d="M 960 540 L 1055 615 L 1140 740 L 1245 890" strokeDasharray="520" strokeDashoffset={520 * (1 - crackProg)} />
+                <path d="M 960 540 L 795 510 L 640 535" strokeDasharray="360" strokeDashoffset={360 * (1 - crackProg)} />
+                <path d="M 960 540 L 1130 560 L 1295 520" strokeDasharray="360" strokeDashoffset={360 * (1 - crackProg)} />
+              </g>
+            </svg>
+          )}
         </AbsoluteFill>
       )}
 
-      <div
-        style={{
-          position: "absolute",
-          top: 38,
-          right: 48,
-          fontFamily: MONO,
-          fontSize: 16,
-          letterSpacing: 4,
-          color: beat.accent,
-          backgroundColor: "rgba(6,10,14,0.68)",
-          padding: "5px 14px",
-          borderRight: `3px solid ${beat.accent}`,
-        }}
-      >
-        {beat.code}
-      </div>
-
-      {hitFlash > 0 && (
-        <AbsoluteFill style={{ backgroundColor: "#FFFFFF", opacity: hitFlash, pointerEvents: "none" }} />
+      {/* 中央垂直微光“边界线”（The Edge） */}
+      {edgeLineOp > 0.01 && (
+        <div
+          style={{
+            position: "absolute",
+            left: W / 2 - 1,
+            top: 0,
+            width: 2,
+            height: edgeLineH,
+            background:
+              "linear-gradient(180deg, rgba(182,212,228,0.1) 0%, #EDE2C2 32%, #FFFFFF 50%, #9FC2D6 70%, rgba(166,72,55,0.15) 100%)",
+            boxShadow: "0 0 18px rgba(237,226,194,0.55), 0 0 38px rgba(159,194,214,0.32)",
+            opacity: edgeLineOp,
+            pointerEvents: "none",
+            zIndex: 8,
+          }}
+        />
       )}
+
+      {/* 玻璃裂开一瞬克制微闪 */}
+      {crackFlash > 0.01 && (
+        <AbsoluteFill
+          style={{
+            background: "radial-gradient(circle at 50% 50%, rgba(255,250,236,0.92) 0%, rgba(180,214,232,0.28) 45%, transparent 78%)",
+            opacity: crackFlash,
+            pointerEvents: "none",
+            zIndex: 10,
+          }}
+        />
+      )}
+
+      {/* 36 颗缓慢漂浮的冷金碎尘 */}
+      {frame >= 456 && (
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex: 9 }}>
+          {dust.map((d, i) => (
+            <circle key={i} cx={d.x} cy={d.y} r={d.r} fill={d.col} opacity={d.op} />
+          ))}
+        </svg>
+      )}
+
+      {/* PHASE 4: 极简高贵冷峻主标题《意识的边疆》定格 */}
+      {frame >= 510 && (
+        <AbsoluteFill
+          style={{
+            justifyContent: "center",
+            alignItems: "center",
+            opacity: titleIn,
+            zIndex: 12,
+          }}
+        >
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+            <div
+              style={{
+                fontFamily: SERIF,
+                fontSize: 104,
+                fontWeight: 500,
+                letterSpacing: titleTrack,
+                textIndent: titleTrack,
+                backgroundImage: `linear-gradient(108deg, #DCE6EC 0%, #F4EFE2 ${Math.max(5, titleSweep - 14)}%, #FFF8E0 ${titleSweep}%, #CFDCE4 ${Math.min(95, titleSweep + 14)}%, #B9CBD6 100%)`,
+                WebkitBackgroundClip: "text",
+                color: "transparent",
+                filter: "drop-shadow(0 8px 28px rgba(0,0,0,0.85)) drop-shadow(0 0 18px rgba(214,198,156,0.22))",
+              }}
+            >
+              {meta.seriesTitle}
+            </div>
+
+            <div
+              style={{
+                width: axisW,
+                height: 1.5,
+                background:
+                  "linear-gradient(90deg, transparent 0%, rgba(186,120,86,0.75) 28%, #EFE2BE 50%, rgba(154,190,212,0.78) 72%, transparent 100%)",
+                margin: "28px 0 24px",
+              }}
+            />
+
+            <div
+              style={{
+                fontFamily: MONO,
+                fontSize: 20,
+                letterSpacing: 11,
+                textIndent: 11,
+                color: "rgba(218,230,238,0.86)",
+                opacity: engOp,
+              }}
+            >
+              {meta.seriesEnglish}
+            </div>
+            <div
+              style={{
+                fontFamily: MONO,
+                fontSize: 13,
+                letterSpacing: 7,
+                textIndent: 7,
+                color: "rgba(214,198,156,0.58)",
+                opacity: engOp,
+                marginTop: 14,
+              }}
+            >
+              2157 · REALITY VS ENDLESS NETWORK
+            </div>
+          </div>
+        </AbsoluteFill>
+      )}
+
+      {/* 全局克制暗角 */}
+      <AbsoluteFill
+        style={{
+          boxShadow: "inset 0 0 140px rgba(0,0,0,0.56)",
+          pointerEvents: "none",
+          zIndex: 15,
+        }}
+      />
     </AbsoluteFill>
   );
 };

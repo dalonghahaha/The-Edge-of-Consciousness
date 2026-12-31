@@ -78,6 +78,8 @@ function applyAcousticFilter(inMp3, outWav, filterType) {
     af = "aresample=44100,highpass=f=260,aecho=0.82:0.75:38|82:0.28|0.16,aformat=channel_layouts=mono";
   } else if (filterType === "deepwater") {
     af = "aresample=44100,highpass=f=180,lowpass=f=2400,aecho=0.8:0.75:55|120:0.32|0.18,volume=1.25,aformat=channel_layouts=mono";
+  } else if (filterType === "whisper") {
+    af = "aresample=44100,highpass=f=170,equalizer=f=320:width_type=o:width=1.2:g=-3.0,equalizer=f=4800:width_type=o:width=1.4:g=2.5,lowpass=f=7600,aformat=channel_layouts=mono";
   }
   execFileSync("ffmpeg", ["-y", "-v", "error", "-i", inMp3, "-af", af, "-ar", "44100", "-ac", "1", outWav]);
 }
@@ -106,10 +108,15 @@ for (const shot of shots) {
     const voice = base.voice;
     const speed = line.speed ?? base.speed;
     const pitch = line.pitch ?? base.pitch;
-    const emotion = line.emotion || undefined;
-    const filter = line.filter ?? base.defaultFilter ?? null;
+    const rawEmotion = line.emotion || undefined;
+    const isWhisper = rawEmotion === "whisper";
+    // speech-2.8-hd 不支持 whisper 枚举，映射到低沉的 sad + 近麦轻声滤波器
+    const emotion = isWhisper ? "sad" : rawEmotion;
+    const volume = line.volume ?? base.volume ?? (isWhisper ? 0.78 : 1);
+    const filter = line.filter ?? base.defaultFilter ?? (isWhisper ? "whisper" : null);
 
     const mergedOpts = { sample_rate: castCfg.sampleRate || 32000, pitch };
+    if (volume !== 1) mergedOpts.volume = volume;
     if (emotion) mergedOpts.emotion = emotion;
     const fp = tts.fingerprint(line.text, voice, speed, mergedOpts);
 
@@ -125,11 +132,13 @@ for (const shot of shots) {
       fs.copyFileSync(hit.metaPath, rawMeta);
     }
 
+    const extra = { pitch, sample_rate: castCfg.sampleRate || 32000 };
+    if (volume !== 1) extra.volume = volume;
     const res = await tts.synth(line.text, rawPath, {
       voice,
       speed,
       emotion,
-      extra: { pitch, sample_rate: castCfg.sampleRate || 32000 },
+      extra,
       useCache: true,
     });
     if (res.cacheHit) reused++;

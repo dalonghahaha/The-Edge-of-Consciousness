@@ -46,7 +46,7 @@ def main():
         "scriptSource": args.script or f"02-分集剧本/第{args.num:02d}集-{args.title}.md",
         "defaultBgm": "bgm_wasteland_dawn",
         "seriesIntro": True,
-        "introSec": 30.0,
+        "introSec": 22.0,
         "openSec": 3.5,
         "endSec": 5.0,
     }

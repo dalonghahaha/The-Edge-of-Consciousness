@@ -33,3 +33,4 @@ studio/episodes/*/qc/
 studio/episodes/*/assets/_raw*/
 studio/episodes/*/assets/audio/
 studio/shared/bgm/*.mp3
+studio/shared/sfx/*.mp3

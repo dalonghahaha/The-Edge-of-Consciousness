@@ -1,0 +1,17 @@
+{
+  "id": "ep03-the-crack",
+  "episodeNumber": 3,
+  "seriesTitle": "意识的边疆",
+  "seriesEnglish": "THE EDGE OF CONSCIOUSNESS",
+  "episodeLabel": "第三集",
+  "title": "裂缝",
+  "subtitle": "第三集 · 裂缝",
+  "endTitle": "第三集 完",
+  "nextPreview": "下集预告 · 父亲的秘密",
+  "scriptSource": "02-分集剧本/第03集-裂缝.md",
+  "defaultBgm": "bgm_wasteland_dawn",
+  "seriesIntro": true,
+  "introSec": 22.0,
+  "openSec": 3.5,
+  "endSec": 5.0
+}

@@ -15,14 +15,14 @@ studio/
 │   └── public/shared       # [运行时软链，gitignored] 指向 studio/shared/
 ├── shared/                 # 跨集复用的全局设定与资产
 │   ├── style.json          # 1995 日式硬核科幻动画风格前缀与无角标裁切参数
-│   ├── cast.json           # 全系列 33 角色 MiniMax speech-2.8-hd 音色与声学滤波表
+│   ├── cast.json           # 全系列 37 角色 MiniMax speech-2.8-hd 音色与声学滤波表（含零/女孩/岑安等）
 │   ├── intro/              # 全系列 40 集共用片头 6 张专属视觉大片
-│   ├── characters/         # 6 张核心角色视觉锚点参考图（林夏/老汤姆/帕斯卡/晨光/陈博士/医监官）
+│   ├── characters/         # 7 张核心角色视觉锚点参考图（林夏/零/老汤姆/帕斯卡/晨光/陈博士/医监官）
 │   ├── bgm/                # prompts.json 入库（20 首全系列情绪原声）；Lyria 3.5 MP3 本地缓存
 │   └── sfx/                # catalog.json 入库（30 条真实录音 Foley 拟音库）；MP3 本地缓存
 ├── tools/                  # 全系列通用 CLI 工具链（统一以 --ep <ep-id> 驱动）
 │   ├── init_episode.py     # 初始化新分集目录与脚手架（默认 22s 方案 A 片头）
-│   ├── gen_images.mjs      # 静默后台调用 gemini-mac-mcp 批量生图（不抢焦点、无角标）
+│   ├── gen_images.mjs      # 静默后台调用 gemini-mac-mcp 批量生图（不抢焦点、无角标、-27027 限额自检）
 │   ├── gen_tts.mjs         # MiniMax 按内容 SHA1 指纹增量合成对白（支持 whisper 近麦滤波、语速/音量演技）
 │   ├── gen_bgm.py          # Gemini lyria-3.5 生成 20 首全系列情绪主题配乐与片头曲
 │   ├── mix_master.py       # v3 母带引擎：22s《边界线》片头音轨 + 30 轨真实 Foley + 20 曲 BGM + J-Cut + 负间隔抢话 + 立体声场 + 逐字字幕
@@ -30,8 +30,10 @@ studio/
 │   ├── render_episode.sh   # 软链绑定 + 8 分块渲染 + 连续母带音轨混流（支持 --smoke / --force）
 │   └── cut_teaser.sh       # 一鱼两吃：按镜号从成片快速切出 16:9 与 9:16 竖屏宣发切片
 └── episodes/
-    ├── ep01-dawn/              # 第 01 集《黎明之前》（v3 标杆：22s《边界线》片头 + 84 镜 + 14 首 BGM + 真实 Foley + 切景分格）
-    └── ep02-endless-network/   # 第 02 集《无尽网络》（v3 标杆：22s《边界线》片头 + 90 镜 + 15 首 BGM + 真实 Foley + 紧凑开篇 + 切景分格）
+    ├── ep01-dawn/              # 第 01 集《黎明之前》（v3：22s《边界线》片头 + 84 镜 + 14 首 BGM + 真实 Foley）
+    ├── ep02-endless-network/   # 第 02 集《无尽网络》（v3：22s《边界线》片头 + 90 镜 + 15 首 BGM + 真实 Foley）
+    ├── ep03-the-crack/         # 第 03 集《裂缝》（v3：22s《边界线》片头 + 61 镜 + 12 首 BGM + 115 条真实 Foley，16 分 02 秒）
+    └── ep04-fathers-secret/    # 第 04 集《父亲的秘密》（v3：22s《边界线》片头 + 61 镜 + 14 首 BGM + 105 条真实 Foley，14 分 28 秒）
         ├── meta.json       # 分集元数据（片头/片尾卡文案、默认 BGM）
         ├── shots.json      # 逐镜分镜脚本（转场、旁白/对白、情绪、滤波、拟音）
         ├── prompts.json    # 分镜插画索引 / 生图提示词

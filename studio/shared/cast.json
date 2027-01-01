@@ -35,6 +35,10 @@
     "老诗人":     { "voice": "Chinese (Mandarin)_Humorous_Elder",     "speed": 0.89, "pitch": -2, "faction": "protagonist" },
     "小男孩":     { "voice": "cute_boy",                              "speed": 1.00, "pitch": 1,  "faction": "protagonist" },
     "父亲":       { "voice": "Chinese (Mandarin)_Gentleman",          "speed": 0.98, "pitch": -1, "faction": "protagonist" },
-    "队员":       { "voice": "male-qn-jingying",                      "speed": 1.02, "pitch": -1, "faction": "reality" }
+    "队员":       { "voice": "male-qn-jingying",                      "speed": 1.02, "pitch": -1, "faction": "reality" },
+    "零":         { "voice": "lengdan_xiongzhang",                    "speed": 0.99, "pitch": 0,  "faction": "protagonist" },
+    "女孩":       { "voice": "Chinese (Mandarin)_Warm_Girl",          "speed": 0.98, "pitch": 0,  "faction": "protagonist" },
+    "雨夜女人":   { "voice": "female-chengshu",                       "speed": 0.90, "pitch": -2, "faction": "protagonist", "defaultFilter": "hall" },
+    "岑安":       { "voice": "Chinese (Mandarin)_Sweet_Lady",         "speed": 0.95, "pitch": 0,  "faction": "system", "defaultFilter": "hall" }
   }
 }

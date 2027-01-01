@@ -1,0 +1,3268 @@
+{
+  "fps": 30,
+  "introFrames": 660,
+  "openFrames": 105,
+  "endFrames": 150,
+  "totalFrames": 28860,
+  "masterAudio": "current/audio/master.mp3",
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "ep03_s01.jpg",
+      "world": "network",
+      "transitionIn": "fade_in",
+      "transitionOut": "none",
+      "locationTag": "第三日 · 清晨  |  无尽网络 · 林夏公寓",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": {
+        "fromScale": 1.02,
+        "toScale": 1.11,
+        "fromX": -1.2,
+        "toX": 1,
+        "fromY": 0.4,
+        "toY": -0.3
+      },
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": {
+        "numeral": "I",
+        "title": "第 三 天",
+        "subtitle": "门缝一旦看见，就再关不上",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 765,
+      "frames": 480,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "第三天到了",
+          "startFrame": 61,
+          "endFrame": 96,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "系统日出照常铺满晴海湾",
+          "startFrame": 96,
+          "endFrame": 186,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "连微光粒子都被算得刚好动人",
+          "startFrame": 186,
+          "endFrame": 292,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "林夏一夜未眠，觉得自己像一层正在脱落的漆",
+          "startFrame": 292,
+          "endFrame": 470,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "image": "ep03_s02.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 1245,
+      "frames": 322,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "终端排班表密密麻麻",
+          "startFrame": 4,
+          "endFrame": 75,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "最底端却安静钉着一枚针般的私人提醒",
+          "startFrame": 75,
+          "endFrame": 231,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "东区旧教堂",
+          "startFrame": 231,
+          "endFrame": 312,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "image": "ep03_s03.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.48,
+        "dimOuter": 0.4
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 1567,
+      "frames": 435,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "镜子没有再浮字",
+          "startFrame": 7,
+          "endFrame": 54,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "它越安静，越像在等她自己做决定",
+          "startFrame": 54,
+          "endFrame": 187,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "如果这是陷阱，你们已经成功一半了",
+          "startFrame": 192,
+          "endFrame": 312,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "因为我还是会去",
+          "startFrame": 312,
+          "endFrame": 402,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "image": "ep03_s04.jpg",
+      "world": "reality",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "同一清晨  |  现实世界 · 东区旧教堂外围",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2002,
+      "frames": 470,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "现实荒原，晨光带着修补者潜伏在半塌钟楼里",
+          "startFrame": 6,
+          "endFrame": 171,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "废墟间闪着隐形监控球的淡折光",
+          "startFrame": 171,
+          "endFrame": 290,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "地底传来的震动越来越沉",
+          "startFrame": 290,
+          "endFrame": 406,
+          "hud": false
+        },
+        {
+          "speaker": "队员",
+          "text": "他们今天像是要收网",
+          "startFrame": 411,
+          "endFrame": 461,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "image": "ep03_s05.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.48,
+        "scale": 1.25,
+        "x": -2.2,
+        "y": -1.5,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2472,
+      "frames": 201,
+      "clauses": [
+        {
+          "speaker": "晨光",
+          "text": "汤姆叔，外围压力更大了",
+          "startFrame": 0,
+          "endFrame": 72,
+          "hud": false
+        },
+        {
+          "speaker": "老汤姆",
+          "text": "看见“他”了吗？",
+          "startFrame": 72,
+          "endFrame": 100,
+          "hud": false
+        },
+        {
+          "speaker": "晨光",
+          "text": "没看到。你就这么肯定她会来？",
+          "startFrame": 100,
+          "endFrame": 192,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "image": "ep03_s06.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 2673,
+      "frames": 473,
+      "clauses": [
+        {
+          "speaker": "老汤姆",
+          "text": "他如果今天现身，说明那姑娘要到了",
+          "startFrame": 4,
+          "endFrame": 84,
+          "hud": false
+        },
+        {
+          "speaker": "老汤姆",
+          "text": "陈守诚的女儿要是连这点胆子都没有",
+          "startFrame": 84,
+          "endFrame": 180,
+          "hud": false
+        },
+        {
+          "speaker": "老汤姆",
+          "text": "他也不会把门留到今天",
+          "startFrame": 180,
+          "endFrame": 248,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "晨光知道老汤姆嘴硬——真到这一步",
+          "startFrame": 253,
+          "endFrame": 352,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "他比谁都怕把一个年轻人拖进漩涡",
+          "startFrame": 352,
+          "endFrame": 463,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "image": "ep03_s07.jpg",
+      "world": "network",
+      "transitionIn": "white_flash",
+      "transitionOut": "none",
+      "locationTag": "上午  |  无尽网络 · 创作层环形会议室",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 3146,
+      "frames": 594,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "创作层例会照常进行",
+          "startFrame": 8,
+          "endFrame": 77,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "三十多名雕刻师围坐在悬浮玻璃厅里",
+          "startFrame": 77,
+          "endFrame": 200,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "头顶永远是算好的蓝天",
+          "startFrame": 200,
+          "endFrame": 303,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "本周用户满意度提升百分之零点七",
+          "startFrame": 308,
+          "endFrame": 375,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "但个别同事对“原始痛感保留”的兴趣",
+          "startFrame": 375,
+          "endFrame": 469,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "若演变成职业偏移，需要及时校正",
+          "startFrame": 469,
+          "endFrame": 584,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "image": "ep03_s08.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": 2,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": {
+        "side": "left",
+        "startRatio": 0.22,
+        "endRatio": 0.88,
+        "originX": 51,
+        "originY": 36,
+        "zoom": 1.55,
+        "label": "SURVEILLANCE"
+      },
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 3740,
+      "frames": 461,
+      "clauses": [
+        {
+          "speaker": "主管",
+          "text": "文明的进步，本来就是去掉冗余痛苦",
+          "startFrame": 4,
+          "endFrame": 86,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "另外，东区旧档案层本周出现三次异常访问",
+          "startFrame": 86,
+          "endFrame": 213,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "权限部正在排查",
+          "startFrame": 213,
+          "endFrame": 284,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "这话像一枚没写名字的子弹，直直打在林夏耳边",
+          "startFrame": 289,
+          "endFrame": 452,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "image": "ep03_s09.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.52,
+        "scale": 1.26,
+        "x": -2,
+        "y": -1.8,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 4201,
+      "frames": 401,
+      "clauses": [
+        {
+          "speaker": "主管",
+          "text": "林医生，留一下",
+          "startFrame": 2,
+          "endFrame": 48,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "你父亲的事，联邦理解",
+          "startFrame": 48,
+          "endFrame": 109,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "但你是创作层最珍贵的刀——珍贵的刀",
+          "startFrame": 109,
+          "endFrame": 242,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "不应该自己先裂",
+          "startFrame": 242,
+          "endFrame": 279,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "如果刀发现自己一直在替错误的人做事呢？",
+          "startFrame": 279,
+          "endFrame": 392,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "image": "ep03_s10.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.44,
+        "dimOuter": 0.42
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 4602,
+      "frames": 207,
+      "clauses": [
+        {
+          "speaker": "主管",
+          "text": "那就说明，刀不该去想谁对谁错",
+          "startFrame": 4,
+          "endFrame": 82,
+          "hud": false
+        },
+        {
+          "speaker": "主管",
+          "text": "它只需要被用得足够锋利",
+          "startFrame": 82,
+          "endFrame": 174,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "image": "ep03_s11.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "上午  |  创作层外廊 · 设备检修廊",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.48,
+        "scale": 1.26,
+        "x": 2.4,
+        "y": -1.6,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 4809,
+      "frames": 493,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "刚出会议室",
+          "startFrame": 0,
+          "endFrame": 30,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "周芮就把林夏拉进暂时关闭的检修廊",
+          "startFrame": 30,
+          "endFrame": 150,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "权限部在查你！",
+          "startFrame": 156,
+          "endFrame": 198,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "有人手动调高了追踪权重——",
+          "startFrame": 198,
+          "endFrame": 289,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "昨晚甚至有人调了你父亲的旧档案访问记录！",
+          "startFrame": 289,
+          "endFrame": 391,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "谢谢",
+          "startFrame": 391,
+          "endFrame": 414,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "你不会今天还想去东区吧？",
+          "startFrame": 414,
+          "endFrame": 483,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "image": "ep03_s12.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.25,
+        "x": -1.8,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 5302,
+      "frames": 344,
+      "clauses": [
+        {
+          "speaker": "周芮",
+          "text": "你像极了明知高压线会电死人",
+          "startFrame": 4,
+          "endFrame": 85,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "还非要伸手摸一下的人",
+          "startFrame": 85,
+          "endFrame": 146,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "也许因为我终于开始怀疑",
+          "startFrame": 146,
+          "endFrame": 207,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "这整座城市都是靠那根线亮起来的",
+          "startFrame": 207,
+          "endFrame": 324,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "image": "ep03_s13.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 5646,
+      "frames": 277,
+      "clauses": [
+        {
+          "speaker": "周芮",
+          "text": "十二年前停用的旧检修通行片",
+          "startFrame": 4,
+          "endFrame": 77,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "还能骗过旧层门禁",
+          "startFrame": 77,
+          "endFrame": 131,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "别说是我给的——现在快滚，在我理智回来之前",
+          "startFrame": 131,
+          "endFrame": 268,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "image": "ep03_s14.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.52,
+        "dimOuter": 0.44
+      },
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 5923,
+      "frames": 570,
+      "clauses": [
+        {
+          "speaker": "周芮",
+          "text": "还有一件事——",
+          "startFrame": 4,
+          "endFrame": 60,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "昨晚我在底层索引里看见你父亲的状态码",
+          "startFrame": 60,
+          "endFrame": 187,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "不是死亡，不是注销，也不是冻结",
+          "startFrame": 187,
+          "endFrame": 301,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "是“迁移成功，主体去向封存”",
+          "startFrame": 309,
+          "endFrame": 416,
+          "hud": false
+        },
+        {
+          "speaker": "周芮",
+          "text": "联邦知道他最后去了哪里",
+          "startFrame": 416,
+          "endFrame": 539,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "image": "ep03_s15.jpg",
+      "world": "reality",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "中午  |  现实世界 · 东区旧教堂外围",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6493,
+      "frames": 264,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "午后的风更硬，刮过破碎彩窗和残存钟架",
+          "startFrame": 6,
+          "endFrame": 146,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "发出细细的金属颤响",
+          "startFrame": 146,
+          "endFrame": 255,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "image": "ep03_s16.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.48,
+        "scale": 1.26,
+        "x": 2.2,
+        "y": -1.5,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 6757,
+      "frames": 415,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "晨光耳麦里忽然闯进一阵不属于修补者频段的电流呼吸",
+          "startFrame": 4,
+          "endFrame": 185,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "北侧……别动……有眼。她今天会来",
+          "startFrame": 190,
+          "endFrame": 346,
+          "hud": false
+        },
+        {
+          "speaker": "晨光",
+          "text": "你是谁？你怎么知道？",
+          "startFrame": 346,
+          "endFrame": 405,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "image": "ep03_s17.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 7172,
+      "frames": 226,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "只有一阵被切断前的失真声，频道归于死寂",
+          "startFrame": 4,
+          "endFrame": 165,
+          "hud": false
+        },
+        {
+          "speaker": "队员",
+          "text": "谁？",
+          "startFrame": 171,
+          "endFrame": 187,
+          "hud": false
+        },
+        {
+          "speaker": "晨光",
+          "text": "鬼",
+          "startFrame": 187,
+          "endFrame": 203,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "image": "ep03_s18.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "午后  |  无尽网络 · 林夏工作室",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 7398,
+      "frames": 589,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "林夏提交了极普通的请假申请",
+          "startFrame": 7,
+          "endFrame": 91,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "系统热情弹出沉浸睡眠、免费纾解",
+          "startFrame": 91,
+          "endFrame": 246,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "幸福顾问三种方案，唯独“离开”被标灰暂缓",
+          "startFrame": 246,
+          "endFrame": 446,
+          "hud": false
+        },
+        {
+          "speaker": "系统",
+          "text": "离开创作层申请暂缓，需主管追加审核",
+          "startFrame": 452,
+          "endFrame": 579,
+          "hud": true
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "image": "ep03_s19.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 7987,
+      "frames": 714,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "她迅速伪造六小时工作空窗，正要离线",
+          "startFrame": 4,
+          "endFrame": 110,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "一个紧急个案窗口突然弹开——",
+          "startFrame": 110,
+          "endFrame": 232,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "画面里是个哭红眼的十七岁女孩",
+          "startFrame": 232,
+          "endFrame": 350,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "身后飘着缓慢的白色花瓣",
+          "startFrame": 350,
+          "endFrame": 437,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "对不起……我本来想找丧失安抚组",
+          "startFrame": 442,
+          "endFrame": 538,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "可他们一直推“平静版本记忆修整”",
+          "startFrame": 538,
+          "endFrame": 639,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "我不想要那个",
+          "startFrame": 639,
+          "endFrame": 704,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "image": "ep03_s20.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.24,
+        "x": 1.5,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 8701,
+      "frames": 494,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "你想保留什么？",
+          "startFrame": 7,
+          "endFrame": 45,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "我妈今天上传了",
+          "startFrame": 45,
+          "endFrame": 89,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "可进舱前她最后跟我说，她其实很怕",
+          "startFrame": 89,
+          "endFrame": 210,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "让我别把那种怕忘掉——",
+          "startFrame": 210,
+          "endFrame": 297,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "如果我现在就被修得很平静",
+          "startFrame": 297,
+          "endFrame": 376,
+          "hud": false
+        },
+        {
+          "speaker": "女孩",
+          "text": "我是不是把她最后一点真的情绪也丢掉了？",
+          "startFrame": 376,
+          "endFrame": 484,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "image": "ep03_s21.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.44,
+        "dimOuter": 0.38
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 9195,
+      "frames": 401,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "右上角不断闪出标准安抚脚本",
+          "startFrame": 4,
+          "endFrame": 104,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "林夏沉默片刻，抬手把推荐全部关掉",
+          "startFrame": 104,
+          "endFrame": 236,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "你没排错。也不是每一种痛都必须立刻被修掉",
+          "startFrame": 241,
+          "endFrame": 379,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "image": "ep03_s22.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 9596,
+      "frames": 552,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "把母亲进舱前最后那段原始记忆锁起来",
+          "startFrame": 7,
+          "endFrame": 106,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "去申请“人工延迟哀伤保护”——",
+          "startFrame": 106,
+          "endFrame": 192,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "这个选项很冷门，但还没被删",
+          "startFrame": 192,
+          "endFrame": 302,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "通话黑屏",
+          "startFrame": 307,
+          "endFrame": 340,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "她第一次在工作里",
+          "startFrame": 340,
+          "endFrame": 398,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "明明白白站到了系统默认答案的对面",
+          "startFrame": 398,
+          "endFrame": 542,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "image": "ep03_s23.jpg",
+      "world": "network",
+      "transitionIn": "dip_black",
+      "transitionOut": "none",
+      "locationTag": "下午  |  无尽网络 · 认知回收口旧通道",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 10148,
+      "frames": 426,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "旧通行片扫开一道极细蓝光，废弃铁门解锁",
+          "startFrame": 14,
+          "endFrame": 159,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "通道两侧流动着暗色数据管线，没有广告与音乐",
+          "startFrame": 159,
+          "endFrame": 312,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "只有系统冰冷坚硬的原声",
+          "startFrame": 312,
+          "endFrame": 416,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "image": "ep03_s24.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 10574,
+      "frames": 448,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "玻璃墙后堆着无数被压缩成灰白色块体的未归档情绪残片—",
+          "startFrame": 7,
+          "endFrame": 208,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "—悲伤、羞耻、恐惧与悔意",
+          "startFrame": 208,
+          "endFrame": 348,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "像被清扫进地下室的旧家具",
+          "startFrame": 348,
+          "endFrame": 438,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "image": "ep03_s25.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 11022,
+      "frames": 426,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "通道尽头闪过一道极淡人影",
+          "startFrame": 4,
+          "endFrame": 98,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "追至拐角空无一人",
+          "startFrame": 98,
+          "endFrame": 182,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "只剩墙面短暂浮起一行迅速被抹平的字",
+          "startFrame": 182,
+          "endFrame": 327,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "别走常规门",
+          "startFrame": 327,
+          "endFrame": 416,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "image": "ep03_s26.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 11448,
+      "frames": 417,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "鬼使神差地，她把手贴上玻璃",
+          "startFrame": 7,
+          "endFrame": 100,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "一团灰白残片受体温惊动缓缓浮来",
+          "startFrame": 100,
+          "endFrame": 227,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "隔着玻璃贴上她的掌心——",
+          "startFrame": 227,
+          "endFrame": 313,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "一段雨夜感知瞬间撞进脑海",
+          "startFrame": 313,
+          "endFrame": 407,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "image": "ep03_s27.jpg",
+      "world": "reality",
+      "transitionIn": "white_flash",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.48,
+        "dimOuter": 0.42
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 11865,
+      "frames": 384,
+      "clauses": [
+        {
+          "speaker": "系统",
+          "text": "检测到持续哀伤，是否为您优化承受强度？",
+          "startFrame": 8,
+          "endFrame": 141,
+          "hud": true
+        },
+        {
+          "speaker": "雨夜女人",
+          "text": "不用。疼一点也行。不然我怕我忘了他",
+          "startFrame": 149,
+          "endFrame": 350,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "image": "ep03_s28.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 12249,
+      "frames": 343,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "林夏猛然抽手，呼吸大乱",
+          "startFrame": 4,
+          "endFrame": 87,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "那些堆在地下的根本不是被治掉的废物——",
+          "startFrame": 87,
+          "endFrame": 225,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "那是无数人坚持成为自己的权利",
+          "startFrame": 225,
+          "endFrame": 333,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "image": "ep03_s29.jpg",
+      "world": "network",
+      "transitionIn": "dip_black",
+      "transitionOut": "none",
+      "locationTag": "傍晚  |  无尽网络 · 东区旧城区档案层",
+      "fx": "scanlines",
+      "still": false,
+      "cam": {
+        "fromScale": 1.03,
+        "toScale": 1.12,
+        "fromX": -1.2,
+        "toX": 1.2,
+        "fromY": 0.3,
+        "toY": -0.4
+      },
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": {
+        "numeral": "II",
+        "title": "零 与 裂 缝",
+        "subtitle": "无尽网络的背面",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 12592,
+      "frames": 531,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "走出维护廊",
+          "startFrame": 62,
+          "endFrame": 90,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "东区旧档案层像一座被弃置的低清模型",
+          "startFrame": 90,
+          "endFrame": 242,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "楼缘闪着失帧白线，而街区中央那座残败旧教堂",
+          "startFrame": 242,
+          "endFrame": 424,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "与现实几乎一模一样",
+          "startFrame": 424,
+          "endFrame": 521,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "image": "ep03_s30.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 13123,
+      "frames": 357,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "她推开教堂大门",
+          "startFrame": 7,
+          "endFrame": 47,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "没有神像，也没有联邦追兵",
+          "startFrame": 47,
+          "endFrame": 120,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "只有斜落的残光与祭坛后深沉的阴影",
+          "startFrame": 120,
+          "endFrame": 278,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你比我想的还早一点",
+          "startFrame": 284,
+          "endFrame": 337,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "image": "ep03_s31.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.25,
+        "x": 1.8,
+        "y": -1.8,
+        "style": "hard"
+      },
+      "panelInset": {
+        "side": "right",
+        "startRatio": 0.24,
+        "endRatio": 0.9,
+        "originX": 53,
+        "originY": 28,
+        "zoom": 1.65,
+        "label": "ZERO"
+      },
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 13480,
+      "frames": 582,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "林夏本能摸向腰侧干扰器",
+          "startFrame": 4,
+          "endFrame": 85,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "走出的年轻人二十来岁，五官冷净",
+          "startFrame": 85,
+          "endFrame": 202,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "眼神深得像系统里一块没被磨平的硬片",
+          "startFrame": 202,
+          "endFrame": 361,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "你是谁？",
+          "startFrame": 367,
+          "endFrame": 394,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "我叫零",
+          "startFrame": 394,
+          "endFrame": 412,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你可以把我理解成",
+          "startFrame": 412,
+          "endFrame": 471,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "一个从联邦脑子里逃出来的错误",
+          "startFrame": 471,
+          "endFrame": 560,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "image": "ep03_s32.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.25,
+        "x": -2.2,
+        "y": -1.6,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14062,
+      "frames": 385,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "镜子里的字是你写的？旧脉冲也是你截给我的？",
+          "startFrame": 0,
+          "endFrame": 117,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "一半是我，一半不是",
+          "startFrame": 117,
+          "endFrame": 195,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你父亲确实给你留了东西",
+          "startFrame": 195,
+          "endFrame": 280,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "我只是替他把门重新打开了一点",
+          "startFrame": 280,
+          "endFrame": 376,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "image": "ep03_s33.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": 2,
+        "y": -1.8,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14447,
+      "frames": 373,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "我父亲还活着吗？",
+          "startFrame": 0,
+          "endFrame": 62,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "如果我现在给答案，你信它是因为符合希望",
+          "startFrame": 62,
+          "endFrame": 164,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "还是因为它是真相？",
+          "startFrame": 164,
+          "endFrame": 237,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "我来这里不是为了听谜语",
+          "startFrame": 237,
+          "endFrame": 298,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "那说明你至少还没被驯好",
+          "startFrame": 298,
+          "endFrame": 364,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "image": "ep03_s34.jpg",
+      "world": "network",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": {
+        "fromScale": 1.02,
+        "toScale": 1.15,
+        "fromX": 0,
+        "toX": 0,
+        "fromY": 0.4,
+        "toY": -0.8
+      },
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 14820,
+      "frames": 574,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "零抬手轻点——彩窗外那层低清天幕轰然撕裂",
+          "startFrame": 6,
+          "endFrame": 202,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "狂涌的黑色代码雨从裂口倾泻而下！",
+          "startFrame": 202,
+          "endFrame": 341,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "这不可能……",
+          "startFrame": 346,
+          "endFrame": 384,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "这就叫裂缝",
+          "startFrame": 384,
+          "endFrame": 413,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "恭喜，你第一次真正看见了无尽网络的背面",
+          "startFrame": 413,
+          "endFrame": 550,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "image": "ep03_s35.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": 2,
+        "y": -1.6,
+        "style": "hard"
+      },
+      "panelInset": {
+        "side": "left",
+        "startRatio": 0.22,
+        "endRatio": 0.9,
+        "originX": 56,
+        "originY": 25,
+        "zoom": 1.6,
+        "label": "OVERRIDE"
+      },
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 15394,
+      "frames": 309,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "你改了我的视觉层？！你没有权力碰我的知觉！",
+          "startFrame": 4,
+          "endFrame": 110,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "只改了四秒",
+          "startFrame": 110,
+          "endFrame": 136,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "联邦每天都在碰，只是每次都用更温柔的名字",
+          "startFrame": 136,
+          "endFrame": 300,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "image": "ep03_s36.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.48,
+        "dimOuter": 0.42
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 15703,
+      "frames": 541,
+      "clauses": [
+        {
+          "speaker": "零",
+          "text": "你们不是在设计幸福",
+          "startFrame": 7,
+          "endFrame": 51,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "是在替系统做最后一道抛光",
+          "startFrame": 51,
+          "endFrame": 132,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "让每个被磨损的人都看起来像自愿变圆",
+          "startFrame": 132,
+          "endFrame": 275,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "不是所有人都是被迫的",
+          "startFrame": 275,
+          "endFrame": 335,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "当然。最稳定的囚笼，从来都靠自愿入住",
+          "startFrame": 335,
+          "endFrame": 509,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s37",
+      "image": "ep03_s37.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "教堂祭坛下方  |  陈博士密室",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 16244,
+      "frames": 496,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "零按下祭坛后一块石砖，地面无声滑开",
+          "startFrame": 7,
+          "endFrame": 146,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "楼梯尽头是一间极小的地下房间：金属桌",
+          "startFrame": 146,
+          "endFrame": 291,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "旧屏幕、一把实体钥匙",
+          "startFrame": 291,
+          "endFrame": 370,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "和墙上手画的双层结构图",
+          "startFrame": 370,
+          "endFrame": 487,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s38",
+      "image": "ep03_s38.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.45,
+        "dimOuter": 0.4
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 16740,
+      "frames": 637,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "图上方是父亲极熟悉的手迹：现实不是外壳",
+          "startFrame": 7,
+          "endFrame": 149,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "网络也不是天空",
+          "startFrame": 149,
+          "endFrame": 214,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "它们是同一个牢笼被切开的两半",
+          "startFrame": 214,
+          "endFrame": 337,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "联邦把现实当资源仓，把网络当展示层",
+          "startFrame": 342,
+          "endFrame": 466,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你父亲试图在两边之间撬出一条真正的路",
+          "startFrame": 466,
+          "endFrame": 623,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "image": "ep03_s39.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.52,
+        "scale": 1.24,
+        "x": 0,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 17377,
+      "frames": 723,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "零把坏了一半的录影芯片插进旧播放槽",
+          "startFrame": 4,
+          "endFrame": 126,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "雪花闪过，陈博士更瘦",
+          "startFrame": 126,
+          "endFrame": 224,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "更累却无比清明的脸亮了起来",
+          "startFrame": 224,
+          "endFrame": 342,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "夏夏，如果零带你来了",
+          "startFrame": 347,
+          "endFrame": 421,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "说明你已经不相信那些精修过的答案",
+          "startFrame": 421,
+          "endFrame": 513,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "无尽网络不是文明的终点",
+          "startFrame": 513,
+          "endFrame": 611,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "只是一个越来越精致的温室",
+          "startFrame": 611,
+          "endFrame": 713,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s40",
+      "image": "ep03_s40.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": -1.8,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 18100,
+      "frames": 445,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "爸……",
+          "startFrame": 7,
+          "endFrame": 44,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "别先问我还活着没有",
+          "startFrame": 52,
+          "endFrame": 114,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "先问，你愿不愿意为了弄清楚真相",
+          "startFrame": 114,
+          "endFrame": 231,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "失去现在这一切？",
+          "startFrame": 231,
+          "endFrame": 290,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "钥匙不在门上，钥匙在人身上",
+          "startFrame": 290,
+          "endFrame": 436,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s41",
+      "image": "ep03_s41.jpg",
+      "world": "network",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.55,
+        "dimOuter": 0.44
+      },
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 18545,
+      "frames": 717,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "黑屏前，雪花噪点挣扎着再亮了两秒",
+          "startFrame": 6,
+          "endFrame": 113,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "声音被撕得断断续续——",
+          "startFrame": 113,
+          "endFrame": 201,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "零……别把他当人",
+          "startFrame": 206,
+          "endFrame": 283,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "也别只当程序……他原本是委员会放在门后的校准器……夏夏",
+          "startFrame": 283,
+          "endFrame": 492,
+          "hud": false
+        },
+        {
+          "speaker": "陈博士",
+          "text": "记住，真正会被收走的不是痛苦，是选择……",
+          "startFrame": 492,
+          "endFrame": 686,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s42",
+      "image": "ep03_s42.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 19262,
+      "frames": 330,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "屏幕彻底黑下去",
+          "startFrame": 7,
+          "endFrame": 52,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "林夏指节发白站在原地，零没有开口——他知道",
+          "startFrame": 52,
+          "endFrame": 236,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "此刻任何安慰都太轻",
+          "startFrame": 236,
+          "endFrame": 321,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s43",
+      "image": "ep03_s43.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "黄昏转夜  |  旧教堂 · 追猎降临",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": 2,
+        "y": -1.6,
+        "style": "hard"
+      },
+      "panelInset": {
+        "side": "left",
+        "startRatio": 0.24,
+        "endRatio": 0.9,
+        "originX": 57,
+        "originY": 38,
+        "zoom": 1.5,
+        "label": "HUNTERS"
+      },
+      "focusCue": null,
+      "chapterCard": {
+        "numeral": "III",
+        "title": "追 猎 与 越 界",
+        "subtitle": "现实和网络是同一个牢笼的两半",
+        "frames": 48
+      },
+      "heroQuote": false,
+      "startFrame": 19592,
+      "frames": 609,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "教堂上方废弃天幕骤然亮起红色扫描线",
+          "startFrame": 52,
+          "endFrame": 180,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "门外传来极轻、极冷的金属落地声",
+          "startFrame": 180,
+          "endFrame": 333,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "他们找到你了",
+          "startFrame": 338,
+          "endFrame": 368,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "联邦追猎者——不是来劝你回去的",
+          "startFrame": 368,
+          "endFrame": 501,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "是来把所有异常直接切干净的",
+          "startFrame": 501,
+          "endFrame": 600,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s44",
+      "image": "ep03_s44.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 20201,
+      "frames": 325,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "三道无面黑甲身影悄无声息滑入教堂大殿",
+          "startFrame": 4,
+          "endFrame": 157,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "细长红光护目镜瞬间锁死祭坛后的暗门",
+          "startFrame": 157,
+          "endFrame": 316,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s45",
+      "image": "ep03_s45.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 20526,
+      "frames": 176,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "你不是说钥匙不在门上？",
+          "startFrame": 0,
+          "endFrame": 56,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "那不是给门用的！先活着出去，我再解释！",
+          "startFrame": 56,
+          "endFrame": 166,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "image": "ep03_s46.jpg",
+      "world": "reality",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "同一时刻  |  现实世界 · 东区旧教堂",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 20702,
+      "frames": 476,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "同一秒，现实教堂监测屏骤然炸开尖锐警报！",
+          "startFrame": 6,
+          "endFrame": 164,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "地下结构图波峰暴涨",
+          "startFrame": 164,
+          "endFrame": 242,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "废墟里十几枚隐形探针同时显形",
+          "startFrame": 242,
+          "endFrame": 377,
+          "hud": false
+        },
+        {
+          "speaker": "队员",
+          "text": "地下有东西在上升！",
+          "startFrame": 382,
+          "endFrame": 434,
+          "hud": false
+        },
+        {
+          "speaker": "晨光",
+          "text": "他们动了！",
+          "startFrame": 434,
+          "endFrame": 467,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s47",
+      "image": "ep03_s47.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 21178,
+      "frames": 337,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "晨光毫不犹豫拍下起爆钮！",
+          "startFrame": 4,
+          "endFrame": 81,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "两组电磁哑雷无声爆开",
+          "startFrame": 81,
+          "endFrame": 174,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "附近十几枚探针像死虫一样砸落尘埃",
+          "startFrame": 174,
+          "endFrame": 327,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s48",
+      "image": "ep03_s48.jpg",
+      "world": "reality",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 21515,
+      "frames": 355,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "可远处尘雾后方，很快亮起成片机动装甲光点——",
+          "startFrame": 4,
+          "endFrame": 180,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "联邦地面队开始合围",
+          "startFrame": 180,
+          "endFrame": 259,
+          "hud": false
+        },
+        {
+          "speaker": "晨光",
+          "text": "汤姆叔，开始了",
+          "startFrame": 264,
+          "endFrame": 322,
+          "hud": false
+        },
+        {
+          "speaker": "老汤姆",
+          "text": "撑住",
+          "startFrame": 322,
+          "endFrame": 346,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s49",
+      "image": "ep03_s49.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "无尽网络 · 教堂地下维护廊",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.26,
+        "x": 2.2,
+        "y": -1.6,
+        "style": "hard"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 21870,
+      "frames": 621,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "暗门后的维护廊剧烈闪烁",
+          "startFrame": 4,
+          "endFrame": 79,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "脚下金属路随时像要透明失帧",
+          "startFrame": 79,
+          "endFrame": 199,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "你到底是什么？我父亲为什么信任你？",
+          "startFrame": 205,
+          "endFrame": 303,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "最开始，我就是替联邦看门的东西之一",
+          "startFrame": 303,
+          "endFrame": 406,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "后来发现门后的东西在吃人——再后来",
+          "startFrame": 406,
+          "endFrame": 543,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "我开始学着把门撬开",
+          "startFrame": 543,
+          "endFrame": 611,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s50",
+      "image": "ep03_s50.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 22491,
+      "frames": 466,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "身后追猎者的脚步不急不慢逼近",
+          "startFrame": 4,
+          "endFrame": 97,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "零停在裂开的维护窗前抬手一划——",
+          "startFrame": 97,
+          "endFrame": 231,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "窗外是一整片翻涌的深渊代码雨",
+          "startFrame": 231,
+          "endFrame": 359,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "敢跳吗？",
+          "startFrame": 364,
+          "endFrame": 401,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "带路",
+          "startFrame": 401,
+          "endFrame": 421,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "这就对了",
+          "startFrame": 421,
+          "endFrame": 457,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s51",
+      "image": "ep03_s51.jpg",
+      "world": "network",
+      "transitionIn": "white_flash",
+      "transitionOut": "none",
+      "locationTag": "夜  |  无尽网络与现实的接口边缘",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": {
+        "fromScale": 1.02,
+        "toScale": 1.14,
+        "fromX": 0,
+        "toX": 0,
+        "fromY": 0.5,
+        "toY": -0.6
+      },
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 22957,
+      "frames": 653,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "跃出的瞬间没有坠落",
+          "startFrame": 8,
+          "endFrame": 64,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "仿佛踩上一层极薄却极硬的水面",
+          "startFrame": 64,
+          "endFrame": 185,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "现实风声与系统广播在裂口两侧疯狂交错",
+          "startFrame": 185,
+          "endFrame": 369,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "别看太久，人脑会把它当成错误强行修复",
+          "startFrame": 374,
+          "endFrame": 499,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "这就是裂缝——",
+          "startFrame": 499,
+          "endFrame": 549,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你父亲花了很多年才撬出来的第一道门",
+          "startFrame": 549,
+          "endFrame": 644,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s52",
+      "image": "ep03_s52.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "net_sparks",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 23610,
+      "frames": 589,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "裂缝深处翻涌着无数碎片：明亮街道、锈蚀荒原",
+          "startFrame": 7,
+          "endFrame": 168,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "老诗人发空的眼睛",
+          "startFrame": 168,
+          "endFrame": 233,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "还有童年父亲修旧收音机的背影",
+          "startFrame": 233,
+          "endFrame": 349,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "原来两个世界",
+          "startFrame": 349,
+          "endFrame": 399,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "只是同一台机器被硬拆开的前台与后台",
+          "startFrame": 399,
+          "endFrame": 580,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s53",
+      "image": "ep03_s53.jpg",
+      "world": "reality",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "dust",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.48,
+        "dimOuter": 0.4
+      },
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 24199,
+      "frames": 407,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "突然，裂缝另一侧掠过真实的旧教堂轮廓——",
+          "startFrame": 6,
+          "endFrame": 155,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "她亲眼看见钟楼上举着望远镜的女孩",
+          "startFrame": 155,
+          "endFrame": 272,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "与阴影里仰头守望的白发老人！",
+          "startFrame": 272,
+          "endFrame": 392,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s54",
+      "image": "ep03_s54.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 24606,
+      "frames": 524,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "刺目白光猛然扫来，追猎者追到接口边缘！",
+          "startFrame": 4,
+          "endFrame": 144,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "零一把将林夏推回稳定维护路面",
+          "startFrame": 144,
+          "endFrame": 303,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "为什么不让我过去？！",
+          "startFrame": 308,
+          "endFrame": 357,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "今天不行。因为你还没做好失去一切的准备",
+          "startFrame": 357,
+          "endFrame": 501,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s55",
+      "image": "ep03_s55.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "深夜  |  旧城区边缘出口",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.5,
+        "scale": 1.25,
+        "x": 2,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 25130,
+      "frames": 551,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "身后的裂缝悄无声息合拢",
+          "startFrame": 7,
+          "endFrame": 91,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "远处传来拦截网部署的低鸣",
+          "startFrame": 91,
+          "endFrame": 204,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "你要我今天看这些，是为了什么？",
+          "startFrame": 209,
+          "endFrame": 296,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "为了让你以后没法再骗自己",
+          "startFrame": 296,
+          "endFrame": 353,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "从看见裂缝那一刻起",
+          "startFrame": 353,
+          "endFrame": 421,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "你就不可能再像原来那样替联邦工作了",
+          "startFrame": 421,
+          "endFrame": 541,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s56",
+      "image": "ep03_s56.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": {
+        "atRatio": 0.52,
+        "scale": 1.25,
+        "x": -1.8,
+        "y": -1.8,
+        "style": "push"
+      },
+      "panelInset": {
+        "side": "left",
+        "startRatio": 0.22,
+        "endRatio": 0.9,
+        "originX": 55,
+        "originY": 40,
+        "zoom": 1.52,
+        "label": "NULL // 0"
+      },
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 25681,
+      "frames": 477,
+      "clauses": [
+        {
+          "speaker": "林夏",
+          "text": "零，是你自己给自己起的名字？",
+          "startFrame": 4,
+          "endFrame": 102,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "委员会最早用零标记空值、缓冲区、可覆盖对象",
+          "startFrame": 102,
+          "endFrame": 238,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "后来我懒得换了——反正他们每次想抹掉我",
+          "startFrame": 238,
+          "endFrame": 404,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "先得叫出这个名字",
+          "startFrame": 404,
+          "endFrame": 452,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s57",
+      "image": "ep03_s57.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.46,
+        "dimOuter": 0.38
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 26158,
+      "frames": 784,
+      "clauses": [
+        {
+          "speaker": "零",
+          "text": "回去照常上班，假装自己还在犹豫，等我来找你",
+          "startFrame": 7,
+          "endFrame": 138,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "下次见面前，别信任何劝你变轻松的人——",
+          "startFrame": 138,
+          "endFrame": 305,
+          "hud": false
+        },
+        {
+          "speaker": "零",
+          "text": "轻松有时是礼物，有时只是拔牙前打的麻药",
+          "startFrame": 305,
+          "endFrame": 434,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "他退入夜色彻底消失",
+          "startFrame": 448,
+          "endFrame": 533,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "掌心里的实体钥匙",
+          "startFrame": 533,
+          "endFrame": 593,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "沉得像一小块从现实硬生生掉进网络里的铁",
+          "startFrame": 593,
+          "endFrame": 774,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s58",
+      "image": "ep03_s58.jpg",
+      "world": "network",
+      "transitionIn": "dip_black",
+      "transitionOut": "none",
+      "locationTag": "深夜  |  无尽网络 · 林夏公寓",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 26942,
+      "frames": 452,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "回到公寓，表面日志已被系统补得平整体面",
+          "startFrame": 14,
+          "endFrame": 167,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "她把实体钥匙放上桌面，终端红光扫过却报错",
+          "startFrame": 167,
+          "endFrame": 360,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "无法识别该物品类型",
+          "startFrame": 360,
+          "endFrame": 443,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s59",
+      "image": "ep03_s59.jpg",
+      "world": "network",
+      "transitionIn": "crossfade",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 27394,
+      "frames": 402,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "她打开父亲的旧离线模块",
+          "startFrame": 7,
+          "endFrame": 66,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "一字不落记下今晚听见的每一句",
+          "startFrame": 66,
+          "endFrame": 174,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "最后在最底下敲下一行字——",
+          "startFrame": 174,
+          "endFrame": 293,
+          "hud": false
+        },
+        {
+          "speaker": "林夏",
+          "text": "我已经看见裂缝了",
+          "startFrame": 298,
+          "endFrame": 379,
+          "hud": false
+        }
+      ]
+    },
+    {
+      "id": "s60",
+      "image": "ep03_s60.jpg",
+      "world": "network",
+      "transitionIn": "glitch_cut",
+      "transitionOut": "none",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": false,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": null,
+      "chapterCard": null,
+      "heroQuote": false,
+      "startFrame": 27796,
+      "frames": 544,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "就在这一秒，窗外整座城市骤然熄灭了一瞬！",
+          "startFrame": 6,
+          "endFrame": 146,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "灯光重亮时，终端弹出两行从未见过的新提示——",
+          "startFrame": 146,
+          "endFrame": 328,
+          "hud": false
+        },
+        {
+          "speaker": "系统",
+          "text": "检测到未授权认知接触",
+          "startFrame": 333,
+          "endFrame": 387,
+          "hud": true
+        },
+        {
+          "speaker": "系统",
+          "text": "已预约夜间稳定干预",
+          "startFrame": 387,
+          "endFrame": 446,
+          "hud": true
+        },
+        {
+          "speaker": "系统",
+          "text": "幸福顾问将在十五分钟后抵达",
+          "startFrame": 446,
+          "endFrame": 535,
+          "hud": true
+        }
+      ]
+    },
+    {
+      "id": "s61",
+      "image": "ep03_s61.jpg",
+      "world": "network",
+      "transitionIn": "hard_cut",
+      "transitionOut": "smash_black",
+      "locationTag": "",
+      "fx": "scanlines",
+      "still": true,
+      "cam": null,
+      "cutIn": null,
+      "panelInset": null,
+      "focusCue": {
+        "atRatio": 0.48,
+        "dimOuter": 0.44
+      },
+      "chapterCard": null,
+      "heroQuote": true,
+      "startFrame": 28340,
+      "frames": 370,
+      "clauses": [
+        {
+          "speaker": "旁白",
+          "text": "桌上的实体钥匙泛着冰冷钝光",
+          "startFrame": 4,
+          "endFrame": 98,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "林夏缓缓抬手——她没有点上报",
+          "startFrame": 98,
+          "endFrame": 203,
+          "hud": false
+        },
+        {
+          "speaker": "旁白",
+          "text": "而是把那条干预提示，直接拖进了垃圾区",
+          "startFrame": 203,
+          "endFrame": 325,
+          "hud": false
+        }
+      ]
+    }
+  ]
+}

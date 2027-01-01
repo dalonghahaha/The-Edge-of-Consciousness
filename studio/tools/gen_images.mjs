@@ -79,6 +79,7 @@ async function downloadLatestWithRetry(id, attempts = 16) {
 
 let recoveredUsed = false;
 let ok = 0;
+let genCount = 0;
 for (let idx = 0; idx < tasks.length; idx++) {
   const item = tasks[idx];
   const filename = item.file || `${item.id}.jpg`;
@@ -100,6 +101,7 @@ for (let idx = 0; idx < tasks.length; idx++) {
     const refs = resolveRef(item.ref);
     const prompt = (style.promptPrefix || "") + item.prompt;
     console.log(`\n[GEN ${idx + 1}/${tasks.length}] ${filename} (ref: ${refs[0] ? refs[0].split("/").pop() : "none"}) ...`);
+    let forceNewChat = (genCount > 0 && genCount % 45 === 0);
     for (let attempt = 1; attempt <= 2 && !info; attempt++) {
       try {
         const genArgs = {
@@ -108,7 +110,7 @@ for (let idx = 0; idx < tasks.length; idx++) {
           height: style.height || 1080,
           outputDir: RAW_DIR,
           filename: item.id,
-          newChat: false, // 严格后台静默，不抢占桌面焦点
+          newChat: forceNewChat, // 每25张或异常重试时静默开新会话，防长对话卡顿与-27021
           timeoutSeconds: 240,
         };
         if (refs.length > 0) genArgs.referenceImages = refs;
@@ -116,7 +118,12 @@ for (let idx = 0; idx < tasks.length; idx++) {
         info = res.structuredContent;
       } catch (err) {
         console.log(`  [WARN] ${filename} (try ${attempt}) threw: ${err.message}`);
-        if (err.message.includes("-27026") && attempt === 1) {
+        if (err.errorCode === -27027 || err.message.includes("-27027") || err.message.includes("用量限额")) {
+          console.error(`\n[QUOTA LIMIT] 检测到 Gemini 5 小时用量限额已达上限，立即停止批量生图（已安全落盘 ${ok}/${tasks.length} 张）：\n  ${err.message}`);
+          process.exit(2);
+        }
+        if ((err.message.includes("-27026") || err.message.includes("-27021")) && attempt === 1) {
+          forceNewChat = true;
           await sleep(5000);
           continue;
         }
@@ -129,7 +136,8 @@ for (let idx = 0; idx < tasks.length; idx++) {
           err.message.includes("AppleScript 执行超时")
         ) {
           await sleep(10000);
-          info = await downloadLatestWithRetry(item.id, 18);
+          info = await downloadLatestWithRetry(item.id, 12);
+          if (!info && attempt === 1) forceNewChat = true;
         }
         if (!info && attempt === 2) {
           console.error(`[FAIL] ${filename} unrecoverable:`, err.message);
@@ -142,6 +150,7 @@ for (let idx = 0; idx < tasks.length; idx++) {
   cleanToJpg(info.path, dstJpg);
   console.log(`[OK] ${filename} -> ${dstJpg} (src ${info.width}x${info.height})`);
   ok++;
+  genCount++;
   await sleep(2500);
 }
 

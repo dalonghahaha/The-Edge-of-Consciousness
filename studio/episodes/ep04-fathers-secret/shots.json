@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "s01",
+    "image": "ep04_s01.jpg",
+    "world": "network",
+    "transitionIn": "fade_in",
+    "locationTag": "凌晨  |  无尽网络 · 林夏公寓",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "door_click",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 1.6
+      }
+    ],
+    "fx": "scanlines",
+    "chapterCard": {
+      "numeral": "I",
+      "title": "生 物 锚",
+      "subtitle": "留一个能在手边自己算的东西",
+      "frames": 48
+    },
+    "cam": {
+      "fromScale": 1.02,
+      "toScale": 1.11,
+      "fromX": -1.0,
+      "toX": 1.0,
+      "fromY": 0.4,
+      "toY": -0.3
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "未授权提示刚被拖进垃圾区，门外就响起礼貌得近乎无辜的到访音。"
+      },
+      {
+        "speaker": "系统",
+        "text": "夜间稳定干预已抵达。请开门。",
+        "filter": "system"
+      }
+    ],
+    "panelInset": {
+      "side": "right",
+      "startRatio": 0.24,
+      "endRatio": 0.9,
+      "originX": 41,
+      "originY": 24,
+      "zoom": 1.7,
+      "label": "NIGHT VISIT"
+    }
+  },
+  {
+    "id": "s02",
+    "image": "ep04_s02.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "岑安",
+        "text": "林医生，晚上好，我是幸福顾问岑安。系统检测到您有轻度认知震荡，我们可以聊十分钟，帮您更平稳地度过这一夜。"
+      }
+    ]
+  },
+  {
+    "id": "s02_2",
+    "image": "ep04_s02_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "林夏扫过屋内反光墙面——这间看似属于她的公寓，连空气和温度都属于同一套驯化系统。"
+      }
+    ]
+  },
+  {
+    "id": "s03",
+    "image": "ep04_s03.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "footsteps_hall",
+        "at": 6.4
+      }
+    ],
+    "fx": "scanlines",
+    "audioLead": 0.25,
+    "lines": [
+      {
+        "speaker": "岑安",
+        "text": "如果不方便开门，也可以授权远程接入，不会留下任何不适。",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "林夏",
+        "text": "我在处理高敏档案，无法中断。",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "岑安",
+        "text": "理解。已为您顺延至明晨八点。",
+        "pauseAfter": 0.45
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s04",
+    "image": "ep04_s04.jpg",
+    "world": "reality",
+    "transitionIn": "glitch_cut",
+    "locationTag": "同一凌晨  |  现实世界 · 修补者临时据点",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "electric_spark",
+        "at": 1.2,
+        "gain": 0.032
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "现实地底，老汤姆一夜没睡，架着铜丝缠好的老花镜死盯屏幕。屏幕上跳出与陈博士约定的旧式脉冲。"
+      },
+      {
+        "speaker": "晨光",
+        "text": "你再盯下去，机器没烧，人先烧了。",
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "别吵，它在吐东西。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s05",
+    "image": "ep04_s05.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "tape_click",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.4
+      }
+    ],
+    "fx": "dust",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.0,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "切碎的词逐个亮起：回声井、东七号维护轴、生物锚——最后一句：别让她一个人来。"
+      }
+    ]
+  },
+  {
+    "id": "s05_2",
+    "image": "ep04_s05_2.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "wind_desert"
+    ],
+    "fx": "dust",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.0,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "晨光",
+        "text": "最后一句是陈博士留的，还是那个零加进去的？",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "能把陈守诚老脉冲读成这样的，全世界没几个。要么是他自己，要么是被他教过的。"
+      }
+    ]
+  },
+  {
+    "id": "s06",
+    "image": "ep04_s06.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "door_heavy",
+      {
+        "kind": "metal_clank",
+        "at": 1.2
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "老汤姆",
+        "text": "准备车。东七号维护轴我知道在哪儿——老磁轨时代的维修总井。陈守诚如果真把东西藏在那儿，不会只给他女儿留一条路。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s07",
+    "image": "ep04_s07.jpg",
+    "world": "network",
+    "transitionIn": "white_flash",
+    "locationTag": "清晨  |  无尽网络 · 职业心理评估室",
+    "bgm": "bgm_sterile_clinic",
+    "sfx": [
+      "door_click",
+      {
+        "kind": "footsteps_hall",
+        "at": 0.4
+      }
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "天刚亮，林夏就被单独调进柔和海色涂装的评估室。心理官笑得挑不出半分毛病。"
+      }
+    ]
+  },
+  {
+    "id": "s07_2",
+    "image": "ep04_s07_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_sterile_clinic",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "心理官",
+        "text": "只是一次例行稳定访谈，不用理解成调查。你情绪波动高出基线百分之十二，昨天还中断了两次系统推荐回应。"
+      }
+    ]
+  },
+  {
+    "id": "s08",
+    "image": "ep04_s08.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "audioLead": 0.25,
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -2.2,
+      "y": -1.8,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "如果连怎么安慰用户都必须照脚本，那我和自动模板有什么区别？",
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "心理官",
+        "text": "建立模板是为了保护人，不是取代你。",
+        "pauseAfter": -0.18
+      },
+      {
+        "speaker": "林夏",
+        "text": "保护谁？用户，还是系统？",
+        "pauseAfter": 0.45
+      }
+    ],
+    "panelInset": {
+      "side": "right",
+      "startRatio": 0.22,
+      "endRatio": 0.9,
+      "originX": 47,
+      "originY": 36,
+      "zoom": 1.55,
+      "label": "INTERROGATION"
+    }
+  },
+  {
+    "id": "s09",
+    "image": "ep04_s09.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "heartbeat_tense",
+        "at": 2.4,
+        "gain": 0.048
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "心理官滑出另一张图——上面清晰标着她昨天下行旧城区的轨迹残片。"
+      }
+    ]
+  },
+  {
+    "id": "s09_2",
+    "image": "ep04_s09_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "心理官",
+        "text": "我建议你把这次波动理解成丧亲后的延迟反应。你父亲的事没过去，把吸引误认成真相，会很危险。"
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "image": "ep04_s10.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_interrogation_cold",
+    "sfx": [
+      "door_click",
+      {
+        "kind": "footsteps_hall",
+        "at": 5.0
+      }
+    ],
+    "fx": "scanlines",
+    "still": true,
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.5,
+      "dimOuter": 0.4
+    },
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "如果我只是状态不好，你们为什么要从封存库重新调出我父亲的旧档案？",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "心理官",
+        "text": "你不必把一切都理解成敌意。",
+        "pauseAfter": -0.18
+      },
+      {
+        "speaker": "林夏",
+        "text": "那你们也别把一切都包装成善意。",
+        "pauseAfter": 0.55
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s11",
+    "image": "ep04_s11.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "locationTag": "上午  |  无尽网络 · 林夏公寓",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "door_click",
+      {
+        "kind": "metal_clank",
+        "at": 2.4
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "回到公寓，林夏切断外部联结，取出父亲早年送给她的过时离线研究核心——"
+      },
+      {
+        "speaker": "陈博士",
+        "text": "有一天如果全世界都把答案放在云里，你至少要留一个能在手边自己算的东西。",
+        "filter": "tape"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s12",
+    "image": "ep04_s12.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "tape_click",
+      {
+        "kind": "green_unlock",
+        "at": 1.6
+      },
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.2
+      }
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "实体钥匙插入隐蔽旧接口，一道极薄白光骤然从钥匙一路扫过她的指尖！"
+      },
+      {
+        "speaker": "系统",
+        "text": "检测到生物锚匹配。陈守诚私有回声库，欢迎回来。",
+        "filter": "system"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s13",
+    "image": "ep04_s13.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "heartbeat_slow",
+        "at": 3.0,
+        "gain": 0.046
+      }
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 0.0,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "屏幕展开立体双层解剖图：无尽网络与现实旧磁轨以白线相连，中央闪烁着“东七号维护轴 · 回声井”。底端悬着父亲的笔迹——"
+      }
+    ]
+  },
+  {
+    "id": "s13_2",
+    "image": "ep04_s13_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.24,
+      "x": 0.0,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "夏夏，如果你看到这里，说明我已经没法用正常方式见你。别怕，先来找我留下的第二种说话方法。",
+        "filter": "tape",
+        "emotion": "sad",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "image": "ep04_s14.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "locationTag": "中午  |  无尽网络 · 设备层换气廊",
+    "bgm": "bgm_linxia_theme",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "footsteps_hall",
+        "at": 0.4
+      }
+    ],
+    "fx": "scanlines",
+    "audioLead": 0.25,
+    "cutIn": {
+      "atRatio": 0.48,
+      "scale": 1.26,
+      "x": -2.2,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "周芮",
+        "text": "东七号维护轴？你疯了！那是联邦封得最死的旧接口！",
+        "emotion": "fearful",
+        "speed": 1.07,
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "林夏",
+        "text": "帮我挡四十分钟。",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "周芮",
+        "text": "你现在说话越来越像你爸——每次把人往风暴里带，口气偏偏像在借一把普通螺丝刀。",
+        "speed": 1.02
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "image": "ep04_s15.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_mirror_anomaly",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "heartbeat_slow",
+        "at": 4.2,
+        "gain": 0.048
+      }
+    ],
+    "fx": "scanlines",
+    "still": true,
+    "focusCue": {
+      "atRatio": 0.5,
+      "dimOuter": 0.4
+    },
+    "lines": [
+      {
+        "speaker": "周芮",
+        "text": "我最多替你挡四十分钟。还有——听说你爸做过一种叫“回声体”的东西，不是活人也不是AI。如果它还在，想清楚：它像你父亲，不代表它就是你父亲。",
+        "emotion": "whisper",
+        "speed": 0.96,
+        "pauseAfter": 0.5
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s16",
+    "image": "ep04_s16.jpg",
+    "world": "reality",
+    "transitionIn": "glitch_cut",
+    "locationTag": "下午  |  现实世界 · 旧磁轨维护总井入口",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "footsteps_gravel",
+        "at": 0.6
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "现实荒原，晨光把车停在半埋风沙的旧磁轨站旁。老汤姆抚过斑驳金属立柱，像确认一位故人还在不在。"
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "就是这儿。"
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "image": "ep04_s17.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "metal_clank",
+        "at": 3.5
+      },
+      {
+        "kind": "cine_boom",
+        "at": 6.8,
+        "gain": 0.055
+      }
+    ],
+    "fx": "dust",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 2.0,
+      "y": -1.6,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "晨光",
+        "text": "你跟陈博士到底还有多少事没告诉她？",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "不是不想说，是有些事就算说了，她现在也未必承受得住。",
+        "emotion": "sad",
+        "pauseAfter": 0.3
+      },
+      {
+        "speaker": "旁白",
+        "text": "信号杆插进地缝——几秒后，地底深处传来一声悠远的金属回响。"
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "image": "ep04_s18.jpg",
+    "world": "network",
+    "transitionIn": "dip_black",
+    "locationTag": "下午  |  无尽网络 · 东七号维护轴井口",
+    "bgm": "bgm_underbelly_noir",
+    "sfx": [
+      "wind_howl",
+      {
+        "kind": "footsteps_hall",
+        "at": 1.4
+      }
+    ],
+    "fx": "scanlines",
+    "chapterCard": {
+      "numeral": "II",
+      "title": "回 声 井",
+      "subtitle": "温柔版本的灭绝",
+      "frames": 48
+    },
+    "cam": {
+      "fromScale": 1.03,
+      "toScale": 1.12,
+      "fromX": -1.0,
+      "toX": 1.0,
+      "fromY": 0.4,
+      "toY": -0.5
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "林夏沿着旧权限一路下行，抵达深不见底的东七号维护轴。零早已立在断裂平台边，背后是奔涌的数据黑风。"
+      }
+    ]
+  },
+  {
+    "id": "s18_2",
+    "image": "ep04_s18_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_underbelly_noir",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "生物锚是什么？",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "零",
+        "text": "他没把权限留在能被夺走的地方——他把其中一半，藏进了你的记忆结构里。"
+      }
+    ],
+    "panelInset": {
+      "side": "left",
+      "startRatio": 0.22,
+      "endRatio": 0.9,
+      "originX": 58,
+      "originY": 44,
+      "zoom": 1.48,
+      "label": "BIO-ANCHOR"
+    }
+  },
+  {
+    "id": "s19",
+    "image": "ep04_s19.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "sub_hum"
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": -2.0,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "小时候他总让你背旧磁轨站名、化学式和星图顺序——那不是亲子游戏，从一开始就是门密码。",
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "林夏",
+        "text": "他凭什么替我决定？",
+        "emotion": "angry",
+        "speed": 1.05,
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "零",
+        "text": "因为他知道，总有一天你可能是唯一还能把门打开的人。"
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "image": "ep04_s20.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "locationTag": "维护井底部  |  生物锚感应门",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "ui_deny_beep",
+        "at": 6.4
+      }
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "井底弧形金属门亮起感应环。林夏闭眼逐一念出旧站名、坏收音机型号、猎户座三星与“先校准，再相信”——可最后一环，骤然停住！"
+      },
+      {
+        "speaker": "系统",
+        "text": "记忆序列不完整。",
+        "filter": "system"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s21",
+    "image": "ep04_s21.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_mirror_anomaly",
+    "sfx": [
+      "green_unlock",
+      {
+        "kind": "door_heavy",
+        "at": 4.4
+      }
+    ],
+    "fx": "net_sparks",
+    "audioLead": 0.25,
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.26,
+      "x": 2.2,
+      "y": -1.8,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "你七岁那年，陈博士送你的第一件属于研究者的礼物是什么？",
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "林夏",
+        "text": "一把拆过又重新装好的实体螺丝刀。",
+        "pauseAfter": 0.3
+      },
+      {
+        "speaker": "林夏",
+        "text": "你怎么会知道？！",
+        "emotion": "surprised",
+        "speed": 1.08,
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "零",
+        "text": "因为那天，我也在。",
+        "emotion": "whisper",
+        "speed": 0.94,
+        "pauseAfter": 0.55
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "image": "ep04_s22.jpg",
+    "world": "network",
+    "transitionIn": "white_flash",
+    "locationTag": "傍晚  |  陈守诚私有神经档案馆 · 回声井",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "white_chime",
+      {
+        "kind": "footsteps_hall",
+        "at": 1.2
+      }
+    ],
+    "fx": "net_sparks",
+    "cam": {
+      "fromScale": 1.02,
+      "toScale": 1.12,
+      "fromX": -1.2,
+      "toX": 1.2,
+      "fromY": 0.4,
+      "toY": -0.4
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "门后是一座带着人味混乱的私人档案馆：老式硬盘架、涂改笔记、角落里她小时候摔坏的旧机械钟——正中央立着一口盛满银白液态光的圆筒：回声井。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s23",
+    "image": "ep04_s23.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "white_chime",
+        "at": 1.6
+      }
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "底座标牌写着：用于承载非完整意识分离体。实体钥匙插入瞬间，银白液态光中央慢慢浮现出一个疲惫而透明的熟悉身影。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s24",
+    "image": "ep04_s24.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 1.8,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "爸……你能听见我？你还活着吗？",
+        "emotion": "sad",
+        "speed": 0.9,
+        "pauseAfter": 0.25
+      }
+    ]
+  },
+  {
+    "id": "s24_2",
+    "image": "ep04_s24_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 1.8,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "夏夏。这不是完整的我，是我预留在回声井里的分离回声。只要我还是一个可定位的人，联邦迟早会拿到想要的东西——所以我把自己拆开了。",
+        "filter": "deepwater",
+        "emotion": "sad"
+      }
+    ],
+    "panelInset": {
+      "side": "left",
+      "startRatio": 0.24,
+      "endRatio": 0.9,
+      "originX": 59,
+      "originY": 44,
+      "zoom": 1.45,
+      "label": "ECHO WELL"
+    }
+  },
+  {
+    "id": "s25",
+    "image": "ep04_s25.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "glass_crack",
+      {
+        "kind": "heartbeat_slow",
+        "at": 1.4,
+        "gain": 0.044
+      }
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "林夏冲到圆筒前，掌心重重贴上冰冷外壁，压抑三年的委屈瞬间决堤。"
+      }
+    ]
+  },
+  {
+    "id": "s25_2",
+    "image": "ep04_s25_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "你知道我这几年是怎么过的吗？！我怪联邦，怪你，更多时候怪我自己不够重要，连真相都不配留下！",
+        "emotion": "sad",
+        "speed": 1.04
+      }
+    ]
+  },
+  {
+    "id": "s26",
+    "image": "ep04_s26.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "scifi_glitch",
+      {
+        "kind": "heartbeat_slow",
+        "at": 2.4,
+        "gain": 0.042
+      }
+    ],
+    "fx": "net_sparks",
+    "still": true,
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.5,
+      "dimOuter": 0.4
+    },
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "不是你不重要，恰恰相反。正因为你太重要，我才总想把时间往后拖——可我后来明白，替你决定何时知道，本身也是一种控制。",
+        "filter": "deepwater",
+        "emotion": "sad",
+        "pauseAfter": 0.55
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s27",
+    "image": "ep04_s27.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "scifi_ui_chime",
+      {
+        "kind": "cine_boom",
+        "at": 2.2,
+        "gain": 0.068
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "边缘记录屏骤然亮起三行被联邦彻底隐藏的研究标题：意识分离实验、空壳回收效率、终产者计划前置校准！"
+      }
+    ]
+  },
+  {
+    "id": "s27_2",
+    "image": "ep04_s27_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "终产者计划是什么？"
+      }
+    ]
+  },
+  {
+    "id": "s28",
+    "image": "ep04_s28.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "sub_hum",
+      {
+        "kind": "heartbeat_tense",
+        "at": 3.5,
+        "gain": 0.052
+      }
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.25,
+      "x": 1.6,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "他们发现上传后的意识能被拆分、并行、回收。终产者计划，就是在足够多人被削薄削轻后，把他们合并成一个更易管理的整体——高层叫它文明跃迁，在我看来，那是温柔版本的灭绝。",
+        "filter": "deepwater"
+      }
+    ]
+  },
+  {
+    "id": "s29",
+    "image": "ep04_s29.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "ui_deny_beep",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 3.4
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "侧墙滚出冰冷批注：悲伤保留度下降三成八，人格边界松动六成一，合并兼容性提升四成七。在联邦账本里，人不再是目的，只是系统参数。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s30",
+    "image": "ep04_s30.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "他们不满足于让人少受苦，他们想决定什么样的意识值得留下。",
+        "filter": "deepwater",
+        "pauseAfter": 0.25
+      }
+    ]
+  },
+  {
+    "id": "s30_2",
+    "image": "ep04_s30_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "still": true,
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.48,
+      "dimOuter": 0.42
+    },
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "所以你就把门藏在我身上，先替我做了决定？",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "陈博士",
+        "text": "是。如果你恨我，我接受——但我赌一次，你会更恨一个把真相埋掉的我。",
+        "filter": "deepwater",
+        "emotion": "sad",
+        "pauseAfter": 0.55
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s31",
+    "image": "ep04_s31.jpg",
+    "world": "reality",
+    "transitionIn": "glitch_cut",
+    "locationTag": "同一时刻  |  现实世界 · 旧磁轨下层检修井",
+    "bgm": "bgm_ruins_recon",
+    "sfx": [
+      "footsteps_gravel",
+      {
+        "kind": "metal_clank",
+        "at": 1.4
+      }
+    ],
+    "fx": "dust",
+    "chapterCard": {
+      "numeral": "III",
+      "title": "双 界 突 围",
+      "subtitle": "别把自己交给任何现成答案",
+      "frames": 48
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "同一秒，现实深井尽头的锈蚀应急门缝里，缓慢亮起一线冷白光！老汤姆把耳朵贴上钢门，轻轻闭上眼。"
+      },
+      {
+        "speaker": "晨光",
+        "text": "她到了。",
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "陈守诚，你最好真留了点有用的东西。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s32",
+    "image": "ep04_s32.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "cine_boom",
+      {
+        "kind": "metal_clank",
+        "at": 0.6
+      },
+      {
+        "kind": "scifi_drone",
+        "at": 1.4
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "头顶梯井突然传来沉重机动装甲落地声！"
+      },
+      {
+        "speaker": "晨光",
+        "text": "联邦地面队！",
+        "emotion": "surprised",
+        "speed": 1.08,
+        "pauseAfter": -0.16
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "来得真快——那就让他们再慢一点！",
+        "speed": 1.04
+      }
+    ]
+  },
+  {
+    "id": "s33",
+    "image": "ep04_s33.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "locationTag": "回声井内部 · 同步锁井",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "scifi_alarm",
+      {
+        "kind": "glass_crack",
+        "at": 2.4
+      }
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.0,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "几乎同时，回声井外墙扫过密集红线！追猎者同步封死了网络上层出口。"
+      }
+    ]
+  },
+  {
+    "id": "s33_2",
+    "image": "ep04_s33_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_terminator_pulse",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.0,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "他们同步锁井了！",
+        "speed": 1.08,
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "陈博士",
+        "text": "夏夏，带走三样东西：实体钥匙、灰色记忆晶片，还有指向下一处节点的单次坐标！",
+        "filter": "deepwater",
+        "speed": 1.04
+      }
+    ]
+  },
+  {
+    "id": "s34",
+    "image": "ep04_s34.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "electric_spark",
+      {
+        "kind": "scifi_glitch",
+        "at": 0.8
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "追猎者的切割脉冲轰然扫穿外墙！零一把把晶片塞进林夏掌心。"
+      },
+      {
+        "speaker": "零",
+        "text": "拿好！接下来你得学会边逃边听真相了！",
+        "speed": 1.08
+      }
+    ]
+  },
+  {
+    "id": "s35",
+    "image": "ep04_s35.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "locationTag": "现实世界 · 井道上层",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "emp_burst",
+      {
+        "kind": "electric_spark",
+        "at": 0.5
+      },
+      {
+        "kind": "metal_clank",
+        "at": 1.4
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "现实井道，第一名联邦士兵刚落地就踩中旧磁钉！整段井壁电缆轰然短路，刺眼电弧把铁梯炸成混乱火笼！"
+      },
+      {
+        "speaker": "晨光",
+        "text": "你这东西什么时候埋的？！",
+        "speed": 1.1,
+        "pauseAfter": -0.18
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "你以为我真是来散步的？！",
+        "speed": 1.06
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s36",
+    "image": "ep04_s36.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "electric_spark",
+      {
+        "kind": "cine_whoosh",
+        "at": 0.6
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "第二批士兵改用壁钩强降！晨光抬手两发电磁脉冲打偏索具，探照冷光瞬间钉死两人的藏身窄道。"
+      },
+      {
+        "speaker": "老汤姆",
+        "text": "正好——让他们知道，这世上还不是所有门都归联邦管！"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s37",
+    "image": "ep04_s37.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_oldtom_grit",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "metal_clank",
+        "at": 0.9
+      },
+      {
+        "kind": "metal_clank",
+        "at": 1.8
+      }
+    ],
+    "fx": "dust",
+    "still": true,
+    "focusCue": {
+      "atRatio": 0.48,
+      "dimOuter": 0.38
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "趁电弧逼退追兵，老汤姆把短频收发器死死贴上应急钢门，用他和陈博士年轻时约定的节奏连敲三下——快走，我们在外面。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s38",
+    "image": "ep04_s38.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "locationTag": "回声井内部 · 最后的告别",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "glass_crack",
+        "at": 3.2
+      }
+    ],
+    "fx": "net_sparks",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "回声井里，林夏清清楚楚听见了那三记敲击——现实世界在门外叫她快走。银白液体开始变浑，陈博士的身影迅速淡去。"
+      },
+      {
+        "speaker": "林夏",
+        "text": "我要怎么再找到你？！",
+        "emotion": "sad",
+        "speed": 1.06
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s39",
+    "image": "ep04_s39.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_drchen_echo",
+    "sfx": [
+      "glass_shatter",
+      {
+        "kind": "cine_boom",
+        "at": 11.2,
+        "gain": 0.072
+      }
+    ],
+    "fx": "net_sparks",
+    "still": true,
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.48,
+      "dimOuter": 0.44
+    },
+    "lines": [
+      {
+        "speaker": "陈博士",
+        "text": "别找“我”，找我还在坚持的那件事。还有，别急着原谅我。",
+        "filter": "deepwater",
+        "emotion": "sad",
+        "pauseAfter": 0.3
+      },
+      {
+        "speaker": "陈博士",
+        "text": "夏夏，真正的秘密从来不是技术，而是谁有权决定别人该成为什么样的人。别把自己交给任何现成答案。",
+        "filter": "deepwater",
+        "emotion": "sad",
+        "pauseAfter": 0.55
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s40",
+    "image": "ep04_s40.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "glass_shatter",
+      {
+        "kind": "cine_whoosh",
+        "at": 0.6
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "外壁被彻底切开！圆筒轰然熄灭，零猛地把林夏拉进侧后方的紧急逃生斜井。"
+      },
+      {
+        "speaker": "林夏",
+        "text": "爸——！",
+        "emotion": "sad",
+        "speed": 1.02,
+        "pauseAfter": -0.18
+      },
+      {
+        "speaker": "零",
+        "text": "该走了！",
+        "speed": 1.1
+      }
+    ]
+  },
+  {
+    "id": "s41",
+    "image": "ep04_s41.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "locationTag": "夜  |  双世界逃生斜井",
+    "bgm": "bgm_quantum_pulse",
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "wind_howl",
+        "at": 1.6
+      },
+      {
+        "kind": "scifi_glitch",
+        "at": 2.8
+      }
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 2.2,
+      "y": -1.6,
+      "style": "hard"
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "逃生通道一半架在网络旧层，一半咬着现实风管，追猎者无声紧咬在后。"
+      },
+      {
+        "speaker": "林夏",
+        "text": "我父亲拆开的其他部分在哪儿？你为什么知道这么多？！",
+        "speed": 1.06,
+        "pauseAfter": -0.14
+      },
+      {
+        "speaker": "零",
+        "text": "因为过去很多年里，我就是联邦最早那批校准器之一。"
+      }
+    ]
+  },
+  {
+    "id": "s42",
+    "image": "ep04_s42.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "footsteps_hall",
+      {
+        "kind": "heartbeat_tense",
+        "at": 2.0,
+        "gain": 0.048
+      }
+    ],
+    "fx": "scanlines",
+    "cutIn": {
+      "atRatio": 0.52,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "最初我没有名字，只有功能编号——负责测试意识削薄到什么程度还能像本人。陈博士是第一个把我当成“会做选择的对象”而不是工具的人。",
+        "speed": 1.02
+      }
+    ]
+  },
+  {
+    "id": "s43",
+    "image": "ep04_s43.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_memory_fracture",
+    "sfx": [
+      "heartbeat_slow",
+      {
+        "kind": "cine_whoosh",
+        "at": 4.2
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "所以你七岁拿到螺丝刀那天，我就在实验台另一侧的监测镜后面。",
+        "emotion": "whisper",
+        "speed": 0.94,
+        "pauseAfter": 0.35
+      },
+      {
+        "speaker": "零",
+        "text": "出口到了——出去后别回公寓，联邦今晚会重新定义你！",
+        "speed": 1.06
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s44",
+    "image": "ep04_s44.jpg",
+    "world": "network",
+    "transitionIn": "white_flash",
+    "locationTag": "深夜  |  无尽网络 · 废弃转运层",
+    "bgm": "bgm_linxia_theme",
+    "sfx": [
+      "door_heavy",
+      {
+        "kind": "scifi_ui_chime",
+        "at": 2.4
+      }
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "两人跌出废弃转运层，身后维护轴轰然封死。林夏颤抖着插进那枚单次坐标——屏幕跳出一个名字：极乐世界后台镜厅，去找艾娃。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s44_2",
+    "image": "ep04_s44_2.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_linxia_theme",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "scanlines",
+    "lines": [
+      {
+        "speaker": "林夏",
+        "text": "艾娃是谁？她是联邦的人？"
+      }
+    ]
+  },
+  {
+    "id": "s45",
+    "image": "ep04_s45.jpg",
+    "world": "network",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_endless_mirage",
+    "sfx": [
+      "wind_desert"
+    ],
+    "fx": "net_sparks",
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.25,
+      "x": 2.0,
+      "y": -1.8,
+      "style": "push"
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "联邦最会造梦的人之一。光有技术不足以让人自愿住进囚笼，还得让它看起来像梦、像爱、像理想人生。后来她开始失控，往自己造的世界里塞进不该存在的裂纹。"
+      }
+    ],
+    "panelInset": {
+      "side": "right",
+      "startRatio": 0.22,
+      "endRatio": 0.9,
+      "originX": 44,
+      "originY": 36,
+      "zoom": 1.55,
+      "label": "AVA // DREAM"
+    }
+  },
+  {
+    "id": "s46",
+    "image": "ep04_s46.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "bgm": "bgm_linxia_theme",
+    "sfx": [
+      "heartbeat_slow"
+    ],
+    "fx": "net_sparks",
+    "still": true,
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.46,
+      "dimOuter": 0.38
+    },
+    "lines": [
+      {
+        "speaker": "零",
+        "text": "如果你继续往下走，早晚都得见她——有些人是被真相唤醒的，有些人，只会被梦里的瑕疵刺醒。",
+        "pauseAfter": 0.55
+      }
+    ]
+  },
+  {
+    "id": "s47",
+    "image": "ep04_s47.jpg",
+    "world": "reality",
+    "transitionIn": "glitch_cut",
+    "locationTag": "同一深夜  |  现实世界 · 东七号维护井底",
+    "bgm": "bgm_dome_hearth",
+    "sfx": [
+      "electric_spark",
+      {
+        "kind": "metal_clank",
+        "at": 2.2
+      }
+    ],
+    "fx": "dust",
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "与此同时，现实侧那扇应急门彻底暗了下去。老汤姆听着最后一点电流余响消散，脸色沉得像胸口被挖走一块旧东西。晨光快步滑下梯井。"
+      },
+      {
+        "speaker": "晨光",
+        "text": "人呢？"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.26,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "hard"
+    }
+  },
+  {
+    "id": "s48",
+    "image": "ep04_s48.jpg",
+    "world": "reality",
+    "transitionIn": "hard_cut",
+    "bgm": "bgm_awakening_dawn",
+    "sfx": [
+      "metal_clank",
+      {
+        "kind": "heartbeat_slow",
+        "at": 1.6,
+        "gain": 0.05
+      }
+    ],
+    "fx": "dust",
+    "still": true,
+    "focusCue": {
+      "atRatio": 0.48,
+      "dimOuter": 0.42
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "老汤姆弯腰捡起刚才从门缝震落的一枚薄薄金属片——上面干干净净刻着两个字：还活。他愣了两秒，低声骂了句脏话，眼眶却微微发红。"
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": -1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  },
+  {
+    "id": "s49",
+    "image": "ep04_s49.jpg",
+    "world": "network",
+    "transitionIn": "crossfade",
+    "locationTag": "黎明前  |  无尽网络 · 废弃转运层",
+    "bgm": "bgm_awakening_dawn",
+    "sfx": [
+      "wind_desert",
+      {
+        "kind": "cine_boom",
+        "at": 6.2,
+        "gain": 0.08
+      }
+    ],
+    "fx": "net_sparks",
+    "still": true,
+    "transitionOut": "smash_black",
+    "heroQuote": true,
+    "focusCue": {
+      "atRatio": 0.48,
+      "dimOuter": 0.42
+    },
+    "lines": [
+      {
+        "speaker": "旁白",
+        "text": "另一边，林夏盯着“去找艾娃”那行字，缓缓握紧掌心里的实体钥匙。父亲没有回到她身边，可这一次，失去变成了方向——他把下一道门，清清楚楚推到了她面前。",
+        "pauseAfter": 0.7
+      }
+    ],
+    "cutIn": {
+      "atRatio": 0.5,
+      "scale": 1.24,
+      "x": 1.8,
+      "y": -1.6,
+      "style": "push"
+    }
+  }
+]

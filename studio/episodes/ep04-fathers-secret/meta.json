@@ -1,0 +1,17 @@
+{
+  "id": "ep04-fathers-secret",
+  "episodeNumber": 4,
+  "seriesTitle": "意识的边疆",
+  "seriesEnglish": "THE EDGE OF CONSCIOUSNESS",
+  "episodeLabel": "第四集",
+  "title": "父亲的秘密",
+  "subtitle": "第四集 · 父亲的秘密",
+  "endTitle": "第四集 完",
+  "nextPreview": "下集预告 · 两个世界",
+  "scriptSource": "02-分集剧本/第04集-父亲的秘密.md",
+  "defaultBgm": "bgm_wasteland_dawn",
+  "seriesIntro": true,
+  "introSec": 22.0,
+  "openSec": 3.5,
+  "endSec": 5.0
+}

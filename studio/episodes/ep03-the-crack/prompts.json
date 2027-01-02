@@ -12,6 +12,12 @@
     "prompt": "Close-up of Lin Xia's slender fingers hovering beside a floating pale-blue holographic daily schedule in her dim apartment; clean minimalist schedule bars with one stark highlighted crimson pin at the very bottom, sharp anime detail."
   },
   {
+    "id": "x01",
+    "file": "ep03_x01.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Tight atmospheric close-up of Lin Xia's pale reflection in the dark bathroom mirror, subtle faint shadows beneath her dark lucid eyes, completely silent empty misty glass reflecting cold steel dawn light."
+  },
+  {
     "id": "s03",
     "file": "ep03_s03.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -24,10 +30,22 @@
     "prompt": "Cinematic wide shot inside a half-collapsed concrete bell tower in a dusty wasteland dawn. Chenguang in weathered olive-brown tactical jacket with goggles around her neck crouches behind cracked concrete looking through worn binoculars toward a ruined Gothic church in dust fog below, a male scout beside her, faint ghostly optical shimmer of cloaked Federal probe spheres in the misty air."
   },
   {
+    "id": "x02",
+    "file": "ep03_x02.jpg",
+    "ref": "shared:CHENGUANG.jpg",
+    "prompt": "Low-angle gritty wasteland shot of two battered cylindrical EMP mines half-buried beneath rusted rebar and dust outside crumbling church stone walls, dry sand blowing over thin copper trigger wires."
+  },
+  {
     "id": "s05",
     "file": "ep03_s05.jpg",
     "ref": "shared:CHENGUANG.jpg",
     "prompt": "Tight side-angle close-up of Chenguang pressing a battered local radio earpiece to her ear behind a crumbling concrete ledge, dusty amber morning light cutting across her sharp determined face, buried cylindrical EMP mines resting in the rubble beside her."
+  },
+  {
+    "id": "x03",
+    "file": "ep03_x03.jpg",
+    "ref": "shared:CHENGUANG.jpg",
+    "prompt": "Close-up of Chenguang frowning anxiously through the broken bell-tower arch toward the mist-veiled Eastern Church below, fingers tightened around her rugged radio transmitter."
   },
   {
     "id": "s06",
@@ -42,10 +60,22 @@
     "prompt": "Wide architectural shot of a massive semi-circular glass conference hall suspended high above gleaming white futuristic skyscrapers under an unnaturally perfect blue sky. Thirty white-coated sculptors sit around a curved ring desk with soft floating data curves; a gray-suited glasses-wearing Director addresses them from the front, Lin Xia seated calmly among them."
   },
   {
+    "id": "x04",
+    "file": "ep03_x04.jpg",
+    "ref": "ep:ep03_s07.jpg",
+    "prompt": "Medium shot of the gray-suited glasses-wearing Director standing at the glowing lectern in the sky-high glass conference room, his gaze lingering half a beat too long toward Lin Xia while nearby white-coated sculptors subtly shift eyes."
+  },
+  {
     "id": "s08",
     "file": "ep03_s08.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Medium close-up of Lin Xia seated motionless at the curved glass conference table, composed unreadable face while her white-gloved fingers tightly clench on her lap beneath the glass desktop; cold red anomaly chart reflections glimmer across the glass."
+  },
+  {
+    "id": "x05",
+    "file": "ep03_x05.jpg",
+    "ref": "ep:ep03_s09.jpg",
+    "prompt": "Wide stark shot inside the newly emptied curved glass conference hall as the last sculptors exit through sliding doors, leaving Lin Xia seated alone facing the Director against an unnaturally radiant blue sky."
   },
   {
     "id": "s09",
@@ -66,6 +96,12 @@
     "prompt": "Claustrophobic medium two-shot inside a dim narrow white-and-steel maintenance utility corridor behind a shut door. Zhou Rui (short-haired East Asian female colleague in white sculptor coat, anxious tense eyes) leans close whispering urgently to Lin Xia under a single cold overhead fluorescent tube."
   },
   {
+    "id": "x06",
+    "file": "ep03_x06.jpg",
+    "ref": "ep:ep03_s11.jpg",
+    "prompt": "Tight anxious close-up of short-haired female colleague Zhou Rui in her white sculptor coat glancing nervously at the shut service door while whispering urgently to Lin Xia in the dim corridor."
+  },
+  {
     "id": "s12",
     "file": "ep03_s12.jpg",
     "ref": "ep:ep03_s11.jpg",
@@ -78,10 +114,22 @@
     "prompt": "Close-up of Zhou Rui pressing a worn dull-silver old-generation metallic pass card into Lin Xia's gloved palm inside the dim maintenance corridor, Lin Xia's mouth curving into the faintest grateful smile."
   },
   {
+    "id": "x07",
+    "file": "ep03_x07.jpg",
+    "ref": "ep:ep03_s13.jpg",
+    "prompt": "Medium two-shot in the dim maintenance corridor: Lin Xia turning with the worn silver pass card in hand, pausing sharply as Zhou Rui calls her back in a lowered urgent voice."
+  },
+  {
     "id": "s14",
     "file": "ep03_s14.jpg",
     "ref": "ep:ep03_s11.jpg",
     "prompt": "Dramatic close-up of Lin Xia frozen mid-turn by the corridor door, her hand gripping the old silver pass card so tightly her knuckles pale, shock piercing through her calm facade while Zhou Rui stands tense in shadow behind her."
+  },
+  {
+    "id": "x08",
+    "file": "ep03_x08.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Stark macro close-up of Lin Xia's white-gloved hand clenching the battered silver old-generation metallic pass card against her coat pocket, cold overhead strip lighting her tense jawline."
   },
   {
     "id": "s15",
@@ -108,6 +156,12 @@
     "prompt": "Over-the-shoulder shot of Lin Xia at her clean white studio desk looking with dry irony at a floating holographic console displaying three cheerful blue wellness options while the gray leave-request bar flashes paused."
   },
   {
+    "id": "x09",
+    "file": "ep03_x09.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Close-up over Lin Xia's shoulder as her gloved fingers rapidly re-route schedule blocks on a floating translucent white console, creating a six-hour stealth work window."
+  },
+  {
     "id": "s19",
     "file": "ep03_s19.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -118,6 +172,12 @@
     "file": "ep03_s20.jpg",
     "ref": "ep:ep03_s19.jpg",
     "prompt": "Heartbreaking close-up on the holographic screen of the 17-year-old girl clutching her trembling shoulders, tears spilling over her cheeks while synthetic white petals float absurdly peacefully behind her."
+  },
+  {
+    "id": "x10",
+    "file": "ep03_x10.jpg",
+    "ref": "ep:ep03_s20.jpg",
+    "prompt": "Intimate tear-streaked close-up of the 17-year-old girl choking back sobs inside the overly warm virtual room as synthetic white petals drift behind her."
   },
   {
     "id": "s21",
@@ -154,6 +214,12 @@
     "file": "ep03_s26.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Poetic close-up of Lin Xia's bare hand pressed gently against the cold dark glass wall; on the opposite side, a single luminous pale ash-gray fragment floats forward to touch her palm, rippling with silver mist."
+  },
+  {
+    "id": "x11",
+    "file": "ep03_x11.jpg",
+    "ref": "ep:ep03_s27.jpg",
+    "prompt": "Poetic 35mm close-up of a middle-aged woman's weathered hand slowly stroking the lid of a small dark wooden urn resting on her lap in a dim rainy bedroom, raindrops sliding down the dark windowpane behind her."
   },
   {
     "id": "s27",
@@ -210,6 +276,12 @@
     "prompt": "Sharp close-up of Lin Xia stepping back in anger with her fingers pressed onto her waist jammer device, pupils contracted as dying silver code reflections fade across her pale face."
   },
   {
+    "id": "x12",
+    "file": "ep03_x12.jpg",
+    "ref": "shared:ZERO.jpg",
+    "prompt": "Sharp dramatic medium close-up of ZERO standing amidst falling dust motes in the dim ruined church nave, eyes piercing and cool as he delivers an unsparing truth."
+  },
+  {
     "id": "s36",
     "file": "ep03_s36.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -228,10 +300,22 @@
     "prompt": "Poetic close-up of Lin Xia's fingers gently touching a cold rough real oxidized iron key lying beside a hand-sketched architectural schematic on the metal desk, harsh real metal texture glowing softly under the desk lamp."
   },
   {
+    "id": "x13",
+    "file": "ep03_x13.jpg",
+    "ref": "ep:ep03_s37.jpg",
+    "prompt": "Atmospheric medium shot inside the tiny underground room beneath the church altar: ZERO glances toward a cracked old mirror on the far wall while Lin Xia leans by the desk staring at her father's hand-drawn blueprint."
+  },
+  {
     "id": "s39",
     "file": "ep03_s39.jpg",
     "ref": "shared:DRCHEN.jpg",
     "prompt": "Close-up of a dusty vintage cathode-ray monitor flickering through analog snow to display Dr. Chen (gaunt weary intellectual East Asian man with wire-rim glasses and deep gentle eyes) speaking urgently in dim light, analog scanlines across his face."
+  },
+  {
+    "id": "x14",
+    "file": "ep03_x14.jpg",
+    "ref": "shared:DRCHEN.jpg",
+    "prompt": "Close-up of Dr. Chen's gaunt weary face flickering on the dusty cathode-ray tube monitor, warm phosphor glow across his wire-rim glasses as he speaks with urgent quiet intensity."
   },
   {
     "id": "s40",
@@ -244,6 +328,12 @@
     "file": "ep03_s41.jpg",
     "ref": "shared:DRCHEN.jpg",
     "prompt": "Heavily distorted glitching CRT screen image of Dr. Chen's face tearing apart into horizontal static snow right before blacking out, haunting urgent gaze frozen in the last flash of light."
+  },
+  {
+    "id": "x15",
+    "file": "ep03_x15.jpg",
+    "ref": "ep:ep03_s41.jpg",
+    "prompt": "Stark dying CRT monitor frame as Dr. Chen's silhouette collapses into blinding horizontal white static lines right before total blackout, leaving Lin Xia's shocked reflection on the dead glass."
   },
   {
     "id": "s42",
@@ -294,6 +384,18 @@
     "prompt": "Dynamic tracking shot of ZERO leading Lin Xia sprinting down a glitching unstable subterranean maintenance corridor where floor grating turns semi-transparent revealing dark flowing data abyss below, harsh strobing white flicker."
   },
   {
+    "id": "x16",
+    "file": "ep03_x16.jpg",
+    "ref": "shared:ZERO.jpg",
+    "prompt": "Kinetic close-up of ZERO glancing slightly sideways as he sprints down the flickering glitching tunnel, stark cold resolve cutting across his face in strobing white corridor light."
+  },
+  {
+    "id": "x17",
+    "file": "ep03_x17.jpg",
+    "ref": "ep:ep03_s44.jpg",
+    "prompt": "Ominous low-angle shot down the dim flickering maintenance tunnel as sleek obsidian-black Federal Hunters stride steadily forward in lockstep, razor-thin crimson visors glowing through drifting steam."
+  },
+  {
     "id": "s50",
     "file": "ep03_s50.jpg",
     "ref": "shared:ZERO.jpg",
@@ -306,16 +408,34 @@
     "prompt": "Surreal breathtaking theatrical anime wide shot of Lin Xia and ZERO suspended inside the shimmering Crack between worlds: left fragments show dusty real-world stained glass and wasteland wind, right fragments show white sterile Endless Network towers and silver code torrents, fractured glass-like light planes colliding around them."
   },
   {
+    "id": "x18",
+    "file": "ep03_x18.jpg",
+    "ref": "ep:ep03_s51.jpg",
+    "prompt": "Surreal medium two-shot inside the shimmering fracture plane between worlds: ZERO steadying Lin Xia's shoulder as warm dust rays and icy blue code shards collide in midair around them."
+  },
+  {
     "id": "s52",
     "file": "ep03_s52.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Poetic close-up of Lin Xia's awe-struck face lit by swirling split-color reflections (warm amber wasteland on one cheek, clinical ice-blue network fragments on the other), translucent memory shards drifting past her eyes."
   },
   {
+    "id": "x19",
+    "file": "ep03_x19.jpg",
+    "ref": "shared:DRCHEN.jpg",
+    "prompt": "Warm nostalgic fragmented memory shard suspended in dark data space: young Lin Xia sitting beside a cluttered warm-lit workbench watching Dr. Chen gently repair an old analog radio with a real screwdriver."
+  },
+  {
     "id": "s53",
     "file": "ep03_s53.jpg",
     "ref": "shared:LAOTANGMU.jpg",
     "prompt": "Haunting cross-dimensional vision seen through a jagged vertical shimmering rift in dark data-space: on the far warm-amber wasteland side stand real ruined church arches, Chenguang peering from the bell tower with binoculars, and weathered Old Tom below beside vintage radio gear gazing upward."
+  },
+  {
+    "id": "x20",
+    "file": "ep03_x20.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Emotional close-up of Lin Xia frozen mid-breath inside the shimmering rift, golden wasteland light reflecting in her widened dark pupils as truth locks permanently into place."
   },
   {
     "id": "s54",
@@ -334,6 +454,24 @@
     "file": "ep03_s56.jpg",
     "ref": "shared:ZERO.jpg",
     "prompt": "Intimate close-up of ZERO under a dim cold streetlamp, the faintest trace of dry self-mockery and raw stubborn pride crossing his sharp face, cool night mist drifting behind him."
+  },
+  {
+    "id": "x21",
+    "file": "ep03_x21.jpg",
+    "ref": "ep:ep03_s56.jpg",
+    "prompt": "Quiet atmospheric close-up of ZERO in the rain-damp midnight alley, a razor-thin flicker of dry stubborn pride crossing his dark eyes under a cool flickering streetlamp."
+  },
+  {
+    "id": "x22",
+    "file": "ep03_x22.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Poetic close-up of Lin Xia looking steadily at ZERO across the wet shadowed alleyway, subtle curiosity and recognition softening her guarded eyes as cool night breeze stirs loose strands of hair."
+  },
+  {
+    "id": "x23",
+    "file": "ep03_x23.jpg",
+    "ref": "ep:ep03_s55.jpg",
+    "prompt": "Medium two-shot under the dim alleyway lamp: ZERO speaking calmly like a true ally now while distant blue patrol searchlights sweep slowly across far skyscrapers."
   },
   {
     "id": "s57",
@@ -358,6 +496,18 @@
     "file": "ep03_s60.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Dramatic wide apartment interior shot looking past Lin Xia toward the colossal skyline outside as every illuminated tower across Endless Network momentarily blacks out in unison, leaving only a harsh glowing amber-red alert floating before her face."
+  },
+  {
+    "id": "x24",
+    "file": "ep03_x24.jpg",
+    "ref": "ep:ep03_s60.jpg",
+    "prompt": "Tight tense shot of a sleek clinical amber-red notification panel floating inside Lin Xia's dark apartment announcing a 15-minute countdown for Night Stability Intervention, Lin Xia's pale face lit coldly behind it."
+  },
+  {
+    "id": "x25",
+    "file": "ep03_x25.jpg",
+    "ref": "ep:ep03_s58.jpg",
+    "prompt": "Dramatic close-up of Lin Xia's bare hand closing tightly around the heavy oxidized iron key on the gleaming glass desk, crisp contrast between rough dark iron and clinical glowing apartment glass."
   },
   {
     "id": "s61",

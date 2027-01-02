@@ -18,6 +18,12 @@
     "prompt": "Close-up of Lin Xia looking around the sleek reflective white walls of her dark apartment with sudden cold clarity, realizing the room itself is part of the surveillance system."
   },
   {
+    "id": "x01",
+    "file": "ep04_x01.jpg",
+    "ref": "ep:ep04_s02.jpg",
+    "prompt": "Close-up of Lin Xia's shadowed profile looking coldly toward the frosted glowing doorway as she recognizes the polite vocabulary of control she once spoke herself."
+  },
+  {
     "id": "s03",
     "file": "ep04_s03.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -46,6 +52,12 @@
     "file": "ep04_s06.jpg",
     "ref": "shared:LAOTANGMU.jpg",
     "prompt": "Medium shot of Old Tom shutting off the terminal, taking off his mended reading glasses and standing upright with sharp weathered energy as Chenguang grabs tactical packs off the rack behind him."
+  },
+  {
+    "id": "x19",
+    "file": "ep04_x19.jpg",
+    "ref": "shared:CHENGUANG.jpg",
+    "prompt": "Gritty medium shot of Chenguang strapping EMP spikes and a short-range transceiver onto her dusty canvas tactical pack inside the dimly lit underground bunker."
   },
   {
     "id": "s07",
@@ -114,16 +126,34 @@
     "prompt": "Medium two-shot inside a tall industrial white ventilation gallery with giant slow-turning air louvers casting striped light. On the left, Zhou Rui (the same short-haired young East Asian FEMALE colleague wearing a crisp white high-collar sculptor coat from the reference image, anxious exasperated expression) leans against the steel wall staring in disbelief at Lin Xia (wearing her white sculptor coat with tied hair) standing calmly on the right."
   },
   {
+    "id": "x02",
+    "file": "ep04_x02.jpg",
+    "ref": "ep:ep04_s14.jpg",
+    "prompt": "Medium close-up of short-haired female colleague Zhou Rui in her white sculptor coat leaning tiredly against the steel ventilation louver wall, wry helplessness mixed with genuine worry."
+  },
+  {
     "id": "s15",
     "file": "ep04_s15.jpg",
     "ref": "ep:ep04_s14.jpg",
     "prompt": "Tense close-up two-shot inside the striped-light ventilation gallery: the short-haired FEMALE colleague Zhou Rui in her white sculptor coat presses a small silver maintenance chip into Lin Xia's palm and grips Lin Xia's wrist tightly with quiet dread in her eyes."
   },
   {
+    "id": "x03",
+    "file": "ep04_x03.jpg",
+    "ref": "ep:ep04_s15.jpg",
+    "prompt": "Chilling tight close-up of Lin Xia's dark eyes widening faintly as Zhou Rui's whispered warning sinks in inside the cold striped-light corridor."
+  },
+  {
     "id": "s16",
     "file": "ep04_s16.jpg",
     "ref": "shared:LAOTANGMU.jpg",
     "prompt": "Wide cinematic wasteland afternoon shot of a half-buried retro-futuristic concrete maglev maintenance station tilting out of desert dunes, faded rusted signs battered by sand wind; Old Tom rests a weathered hand on a steel pillar while Chenguang unloads tactical packs from their dust-caked utility truck."
+  },
+  {
+    "id": "x20",
+    "file": "ep04_x20.jpg",
+    "ref": "ep:ep04_s16.jpg",
+    "prompt": "Sweeping wide wasteland architectural shot of rusted severed maglev tracks jutting crookedly out of shifting desert sand dunes beneath a pale afternoon sky."
   },
   {
     "id": "s17",
@@ -150,6 +180,12 @@
     "prompt": "Tight emotional close-up of Lin Xia's pale shocked face at the shaft ledge, hurt and anger flickering in her dark eyes as cold blue upward draft lifts loose strands of her black hair."
   },
   {
+    "id": "x04",
+    "file": "ep04_x04.jpg",
+    "ref": "shared:ZERO.jpg",
+    "prompt": "Quiet solemn close-up of ZERO beside the roaring dark vertical data-shaft, his voice lowered with understated gravity as thin blue runes shimmer along the concrete wall behind him."
+  },
+  {
     "id": "s20",
     "file": "ep04_s20.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -162,10 +198,22 @@
     "prompt": "Striking close-up as the final concentric ring flashes brilliant silver-white and the massive steel vault door glides silently open: light spills onto ZERO's enigmatic shadowed profile as Lin Xia whips her head back toward him in shock."
   },
   {
+    "id": "x21",
+    "file": "ep04_x21.jpg",
+    "ref": "ep:ep04_s20.jpg",
+    "prompt": "Dramatic wide shot of the massive curved steel biometric vault door sliding open with all four concentric rings blazing pure silver-white, luminous mist spilling onto the dark shaft floor."
+  },
+  {
     "id": "s22",
     "file": "ep04_s22.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Breathtaking wide architectural anime shot of Dr. Chen's hidden circular private archive ('Echo Well'): concentric rings of old hard-drive racks, hand-annotated paper notes, a broken vintage mechanical clock in the corner, floating translucent memory canisters, and at dead center a towering glass cylinder filled with glowing pale silver-white liquid light like frozen moonlight; Lin Xia stands awestruck at the threshold."
+  },
+  {
+    "id": "x05",
+    "file": "ep04_x05.jpg",
+    "ref": "ep:ep04_s22.jpg",
+    "prompt": "Poetic warm-cold close-up of a dusty stopped antique mechanical clock resting on a hand-annotated workbench inside Dr. Chen's private archive, faint moonlight reflection from the Echo Well glinting off its cracked glass face."
   },
   {
     "id": "s23",
@@ -186,6 +234,12 @@
     "prompt": "Medium close-up inside the luminous silver-liquid Echo Well cylinder: Dr. Chen's translucent figure speaking with heavy calm gravity, ethereal light refracting through his glasses."
   },
   {
+    "id": "x06",
+    "file": "ep04_x06.jpg",
+    "ref": "ep:ep04_s24.jpg",
+    "prompt": "Emotional medium shot of Dr. Chen's luminous translucent figure inside the swirling silver liquid cylinder looking down with profound aching guilt toward his daughter."
+  },
+  {
     "id": "s25",
     "file": "ep04_s25.jpg",
     "ref": "shared:LINXIA.jpg",
@@ -202,6 +256,12 @@
     "file": "ep04_s26.jpg",
     "ref": "shared:DRCHEN.jpg",
     "prompt": "Poignant close-up of Dr. Chen's translucent figure flickering momentarily as if speaking the emotional truth drains his stability, placing his shimmering palm gently against the inside of the glass opposite Lin Xia's hand."
+  },
+  {
+    "id": "x07",
+    "file": "ep04_x07.jpg",
+    "ref": "ep:ep04_s26.jpg",
+    "prompt": "Poetic close-up of Lin Xia's palm and Dr. Chen's translucent luminous hand resting opposite each other on the cold glowing silver glass wall, drifting moonlight bubbles floating between their fingertips."
   },
   {
     "id": "s27",
@@ -222,10 +282,22 @@
     "prompt": "Chilling medium shot of Dr. Chen's translucent Echo standing gravely before cascading red-and-white neural compression blueprints in the darkened archive, tragic gravity in his posture."
   },
   {
+    "id": "x08",
+    "file": "ep04_x08.jpg",
+    "ref": "ep:ep04_s28.jpg",
+    "prompt": "Haunting conceptual sci-fi screen visualization inside the Echo Well showing thousands of glowing distinct individual consciousness silhouettes slowly losing unique jagged edges and merging into one uniform sterile white geometric cube."
+  },
+  {
     "id": "s29",
     "file": "ep04_s29.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Close-up of Lin Xia's horrified pale face illuminated by stark scrolling diagnostic bars and neural boundary-erosion charts reflected across her dark pupils."
+  },
+  {
+    "id": "x09",
+    "file": "ep04_x09.jpg",
+    "ref": "ep:ep04_s24_2.jpg",
+    "prompt": "Solemn dramatic close-up of Dr. Chen's translucent silhouette inside the silver cylinder with faint red blueprint light reflecting across his resolute weathered brow."
   },
   {
     "id": "s30",
@@ -240,10 +312,22 @@
     "prompt": "Tragic intimate close-up of Dr. Chen's translucent Echo bowing his head in solemn quiet guilt inside the silver liquid light, tiny luminous particles rising slowly around him."
   },
   {
+    "id": "x10",
+    "file": "ep04_x10.jpg",
+    "ref": "shared:LINXIA.jpg",
+    "prompt": "Heartbreaking close-up of Lin Xia lowering her tear-filled eyes in aching conflict inside the silver-lit archive, hand trembling beside her coat collar."
+  },
+  {
     "id": "s31",
     "file": "ep04_s31.jpg",
     "ref": "shared:LAOTANGMU.jpg",
     "prompt": "Atmospheric gritty shot deep inside a rusted subterranean concrete maglev maintenance shaft: Old Tom presses his ear against a massive weathered steel emergency door whose seam glows with eerie cold white light from the other side, Chenguang standing guard behind him."
+  },
+  {
+    "id": "x11",
+    "file": "ep04_x11.jpg",
+    "ref": "ep:ep04_s31.jpg",
+    "prompt": "Intimate weathered close-up of Old Tom closing his eyes for a brief beat with his ear and calloused hand pressed to the glowing rusted steel door, decades of unspoken friendship carved into his face."
   },
   {
     "id": "s32",
@@ -270,6 +354,12 @@
     "prompt": "Action medium close-up: sparks and blinding white-red laser cutter beams slice through the Echo Well outer bulkhead behind them as ZERO presses the gray memory wafer tightly into Lin Xia's palm."
   },
   {
+    "id": "x22",
+    "file": "ep04_x22.jpg",
+    "ref": "ep:ep04_s33.jpg",
+    "prompt": "Tense wide action shot inside the Echo Well as blinding white-red Federal Hunter laser cutters slice glowing molten arcs through the outer circular steel bulkhead."
+  },
+  {
     "id": "s35",
     "file": "ep04_s35.jpg",
     "ref": "shared:CHENGUANG.jpg",
@@ -288,10 +378,22 @@
     "prompt": "Powerful close-up of Old Tom pressing a battered radio pulse box and his calloused fist against the glowing emergency steel door amidst flying amber sparks, grim fierce loyalty carved into every wrinkle of his face."
   },
   {
+    "id": "x23",
+    "file": "ep04_x23.jpg",
+    "ref": "ep:ep04_s37.jpg",
+    "prompt": "Dramatic close-up of the weathered steel emergency door glowing along its seam while three faint amber radio pulse indicator LEDs blink rhythmically on Old Tom's battered transceiver box."
+  },
+  {
     "id": "s38",
     "file": "ep04_s38.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Heart-wrenching shot inside the cracking Echo Well: the silver liquid inside the glass cylinder turns cloudy and turbulent as Dr. Chen's luminous figure begins dissolving; Lin Xia cries out reaching toward the glass while red breach sparks rain from the fractured outer wall."
+  },
+  {
+    "id": "x12",
+    "file": "ep04_x12.jpg",
+    "ref": "ep:ep04_s39.jpg",
+    "prompt": "Deeply moving close-up inside the cracking Echo Well: Dr. Chen's shimmering liquid-light face smiling faintly with tender fatherly warmth as silver ripples blur his outline."
   },
   {
     "id": "s39",
@@ -312,10 +414,28 @@
     "prompt": "Dynamic running shot along a surreal half-digital, half-rusted-steel escape tunnel where glowing data catwalks phase intermittently into real riveted iron ducts; ZERO and Lin Xia sprint forward while crimson Hunter visors gleam in the dark behind them."
   },
   {
+    "id": "x13",
+    "file": "ep04_x13.jpg",
+    "ref": "ep:ep04_s41.jpg",
+    "prompt": "Dynamic side tracking shot inside the shifting half-digital, half-rusted-iron escape duct: Lin Xia sprinting beside ZERO while holding tightly onto the iron key and memory wafer, red pursuit glow pulsing far behind."
+  },
+  {
     "id": "s42",
     "file": "ep04_s42.jpg",
     "ref": "shared:ZERO.jpg",
     "prompt": "Poignant side-profile close-up of ZERO sprinting through flickering cool blue tunnel light, rare quiet vulnerability beneath his razor-sharp composure as he confesses his past."
+  },
+  {
+    "id": "x14",
+    "file": "ep04_x14.jpg",
+    "ref": "ep:ep04_s42.jpg",
+    "prompt": "Intimate stark close-up of ZERO's dark eyes flashing in dim cold blue tunnel light, carrying the cold ghost of a machine forced to measure human pain."
+  },
+  {
+    "id": "x15",
+    "file": "ep04_x15.jpg",
+    "ref": "shared:ZERO.jpg",
+    "prompt": "Moving close-up of ZERO running through soft cool tunnel mist, a rare trace of genuine gratitude and human resolve cutting through his stoic expression."
   },
   {
     "id": "s43",
@@ -330,16 +450,34 @@
     "prompt": "Moody wide shot inside an abandoned concrete transit deck at midnight: heavy blast shutters slam shut sealing the shaft behind them; Lin Xia kneels by her offline module glowing with a golden-blue address card while ZERO leans against a cracked pillar catching his breath."
   },
   {
+    "id": "x24",
+    "file": "ep04_x24.jpg",
+    "ref": "shared:ZERO.jpg",
+    "prompt": "Quiet moody shot of ZERO leaning back against a cracked concrete pillar in the dark transit bay, eyes briefly closed catching his breath as faint blue glitch dust fades from his coat sleeves."
+  },
+  {
     "id": "s44_2",
     "file": "ep04_s44_2.jpg",
     "ref": "shared:LINXIA.jpg",
     "prompt": "Close-up of Lin Xia staring wide-eyed at the glowing 'ELYSIUM BACKSTAGE MIRROR HALL - FIND AVA' hologram in her trembling hands inside the dark abandoned transit deck."
   },
   {
+    "id": "x16",
+    "file": "ep04_x16.jpg",
+    "ref": "ep:ep04_s45.jpg",
+    "prompt": "Atmospheric wide shot across the dark abandoned transit terrace looking out toward distant glowing golden dreamlike spires of Elysium rising through night mist."
+  },
+  {
     "id": "s45",
     "file": "ep04_s45.jpg",
     "ref": "shared:ZERO.jpg",
     "prompt": "Atmospheric medium shot of ZERO leaning against the shadowed concrete pillar looking deeply complex and wary; faint golden reflections of distant luxurious virtual towers shimmer on the misty horizon behind him."
+  },
+  {
+    "id": "x17",
+    "file": "ep04_x17.jpg",
+    "ref": "ep:ep04_s44.jpg",
+    "prompt": "Medium two-shot in the shadowed concrete transit bay: ZERO leaning calmly against a cracked column explaining Ava's dual role while Lin Xia listens intently clutching the glowing coordinate core."
   },
   {
     "id": "s46",
@@ -358,6 +496,12 @@
     "file": "ep04_s48.jpg",
     "ref": "shared:LAOTANGMU.jpg",
     "prompt": "Moving close-up of Old Tom's grease-stained calloused fingers holding up a small scratched silver metal tag by the dim glow of Chenguang's flashlight, his eyes glistening slightly with fierce unspoken relief behind a gruff half-scowl."
+  },
+  {
+    "id": "x18",
+    "file": "ep04_x18.jpg",
+    "ref": "shared:CHENGUANG.jpg",
+    "prompt": "Emotional close-up of Chenguang beside Old Tom in the scorched dim shaft looking down at the small scratched silver metal tag lit by her flashlight, quiet fierce hope dawning in her eyes."
   },
   {
     "id": "s49",

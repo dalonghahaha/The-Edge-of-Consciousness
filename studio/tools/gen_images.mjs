@@ -97,6 +97,24 @@ for (let idx = 0; idx < tasks.length; idx++) {
     info = await downloadLatestWithRetry(item.id, 6);
   }
 
+  // 每张生图前若「用量限额」窗可见且数据新鲜（5分钟内更新），先做低开销额度自检
+  if (!info) {
+    try {
+      const u = await call("gemini_usage", {});
+      const lines = u?.structuredContent?.lines || [];
+      const upd = lines.find((l) => /更新时间|Updated/i.test(l)) || "";
+      const staleMin = upd.match(/(\d+)\s*(?:分钟|min)/i);
+      const isFresh = upd && (!staleMin || Number(staleMin[1]) <= 5);
+      const pctMatch = lines.find((l) => /已使用\s*(\d+)%/.test(l))?.match(/(\d+)%/);
+      const resetLine = lines.find((l) => /重置时间|Resets/i.test(l)) || "";
+      const creditsZero = lines.some((l) => /剩余点数[：:]\s*0\b|0 credits/i.test(l));
+      if (isFresh && pctMatch && Number(pctMatch[1]) >= 97 && creditsZero) {
+        console.error(`\n[QUOTA GUARD] Gemini 5 小时额度已达 ${pctMatch[1]}%（${resetLine || "等待重置"}），自动停机等待恢复（已落盘 ${ok}/${tasks.length} 张）。`);
+        process.exit(2);
+      }
+    } catch {}
+  }
+
   if (!info) {
     const refs = resolveRef(item.ref);
     const prompt = (style.promptPrefix || "") + item.prompt;
